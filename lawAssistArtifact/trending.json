@@ -1,350 +1,320 @@
 [
   {
-    "title": "Your Digital Data Just Got Stronger Legal Protection",
-    "description": "India has enacted the Digital Personal Data Protection Act, 2023, a landmark law safeguarding your personal information online. It grants individuals significant rights over their data, including the right to access, correct, and erase data held by companies. Businesses are now required to be more transparent about data collection and usage, ensure data security, and obtain clear consent before processing your information. This new legislation aims to create a secure digital environment, empowering citizens while holding data fiduciaries accountable for data breaches and misuse.",
-    "source": "Digital Personal Data Protection Act, 2023. Ministry of Electronics and Information Technology.",
-    "url": "https://www.meity.gov.in/content/digital-personal-data-protection-act-2023"
+    "title": "Your Digital Footprint: Know Your Right to Privacy",
+    "description": "The Digital Personal Data Protection Act, 2023 gives you greater control over your personal information online. It mandates consent for data collection, establishes obligations for companies handling your data, and grants rights like access and erasure. This landmark law protects you from misuse of your digital details, ensuring your privacy in an increasingly connected world. Be aware of your rights when sharing data.",
+    "source": "Ministry of Electronics and Information Technology, The Digital Personal Data Protection Act, 2023, Article 21 (Right to Life and Personal Liberty)",
+    "url": "https://www.meity.gov.in/data-protection"
   },
   {
-    "title": "Marital Rape: The Ongoing Fight for Justice Within Marriage",
-    "description": "The legality of marital rape in India remains a contentious issue, with ongoing debates and court cases challenging the current exception for husbands in the Indian Penal Code. While activists advocate for its criminalization, arguing it violates a woman's bodily autonomy and equality, some groups express concerns about its potential impact on the institution of marriage. The Supreme Court is currently examining petitions seeking to strike down this exception, highlighting a critical moment in women's rights and gender-based violence legislation.",
-    "source": "Indian Penal Code, 1860, Section 375 Exception 2 (under challenge). Supreme Court of India.",
-    "url": "https://www.scobserver.in/cases/marital-rape-exception-case-updates/"
+    "title": "Equal Share: Daughters' Right to Ancestral Property",
+    "description": "Indian law ensures that daughters have an equal right to ancestral property as sons, irrespective of when they were born. A landmark Supreme Court ruling clarified that a daughter is a coparcener by birth, holding the same rights and liabilities as a son in a Hindu Undivided Family property. This empowers women by giving them financial security and a rightful share in family assets, promoting gender equality.",
+    "source": "Supreme Court of India, Hindu Succession Act, 1956 (Amended 2005), Section 6",
+    "url": "https://www.supremecourt.gov.in/judgments"
   },
   {
-    "title": "Right to Protest: Balancing Dissent and Public Order",
-    "description": "The right to peaceful protest is a fundamental right guaranteed by the Indian Constitution, allowing citizens to express grievances and demand change. However, this right is often debated in relation to public order and safety, with authorities imposing restrictions or dispersing gatherings. Recent judgments emphasize that protests must be non-violent and not cause undue inconvenience, especially blockades. The ongoing discussion centers on finding a balance between enabling democratic dissent and ensuring public life remains uninterrupted.",
-    "source": "Constitution of India, Article 19(1)(a) & 19(1)(b). Relevant IPC Sections: 141 (Unlawful Assembly), 143, 145, 149.",
-    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1858055"
+    "title": "Fighting Harassment: Your Rights Under POSH Act",
+    "description": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, commonly known as the POSH Act, safeguards women from sexual harassment at their workplaces. It mandates every organization with 10 or more employees to form an Internal Complaints Committee (ICC) to address complaints. Women have the right to file a complaint within 3 months of the incident, ensuring a safe and dignified working environment.",
+    "source": "Ministry of Women and Child Development, The POSH Act, 2013",
+    "url": "https://www.wcd.nic.in/acts/sexual-harassment-women-workplace-prevention-prohibition-and-redressal-act-2013"
   },
   {
-    "title": "Surrogacy Law: New Rules for Aspiring Parents",
-    "description": "India's Surrogacy (Regulation) Act, 2021, and Assisted Reproductive Technology (Regulation) Act, 2021, aim to regulate the booming surrogacy and IVF industry, protecting the rights of both surrogate mothers and intending parents. The laws prohibit commercial surrogacy, allowing only altruistic surrogacy for married Indian couples or single women with specific medical conditions. These regulations seek to prevent exploitation, ensure ethical practices, and streamline the complex process of assisted reproduction.",
-    "source": "Surrogacy (Regulation) Act, 2021. Assisted Reproductive Technology (Regulation) Act, 2021. Ministry of Health & Family Welfare.",
-    "url": "https://www.mohfw.gov.in/documents/acts/Surrogacy%20(Regulation)%20Act,%202021.pdf"
+    "title": "Online Abuse: Cybercrime and Your Legal Recourse",
+    "description": "With increasing digital presence, cybercrime against individuals, including online harassment, trolling, and defamation, is a growing concern. The Information Technology Act, 2000, along with relevant sections of the IPC, provides legal recourse. Victims can report incidents to the cybercrime cell or file an FIR. Understanding these provisions empowers you to take action against perpetrators and ensure your safety and dignity online.",
+    "source": "Ministry of Home Affairs, Information Technology Act, 2000; IPC Sections 500, 509, 66A (repealed but principles apply), 67",
+    "url": "https://cybercrime.gov.in/"
   },
   {
-    "title": "Gig Worker Rights: Seeking Fair Treatment in the New Economy",
-    "description": "The rise of the gig economy has led to a crucial debate on the rights and social security of gig workers, who often lack traditional employee benefits like minimum wage, paid leave, and insurance. While not classified as 'employees,' platforms are increasingly facing calls to provide better protections. Some states have introduced social security schemes, and legislative changes are being considered at the national level to address the precarious nature of gig work, ensuring a fairer deal for this growing workforce.",
-    "source": "Code on Social Security, 2020 (sections related to unorganised workers). Rajasthan Platform Based Gig Workers (Registration and Welfare) Act, 2023.",
-    "url": "https://labour.gov.in/sites/default/files/Code_on_Social_Security_2020.pdf"
+    "title": "Domestic Violence: Protection and Support for Victims",
+    "description": "The Protection of Women from Domestic Violence Act, 2005, provides civil remedies and protection orders for women experiencing domestic abuse. It covers physical, emotional, sexual, verbal, and economic abuse. Victims can seek protection orders, residence orders, monetary relief, and custody orders. Awareness of this Act is crucial for survivors to access legal aid, shelter, and justice, breaking the cycle of violence.",
+    "source": "Ministry of Women and Child Development, The Protection of Women from Domestic Violence Act, 2005, IPC Section 498A",
+    "url": "https://www.wcd.nic.in/acts/protection-women-domestic-violence-act-2005"
   },
   {
-    "title": "Same-Sex Marriage: Awaiting Legal Recognition",
-    "description": "The Supreme Court of India recently heard petitions seeking legal recognition for same-sex marriage, sparking a national conversation about LGBTQ+ rights and equality. Petitioners argue that denying marriage equality violates fundamental rights, including dignity and non-discrimination. The Union Government opposes it, citing existing personal laws and societal norms. While the court's judgment is pending, this case marks a pivotal moment for LGBTQ+ inclusion and the redefinition of family structures in India.",
-    "source": "Special Marriage Act, 1954 (under challenge for inclusion). Constitution of India, Articles 14, 15, 21.",
-    "url": "https://www.livelaw.in/tags/same-sex-marriage-supreme-court-2023"
+    "title": "Children's Safety: Understanding POCSO Act",
+    "description": "The Protection of Children from Sexual Offences (POCSO) Act, 2012, is a comprehensive law safeguarding children from sexual abuse and exploitation. It defines various forms of sexual offences against children and mandates strict punishments. The Act emphasizes child-friendly procedures for investigation and trial, protecting the child's identity and privacy. Parents, educators, and community members must be aware of its provisions to ensure children's safety.",
+    "source": "Ministry of Women and Child Development, The POCSO Act, 2012",
+    "url": "https://www.wcd.nic.in/acts/protection-children-from-sexual-offences-pocso-act-2012"
   },
   {
-    "title": "Online Gaming Regulation: Towards a Safer Digital Playground",
-    "description": "With the surge in online gaming, India is moving to regulate the sector to address concerns about addiction, financial fraud, and responsible gaming. The government has introduced draft rules under the IT Act, aiming to classify games as 'permissible' or 'non-permissible' based on skill vs. chance, and mandating self-regulatory bodies. This aims to create a safe online gaming environment, protecting users, particularly youth, from potential harms while fostering responsible industry growth.",
-    "source": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 (Amendment 2023). Ministry of Electronics and Information Technology.",
-    "url": "https://www.meity.gov.in/content/online-gaming-rules"
+    "title": "Consumer Power: Your Rights Under New Consumer Act",
+    "description": "The Consumer Protection Act, 2019, strengthens consumer rights, especially concerning e-commerce. It introduces concepts like product liability and misleading advertisements. Consumers have the right to be protected against hazardous goods, unfair trade practices, and to seek redressal for grievances through district, state, and national consumer commissions. This Act empowers you to demand quality and fair practices from businesses, online and offline.",
+    "source": "Ministry of Consumer Affairs, Food & Public Distribution, The Consumer Protection Act, 2019",
+    "url": "https://consumeraffairs.nic.in/sites/default/files/CP%20Act%202019.pdf"
   },
   {
-    "title": "Consumer Protection in E-commerce: New Safeguards for Online Shoppers",
-    "description": "As online shopping booms, consumer rights are evolving to address unique challenges in e-commerce. The Consumer Protection Act, 2019, coupled with specific e-commerce rules, empowers consumers with rights against deceptive practices, unfair pricing, and non-delivery of genuine products. This includes provisions for easy returns, refunds, and grievance redressal mechanisms for online transactions. The aim is to ensure that digital marketplaces offer the same level of protection as traditional retail, fostering trust and accountability.",
-    "source": "Consumer Protection Act, 2019. Consumer Protection (E-commerce) Rules, 2020. Department of Consumer Affairs.",
-    "url": "https://consumeraffairs.nic.in/acts-and-rules/consumer-protection-act-2019"
+    "title": "Freedom of Speech: Limits and Safeguards",
+    "description": "Article 19(1)(a) of the Indian Constitution guarantees the fundamental right to freedom of speech and expression. However, this right is not absolute and is subject to reasonable restrictions under Article 19(2) for reasons like public order, decency, defamation, and national security. Understanding these limits is crucial to exercise your right responsibly and to challenge any unlawful restrictions on your voice in a democratic society.",
+    "source": "Constitution of India, Article 19(1)(a) and 19(2); IPC Sections 153A, 295A, 499, 505",
+    "url": "https://legislative.gov.in/constitution-of-india"
   },
   {
-    "title": "Menstrual Leave: A Debate on Workplace Policy and Equality",
-    "description": "The concept of menstrual leave is gaining traction in India, with some states and private companies implementing policies to provide paid leave for women experiencing menstrual discomfort. While proponents argue it promotes gender equality and acknowledges biological realities, critics raise concerns about potential discrimination or reduced opportunities for women in the workplace. The debate highlights the need for sensitive workplace policies that support employee well-being without inadvertently perpetuating stereotypes.",
-    "source": "Bihar Factories Rules, 1950 (pre-existing provision). Ongoing legislative discussions; no central law. Relevant: Maternity Benefit Act, 1961 (indirectly related).",
-    "url": "https://www.prsindia.org/billtrack/private-member-bill-menstruation-benefit-bill-2017"
+    "title": "Right to Education: Ensuring Every Child's Future",
+    "description": "The Right of Children to Free and Compulsory Education (RTE) Act, 2009, makes education a fundamental right for children aged 6 to 14 years. It mandates free and compulsory elementary education in a neighbourhood school, specifying norms and standards for schools. This act aims to ensure that no child is denied education due to financial or social barriers, promoting universal literacy and equitable opportunities for all.",
+    "source": "Ministry of Education, The Right to Education Act, 2009, Article 21A",
+    "url": "https://education.gov.in/rte"
   },
   {
-    "title": "Right to Data Portability: Empowering Digital Users",
-    "description": "The Digital Personal Data Protection Act, 2023, introduces the 'right to data portability,' allowing individuals to receive their personal data from one data fiduciary in a structured, commonly used, and machine-readable format, and to transmit that data to another data fiduciary. This empowers users to switch services more easily, promoting competition and giving individuals greater control over their digital footprint. It is a crucial step towards data democracy and user empowerment.",
-    "source": "Digital Personal Data Protection Act, 2023. Ministry of Electronics and Information Technology.",
-    "url": "https://www.meity.gov.in/content/digital-personal-data-protection-act-2023"
+    "title": "Arrested? Know Your Rights!",
+    "description": "If arrested, you have crucial rights under Indian law. These include the right to know the grounds of arrest, the right to legal counsel, the right to be produced before a magistrate within 24 hours, and the right to inform a relative or friend. Police must follow proper procedure, including issuing a memo of arrest. Awareness of these rights is vital to prevent abuse of power and ensure fair treatment during detention.",
+    "source": "Ministry of Home Affairs, Code of Criminal Procedure, 1973, Sections 50, 54, 56, 57; Article 22",
+    "url": "https://indiankanoon.org/doc/1054366/"
   },
   {
-    "title": "Accessibility for Persons with Disabilities: Pushing for Inclusivity",
-    "description": "The Rights of Persons with Disabilities Act, 2016, mandates equal opportunities and full participation for persons with disabilities, ensuring accessibility in public spaces, transportation, and digital platforms. Recent efforts focus on making government websites, public buildings, and transport systems compliant with accessibility standards. This includes accessible restrooms, ramps, braille signage, and screen readers. The aim is to dismantle barriers, foster inclusion, and uphold the dignity and rights of individuals with disabilities.",
-    "source": "Rights of Persons with Disabilities Act, 2016. Department of Empowerment of Persons with Disabilities.",
-    "url": "https://disabilityaffairs.gov.in/content/page/acts-and-rules.php"
+    "title": "Rights of Persons with Disabilities: Towards Inclusive India",
+    "description": "The Rights of Persons with Disabilities (RPwD) Act, 2016, expands the definition of disability and mandates equal opportunities, non-discrimination, and accessibility in all spheres of life for PwDs. It promotes their inclusion in education, employment, and public spaces. The Act also establishes a grievance redressal mechanism and penal provisions for violations. It's a significant step towards creating a more inclusive and equitable society.",
+    "source": "Ministry of Social Justice and Empowerment, The RPwD Act, 2016",
+    "url": "https://disabilityaffairs.gov.in/content/page/rights-of-persons-with-disabilities-act-2016.php"
   },
   {
-    "title": "Child Labour Prevention: Strengthening Enforcement and Awareness",
-    "description": "India continues its fight against child labor, with laws like the Child Labour (Prohibition & Regulation) Act, 1986, and amendments aiming to eliminate the exploitation of children. Recent efforts focus on stricter enforcement, rescuing child laborers, and rehabilitating them through education and vocational training. The government and NGOs work together to raise awareness about children's right to education and protection from hazardous work, ensuring a brighter future for the nation's youth.",
-    "source": "Child Labour (Prohibition and Regulation) Act, 1986. Juvenile Justice (Care and Protection of Children) Act, 2015. Relevant IPC Sections: 370 (Trafficking).",
-    "url": "https://labour.gov.in/childlabour/legislations"
+    "title": "Live-in Relationships: Legal Recognition and Rights",
+    "description": "While not formally recognized as marriage, live-in relationships have gained significant legal recognition in India, particularly regarding maintenance and children's rights. The Supreme Court has, in various judgments, extended provisions like the Domestic Violence Act to live-in partners, especially if the relationship is 'in the nature of marriage'. This offers a degree of protection and legal recourse to individuals in such relationships.",
+    "source": "Supreme Court of India, Protection of Women from Domestic Violence Act, 2005 (interpretations)",
+    "url": "https://www.supremecourt.gov.in/judgments"
   },
   {
-    "title": "Right to Mental Healthcare: Destigmatizing and Accessing Support",
-    "description": "The Mental Healthcare Act, 2017, marks a progressive shift, recognizing mental illness as a health condition requiring care, not just a social stigma. It grants individuals the right to access mental healthcare, prohibits discrimination, and ensures humane treatment. The act decriminalizes suicide attempts and emphasizes community-based care. The ongoing trend focuses on increasing awareness, reducing stigma, and improving access to affordable mental health services across the country, ensuring nobody suffers in silence.",
-    "source": "Mental Healthcare Act, 2017. Ministry of Health and Family Welfare.",
-    "url": "https://www.mohfw.gov.in/documents/acts/The_Mental_Healthcare_Act,_2017.pdf"
+    "title": "Victim Compensation Scheme: Support for Crime Survivors",
+    "description": "The Victim Compensation Scheme (VCS), established under Section 357A of the CrPC, provides financial assistance to victims of crime who have suffered loss or injury. This scheme is particularly vital for victims of sexual assault, acid attacks, or human trafficking, where rehabilitation and medical expenses are significant. It aims to offer a measure of justice and support, recognizing the State's responsibility towards crime victims.",
+    "source": "Ministry of Law and Justice, Code of Criminal Procedure, 1973, Section 357A",
+    "url": "https://legislative.gov.in/sites/default/files/A1974-02.pdf"
   },
   {
-    "title": "Forest Rights Act: Securing Tribal Land and Livelihoods",
-    "description": "The Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006 (FRA), is a crucial law empowering tribal communities and traditional forest dwellers by recognizing their rights over forest land and resources. It aims to correct historical injustices and promote conservation through community participation. Recent challenges involve ensuring proper implementation, preventing forced evictions, and upholding the rights of these communities against developmental projects, safeguarding their unique way of life.",
-    "source": "Scheduled Tribes and Other Traditional Forest Dwellers (Recognition of Forest Rights) Act, 2006. Ministry of Tribal Affairs.",
-    "url": "https://www.tribal.nic.in/FRA.aspx"
+    "title": "Gig Workers' Rights: Demanding Fair Treatment",
+    "description": "The burgeoning gig economy has raised questions about the rights of gig and platform workers, who often lack traditional employee benefits like minimum wage, social security, and leave. While specific comprehensive legislation is still evolving, Rajasthan has enacted a law to protect gig workers. Discussions are ongoing at a national level to ensure basic protections and social security benefits for this growing segment of the workforce.",
+    "source": "Ministry of Labour & Employment, Code on Social Security, 2020 (Partially applicable); State initiatives like Rajasthan Gig Workers (Regulation and Welfare) Act, 2023",
+    "url": "https://labour.gov.in/labour-codes"
   },
   {
-    "title": "Criminal Justice Reform: Overhauling Colonial-Era Laws",
-    "description": "India is undergoing a significant overhaul of its colonial-era criminal laws, with new bills like the Bharatiya Nyaya Sanhita, Bharatiya Nagarik Suraksha Sanhita, and Bharatiya Sakshya Bill replacing the Indian Penal Code, CrPC, and Indian Evidence Act. These reforms aim to modernize the justice system, streamline procedures, emphasize technology, and prioritize justice for victims. The changes are extensive, impacting arrest, investigation, trial, and evidence, promising a more efficient and victim-centric legal framework.",
-    "source": "Bharatiya Nyaya Sanhita, 2023 (replaces IPC). Bharatiya Nagarik Suraksha Sanhita, 2023 (replaces CrPC). Bharatiya Sakshya Adhiniyam, 2023 (replaces Indian Evidence Act).",
-    "url": "https://prsindia.org/billtrack/bharatiya-nyaya-sanhita-2023"
+    "title": "Environmental Protection: Your Right to a Clean Environment",
+    "description": "The right to a clean and healthy environment is implicitly recognized as part of the fundamental Right to Life under Article 21 of the Indian Constitution. Courts have consistently intervened to protect citizens from environmental degradation caused by pollution, deforestation, and industrial activities. Various environmental laws, like the Environment Protection Act, 1986, empower citizens to seek redressal against polluters and advocate for sustainable practices.",
+    "source": "Ministry of Environment, Forest and Climate Change, Environment (Protection) Act, 1986; Article 21",
+    "url": "https://moef.gov.in/acts-and-rules/"
   },
   {
-    "title": "Anti-Discrimination Laws: Towards a More Equitable Society",
-    "description": "While India's Constitution prohibits discrimination based on religion, race, caste, sex, or place of birth, there's an ongoing discussion about a comprehensive anti-discrimination law. Such a law would explicitly outlaw discrimination in various spheres like employment, housing, and access to public services, expanding protections beyond existing constitutional safeguards. This legislative push aims to address systemic biases and ensure a more equitable society for all citizens, particularly marginalized groups, by providing clearer legal recourse against prejudice.",
-    "source": "Constitution of India, Articles 14, 15, 16. Discussions for a comprehensive Anti-Discrimination Bill.",
-    "url": "https://www.lawcom.gov.in/reports"
+    "title": "Maintenance Rights: Ensuring Financial Support Post-Divorce",
+    "description": "Indian law provides for maintenance rights for spouses (primarily wives) and children post-separation or divorce. Sections like 125 of the CrPC and various personal laws (e.g., Hindu Marriage Act, Muslim Women Protection Act) ensure financial support. This right aims to prevent destitution and ensure a reasonable standard of living for the dependent spouse and children. Legal aid can help claim these rights effectively.",
+    "source": "Ministry of Law and Justice, Code of Criminal Procedure, 1973, Section 125; Hindu Marriage Act, 1955, Section 24; Muslim Women (Protection of Rights on Divorce) Act, 1986",
+    "url": "https://legislative.gov.in/"
   },
   {
-    "title": "Right to Dignified Cremation/Burial: Ensuring Posthumous Respect",
-    "description": "The right to a dignified cremation or burial, irrespective of financial status or social standing, is being increasingly recognized as part of the fundamental right to dignity under Article 21. Recent court rulings have emphasized the state's responsibility to ensure access to proper facilities and address issues like exorbitant charges for funeral rites, especially during public health crises. This trend underlines the importance of respecting the deceased and providing closure for grieving families.",
-    "source": "Constitution of India, Article 21 (Right to Life and Personal Liberty). Relevant: Public Health (Prevention, Control and Management of Epidemics) Bill (proposed).",
-    "url": "https://www.scobserver.in/journals/dignified-funeral-right-to-life-article-21/"
+    "title": "Transgender Rights: Dignity and Non-Discrimination",
+    "description": "The Transgender Persons (Protection of Rights) Act, 2019, aims to protect the rights of transgender individuals, prohibiting discrimination in education, employment, healthcare, and public services. It recognizes their right to self-perceived gender identity and provides for a certificate of identity. While the Act has faced criticism, it's a foundational step towards recognizing and safeguarding the dignity and rights of the transgender community in India.",
+    "source": "Ministry of Social Justice and Empowerment, The Transgender Persons (Protection of Rights) Act, 2019",
+    "url": "https://socialjustice.gov.in/writereaddata/UploadFile/Transgender_Act_Gazette.pdf"
   },
   {
-    "title": "Animal Welfare Laws: Strengthening Protections Against Cruelty",
-    "description": "India is seeing increased focus on strengthening animal welfare laws to combat cruelty and promote responsible pet ownership. The Prevention of Cruelty to Animals Act, 1960, is the primary legislation, with ongoing discussions to update its provisions, including increasing penalties for offenders. Activists and courts are advocating for better enforcement, stricter regulations on animal breeding and trade, and greater awareness about animal rights, moving towards a more compassionate society for all living beings.",
-    "source": "Prevention of Cruelty to Animals Act, 1960. Relevant IPC Sections: 428, 429.",
-    "url": "https://awbi.gov.in/content/acts-and-rules"
-  },
-  {
-    "title": "Right to Be Forgotten: Erasing Your Digital Past",
-    "description": "The 'right to be forgotten' allows individuals to request the deletion of their personal data from public platforms when it's no longer necessary, relevant, or accurate. While not explicitly enshrined, Indian courts have recognized it as part of the right to privacy under Article 21, particularly for sensitive information. The Digital Personal Data Protection Act, 2023, formalizes this right, empowering individuals to manage their digital footprint and prevent outdated or irrelevant information from causing harm.",
-    "source": "Digital Personal Data Protection Act, 2023. Constitution of India, Article 21 (Right to Privacy).",
-    "url": "https://www.meity.gov.in/content/digital-personal-data-protection-act-2023"
-  },
-  {
-    "title": "Victim Compensation Schemes: Ensuring Justice Beyond Punishment",
-    "description": "Victim compensation schemes are gaining prominence in India's criminal justice system, aiming to provide financial and rehabilitative support to victims of crime, regardless of the offender's conviction. While the Code of Criminal Procedure, 1973, includes provisions, states are now mandated to establish specific victim compensation funds. This trend reflects a shift towards victim-centric justice, recognizing that victims need more than just prosecution of offenders; they need support for recovery and rehabilitation.",
-    "source": "Code of Criminal Procedure, 1973, Section 357A. State Victim Compensation Schemes. Relevant IPC Sections for various crimes.",
-    "url": "https://nalsa.gov.in/victim-compensation-scheme"
-  },
-  {
-    "title": "Prisoner's Rights: Upholding Dignity in Custody",
-    "description": "The rights of prisoners are increasingly under judicial scrutiny, with courts emphasizing humane treatment, access to legal aid, and the right to a speedy trial. Key concerns include custodial violence, overcrowding, and inadequate healthcare in prisons. The focus is on reforming prison conditions, ensuring undertrials' fundamental rights are protected, and promoting rehabilitation over mere punishment. This trend reflects a commitment to the principle that incarceration should not strip individuals of their basic human dignity.",
-    "source": "Constitution of India, Articles 21, 22. Prisons Act, 1894 (under review). Relevant IPC Sections: 330, 331 (Custodial Violence).",
-    "url": "https://www.nhrc.nic.in/press-release/nhrc-guidelines-human-rights-training-prison-officials"
-  },
-  {
-    "title": "Decriminalization of Minor Offences: Easing Legal Burden",
-    "description": "India is gradually moving towards decriminalizing minor economic and procedural offences, particularly those that do not involve serious harm or fraud. The aim is to reduce the burden on the judicial system, allow courts to focus on serious crimes, and promote ease of doing business. This shift involves converting certain criminal penalties into monetary fines or civil liabilities, reflecting a modern approach to regulation and enforcement, and ensuring proportionality in legal consequences.",
-    "source": "Specific amendments to various Acts (e.g., Companies Act, LLP Act, Environmental Acts). Recommendations by various committees.",
-    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1725345"
-  },
-  {
-    "title": "Right to Clean Environment: A Growing Legal Imperative",
-    "description": "The right to a clean and healthy environment is implicitly recognized as part of the right to life under Article 21 of the Constitution. Courts are increasingly taking a proactive stance on environmental protection, addressing issues like air and water pollution, deforestation, and waste management. Recent judgments impose stricter liabilities on polluters and emphasize sustainable development. This trend underscores India's commitment to ecological balance and safeguarding public health from environmental degradation.",
-    "source": "Constitution of India, Article 21. Environment (Protection) Act, 1986. Water (Prevention and Control of Pollution) Act, 1974. Air (Prevention and Control of Pollution) Act, 1981.",
-    "url": "https://moef.gov.in/acts-rules/"
-  },
-  {
-    "title": "Domestic Violence: Strengthening Protection for Survivors",
-    "description": "The Protection of Women from Domestic Violence Act, 2005 (PWDVA), provides civil remedies for women facing abuse, including physical, emotional, sexual, verbal, and economic violence. Recent amendments and judicial interpretations are strengthening its implementation, focusing on timely protection orders, financial support, and access to shelter. The emphasis is on early intervention, comprehensive support for survivors, and holding abusers accountable, moving beyond just physical harm to acknowledge all forms of domestic abuse.",
-    "source": "Protection of Women from Domestic Violence Act, 2005. Relevant IPC Sections: 498A (Cruelty by Husband or Relatives).",
-    "url": "https://wcd.nic.in/sites/default/files/domestic%20violence%20act.pdf"
-  },
-  {
-    "title": "POCSO Act: Enhancing Child Protection and Safety",
-    "description": "The Protection of Children from Sexual Offences (POCSO) Act, 2012, is a comprehensive law safeguarding children from sexual abuse and exploitation. Recent amendments have made penalties more stringent, including death penalty for aggravated sexual assault. The act provides child-friendly judicial procedures and ensures support for victims. Ongoing efforts focus on improving reporting mechanisms, sensitizing law enforcement, and providing psychological support to child survivors, creating a safer environment for children.",
-    "source": "Protection of Children from Sexual Offences Act, 2012. Relevant IPC Sections for related offenses.",
-    "url": "https://wcd.nic.in/act/protection-children-sexual-offences-pocso-act-2012"
-  },
-  {
-    "title": "Right to Information (RTI): Transparency and Accountability in Governance",
-    "description": "The Right to Information Act, 2005, empowers citizens to access information held by public authorities, promoting transparency and accountability in governance. While a powerful tool, its implementation faces challenges like delays, denial of information, and safety concerns for activists. The ongoing trend involves leveraging digital platforms for RTI applications, ensuring timely disclosure, and strengthening the independence of information commissions, ensuring citizens can effectively monitor public affairs.",
-    "source": "Right to Information Act, 2005. Department of Personnel & Training (DoPT).",
+    "title": "Right to Information: Your Key to Transparency",
+    "description": "The Right to Information (RTI) Act, 2005, empowers every citizen to seek information from government authorities. This landmark legislation promotes transparency and accountability in governance, allowing citizens to scrutinize public decisions and records. You can request documents, policies, or explanations from public bodies within a stipulated timeframe. It's a powerful tool for civic engagement and holding officials answerable.",
+    "source": "Department of Personnel & Training (DoPT), The Right to Information Act, 2005",
     "url": "https://rti.gov.in/"
   },
   {
-    "title": "Fake News and Misinformation: Battling Digital Deception",
-    "description": "The spread of fake news and misinformation poses a significant challenge to public discourse and social harmony. While there isn't a specific 'fake news law,' various provisions under the IT Act and IPC are used to address harmful content. The government is exploring regulatory frameworks, including fact-checking units and stricter intermediary guidelines, to curb the dissemination of false information without curbing free speech. This aims to foster a more responsible and truthful digital information environment.",
-    "source": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021. Relevant IPC Sections: 153A, 295A, 499, 505.",
-    "url": "https://www.meity.gov.in/content/it-rules-2021"
+    "title": "Mental Healthcare: A Right, Not a Stigma",
+    "description": "The Mental Healthcare Act, 2017, decriminalizes attempted suicide and ensures that every person has the right to access mental healthcare services. It emphasizes community-based treatment and prohibits discrimination against individuals with mental illness. The Act promotes humane treatment, consent, and the right to information regarding their care. It's a crucial step towards de-stigmatizing mental health and ensuring dignified care.",
+    "source": "Ministry of Health and Family Welfare, The Mental Healthcare Act, 2017",
+    "url": "https://www.mohfw.gov.in/acts-and-rules"
   },
   {
-    "title": "Cybercrime Prevention: Protecting Against Digital Threats",
-    "description": "With increasing digital adoption, cybercrime prevention and victim protection are paramount. Laws like the Information Technology Act, 2000, address various cyber offenses, including hacking, data theft, online fraud, and cyberstalking. Recent efforts focus on enhancing cyber forensic capabilities, establishing dedicated cybercrime cells, and raising public awareness about online safety practices. The aim is to create a secure digital space, safeguarding individuals and businesses from evolving cyber threats.",
-    "source": "Information Technology Act, 2000. Relevant IPC Sections: 419, 420 (Cheating), 500 (Defamation), 509 (Insulting Modesty).",
-    "url": "https://www.cybercrime.gov.in/"
+    "title": "Anti-Ragging Laws: Ensuring Safe Campus Environments",
+    "description": "Ragging, a menace in educational institutions, is strictly prohibited under various state and central laws, including UGC regulations. Anti-ragging committees and helplines are mandated to prevent and address incidents. Penalties range from suspension to criminal prosecution under relevant IPC sections like 323, 324, 325, 326, 306. Students have the right to a harassment-free learning environment, and victims are encouraged to report incidents immediately.",
+    "source": "University Grants Commission (UGC) Regulations on Curbing the Menace of Ragging in Higher Educational Institutions, 2009; IPC Sections 323, 325, 306",
+    "url": "https://www.ugc.gov.in/page/Anti-Ragging.aspx"
   },
   {
-    "title": "Lok Adalats: Fast-Tracking Justice for All",
-    "description": "Lok Adalats (People's Courts) are an alternative dispute resolution mechanism in India, providing a forum for amicable settlement of disputes outside traditional courtrooms. They offer speedy, inexpensive justice, especially for minor civil and criminal cases (compoundable). Recent trends show increased emphasis on holding regular Lok Adalats to reduce judicial backlog and provide accessible justice to the common person, reflecting a commitment to efficient and citizen-friendly legal remedies.",
-    "source": "Legal Services Authorities Act, 1987. National Legal Services Authority (NALSA).",
-    "url": "https://nalsa.gov.in/lok-adalats"
+    "title": "Adoption Rights: A Path to Parenthood and Family",
+    "description": "Adoption in India is primarily governed by the Juvenile Justice (Care and Protection of Children) Act, 2015, for all religions, and additionally by the Hindu Adoptions and Maintenance Act, 1956, for Hindus. The Central Adoption Resource Authority (CARA) regulates and facilitates adoptions, ensuring child welfare. Prospective parents have the right to a transparent process, and adopted children gain full legal rights as biological children.",
+    "source": "Ministry of Women and Child Development, Juvenile Justice (Care and Protection of Children) Act, 2015; Hindu Adoptions and Maintenance Act, 1956",
+    "url": "https://cara.nic.in/"
   },
   {
-    "title": "Protection Against Hate Speech: Curbing Incitement and Promoting Harmony",
-    "description": "The rise of online platforms has amplified concerns about hate speech, which incites violence, discrimination, or contempt against specific groups. While freedom of speech is a fundamental right, it is subject to reasonable restrictions. Indian law addresses hate speech through various IPC sections. The ongoing debate centers on defining hate speech, effective regulation, and striking a balance between free expression and protecting vulnerable communities from inflammatory content that threatens social cohesion.",
-    "source": "Constitution of India, Article 19(2). Indian Penal Code, 1860, Sections 153A, 295A, 505. Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021.",
-    "url": "https://www.mha.gov.in/sites/default/files/Indian%20Penal%20Code.pdf"
+    "title": "Animal Welfare: Legal Protections for Animals",
+    "description": "The Prevention of Cruelty to Animals Act, 1960, is the primary legislation addressing animal welfare in India. It prohibits causing unnecessary pain or suffering to animals, outlines various forms of cruelty, and prescribes penalties. While enforcement remains a challenge, growing public awareness and judicial activism are pushing for stricter implementation and amendments. Citizens can report cruelty to authorities or animal welfare organizations.",
+    "source": "Ministry of Fisheries, Animal Husbandry & Dairying, The Prevention of Cruelty to Animals Act, 1960; IPC Sections 428, 429",
+    "url": "https://dahd.nic.in/content/prevention-cruelty-animals-act-1960"
   },
   {
-    "title": "Environmental Impact Assessment (EIA): Ensuring Sustainable Development",
-    "description": "Environmental Impact Assessment (EIA) is a crucial process for evaluating the potential environmental and social impacts of proposed projects before their approval. It aims to ensure that development is sustainable and does not cause irreversible ecological damage. Recent debates focus on strengthening public participation in EIA processes, ensuring independent assessments, and preventing dilution of environmental safeguards, emphasizing the need for robust environmental governance and accountability.",
-    "source": "Environment (Protection) Act, 1986. Environmental Impact Assessment Notification, 2006 (and subsequent amendments). Ministry of Environment, Forest and Climate Change.",
-    "url": "https://moef.gov.in/acts-rules/eia-notification-2006/"
+    "title": "Pre-arrest Bail: Understanding Anticipatory Bail",
+    "description": "Anticipatory bail, granted under Section 438 of the Code of Criminal Procedure, allows a person to seek bail even before being arrested, typically when they apprehend arrest on a non-bailable offense. It prevents harassment and unjustified detention. The court considers factors like the nature of the offense and the applicant's past record. It's a crucial right protecting individuals from frivolous arrests.",
+    "source": "Ministry of Law and Justice, Code of Criminal Procedure, 1973, Section 438",
+    "url": "https://legislative.gov.in/sites/default/files/A1974-02.pdf"
   },
   {
-    "title": "Right to Bail: Balancing Liberty and Justice",
-    "description": "The right to bail is a fundamental aspect of individual liberty, ensuring that no person is unnecessarily detained before conviction. However, it is often debated in high-profile cases and for specific offenses, balancing the accused's rights against public interest and the need to prevent absconding or tampering with evidence. Recent judicial pronouncements emphasize 'bail, not jail' as the norm, particularly for minor offenses, and address delays in granting bail, reaffirming individual liberty.",
-    "source": "Code of Criminal Procedure, 1973, Sections 436, 437, 438, 439. Constitution of India, Article 21.",
-    "url": "https://www.scobserver.in/journals/bail-jurisprudence-supreme-court-india/"
+    "title": "Good Samaritans: Legal Protection for Rescuers",
+    "description": "Recognizing the importance of encouraging timely assistance to accident victims, India has enshrined 'Good Samaritan Law' guidelines. These protect individuals who help accident victims from civil or criminal liability for injuries sustained by the victim during rescue. They also ensure Good Samaritans are not harassed by police or coerced into revealing their identity. This encourages citizens to offer help without fear.",
+    "source": "Ministry of Road Transport and Highways, Motor Vehicles (Amendment) Act, 2019, Section 134A",
+    "url": "https://morth.nic.in/mv-amendment-act-2019"
   },
   {
-    "title": "Food Safety and Standards: Protecting Public Health",
-    "description": "The Food Safety and Standards Act, 2006, regulates food manufacturing, storage, distribution, and sale to ensure safe and wholesome food for consumers. The Food Safety and Standards Authority of India (FSSAI) sets standards and enforces compliance. Recent trends involve stricter enforcement against adulteration, clearer labeling requirements, and increasing consumer awareness about food safety. This focus aims to reduce foodborne illnesses and build consumer trust in the food industry.",
-    "source": "Food Safety and Standards Act, 2006. Food Safety and Standards Authority of India (FSSAI). Relevant IPC Sections: 272, 273 (Adulteration of Food).",
-    "url": "https://www.fssai.gov.in/cms/food-safety-standards-act.php"
+    "title": "Right to Die with Dignity: Passive Euthanasia",
+    "description": "The Supreme Court of India has recognized the 'Right to Die with Dignity' as an intrinsic part of the fundamental Right to Life under Article 21, allowing passive euthanasia for terminally ill patients. This includes the right to execute an 'advance medical directive' or 'living will', specifying refusal of medical treatment in the future if they become incapacitated. This empowers individuals to make end-of-life choices.",
+    "source": "Supreme Court of India, Article 21 (Right to Life), Aruna Shanbaug & Common Cause vs Union of India judgments",
+    "url": "https://www.supremecourt.gov.in/judgments"
   },
   {
-    "title": "Right to Education (RTE): Ensuring Quality Learning for All",
-    "description": "The Right of Children to Free and Compulsory Education Act, 2009 (RTE Act), guarantees free and compulsory education to all children aged 6 to 14 years. It mandates government responsibility for ensuring accessibility, quality infrastructure, and teacher standards. Recent discussions focus on extending RTE to pre-primary and secondary levels, addressing learning outcomes, and ensuring inclusivity for disadvantaged children. The goal is to realize the constitutional promise of universal and equitable education.",
-    "source": "Right of Children to Free and Compulsory Education Act, 2009. Constitution of India, Article 21A.",
-    "url": "https://mhrd.gov.in/rte"
+    "title": "Whistleblower Protection: Safeguarding Informants",
+    "description": "The Whistleblowers Protection Act, 2014, aims to protect individuals who expose corruption or malpractices in public offices. It provides a mechanism for receiving complaints and inquiry into disclosures while protecting the identity of the whistleblower. While its implementation has seen delays, it's a vital tool to promote transparency and accountability in governance by encouraging citizens to report wrongdoing without fear of reprisal.",
+    "source": "Department of Personnel & Training (DoPT), The Whistleblowers Protection Act, 2014",
+    "url": "https://dopt.gov.in/sites/default/files/The%20Whistle%20Blowers%20Protection%20Act%2C%202014.pdf"
   },
   {
-    "title": "Medical Negligence: Holding Healthcare Providers Accountable",
-    "description": "The law concerning medical negligence holds doctors and hospitals accountable for professional errors causing harm to patients. Patients have the right to seek compensation under the Consumer Protection Act, 2019, or through civil suits. Recent trends show increased awareness among patients about their rights, leading to more cases and stricter judicial scrutiny of medical practices. This aims to improve healthcare standards, ensure patient safety, and provide redressal for victims of negligent care.",
-    "source": "Consumer Protection Act, 2019. Indian Penal Code, 1860, Sections 304A (Causing death by negligence), 336, 337, 338 (Causing hurt/grievous hurt by act endangering life).",
-    "url": "https://www.ncdrc.nic.in/html/consumer_protection_act.html"
+    "title": "Child Labour Prohibition: Protecting Innocence",
+    "description": "The Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 (amended in 2016), prohibits the employment of children below 14 years in any occupation and adolescents (14-18 years) in hazardous occupations. It aims to eliminate child labour and ensure children can access education. Strict penalties are imposed on offenders. Public vigilance and reporting are crucial to protect children from exploitation and ensure their right to childhood.",
+    "source": "Ministry of Labour & Employment, The Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 (Amended 2016)",
+    "url": "https://labour.gov.in/sites/default/files/Child%20Labour%20(Prohibition%20%26%20Regulation)%20Act%2C%201986.pdf"
   },
   {
-    "title": "Custodial Violence: Ending Abuse in State Custody",
-    "description": "Custodial violence, including torture and deaths in police or judicial custody, remains a grave concern in India. While the Constitution guarantees the right to life and dignity, victims of custodial violence often struggle for justice. Recent court rulings and proposed legislative changes aim to hold perpetrators accountable, enhance transparency in investigations, and mandate videography of interrogations. The push is to eradicate this human rights violation and ensure accountability of law enforcement agencies.",
-    "source": "Constitution of India, Article 21. Indian Penal Code, 1860, Sections 330, 331 (Voluntarily causing hurt/grievous hurt to extort confession). Code of Criminal Procedure, 1973 (procedural safeguards).",
-    "url": "https://nhrc.nic.in/press-release/nhrc-issues-advisory-custodial-violence"
+    "title": "Senior Citizens' Rights: Respect and Maintenance",
+    "description": "The Maintenance and Welfare of Parents and Senior Citizens Act, 2007, mandates adult children and relatives to provide maintenance to their parents and senior citizens who are unable to maintain themselves. It also provides for the establishment of old age homes and protection of their life and property. This Act seeks to ensure dignity and support for the elderly population, preventing neglect and abandonment.",
+    "source": "Ministry of Social Justice and Empowerment, The Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
+    "url": "https://socialjustice.gov.in/writereaddata/UploadFile/MaintenanceandWelfareofParentsAct.pdf"
   },
   {
-    "title": "Women's Property Rights: Ensuring Equal Inheritance and Ownership",
-    "description": "Indian law has made significant strides in ensuring women's equal property rights, particularly with amendments to the Hindu Succession Act, 1956, recognizing daughters as coparceners in joint family property. Despite legal advancements, challenges persist in practice due to societal norms and lack of awareness. The ongoing trend involves judicial activism and public awareness campaigns to ensure that women effectively exercise their rights to inherit, own, and control property, fostering economic empowerment and gender equality.",
-    "source": "Hindu Succession Act, 1956 (amended 2005). Indian Succession Act, 1925. Muslim Personal Law (Shariat) Application Act, 1937. Relevant: Married Women's Property Act, 1874.",
-    "url": "https://legislative.gov.in/sites/default/files/A1956-30.pdf"
+    "title": "Free Legal Aid: Access to Justice for All",
+    "description": "Article 39A of the Constitution mandates the state to provide free legal aid to ensure that no citizen is denied justice due to economic or other disabilities. The Legal Services Authorities Act, 1987, established National (NALSA) and State Legal Services Authorities to implement this. Eligible individuals can receive free legal counsel, representation, and advice, ensuring equal access to the judicial system, irrespective of financial status.",
+    "source": "Ministry of Law and Justice, Legal Services Authorities Act, 1987; Article 39A",
+    "url": "https://nalsa.gov.in/legal-services-authorities-act-1987"
   },
   {
-    "title": "Anti-Trafficking Laws: Combating Human Exploitation",
-    "description": "India has robust laws to combat human trafficking, a grave violation of human rights, primarily under the Indian Penal Code and the Immoral Traffic (Prevention) Act, 1956. Recent efforts focus on strengthening prevention, rescue, rehabilitation, and prosecution of traffickers. The proposed Anti-Trafficking Bill aims for a more comprehensive approach, including dedicated agencies and a victim-centric framework. The goal is to eradicate all forms of human exploitation, ensuring safety and dignity for vulnerable individuals.",
-    "source": "Indian Penal Code, 1860, Sections 370, 370A. Immoral Traffic (Prevention) Act, 1956. Ministry of Women and Child Development.",
-    "url": "https://wcd.nic.in/acts/prevention-trafficking"
+    "title": "Online Defamation: Protecting Your Reputation in Digital Age",
+    "description": "With the rise of social media, online defamation is a significant concern. Indian law treats online defamation similarly to offline defamation, making it a civil wrong and a criminal offense under IPC Section 499/500 and the IT Act. If false and malicious statements harming your reputation are published online, you can seek civil damages or initiate criminal proceedings. Awareness is key to safeguarding your digital reputation.",
+    "source": "Ministry of Electronics and Information Technology, Information Technology Act, 2000; IPC Sections 499, 500",
+    "url": "https://www.meity.gov.in/content/acts-and-rules"
   },
   {
-    "title": "Right to Privacy: Safeguarding Personal Space",
-    "description": "The right to privacy has been declared a fundamental right by the Supreme Court, inherent in Article 21 (Right to Life and Personal Liberty). This landmark ruling has far-reaching implications, impacting data collection, surveillance, and personal autonomy. While not absolute, it requires any state intrusion to be legal, necessary, and proportionate. The Digital Personal Data Protection Act further solidifies aspects of this right, ensuring citizens have greater control over their personal information.",
-    "source": "Constitution of India, Article 21. Puttaswamy Judgment (2017). Digital Personal Data Protection Act, 2023.",
-    "url": "https://www.scobserver.in/cases/right-to-privacy-case-page/"
+    "title": "Right to Peaceful Protest: Democratic Expression",
+    "description": "The right to assemble peacefully and without arms is a fundamental right under Article 19(1)(b) of the Constitution. This allows citizens to express their views, grievances, and dissent through peaceful protests. However, this right is subject to reasonable restrictions in the interest of public order and national security. It's crucial for a vibrant democracy, allowing citizens to hold the government accountable.",
+    "source": "Constitution of India, Article 19(1)(b) and 19(3); IPC Sections 141-151 (Unlawful Assembly)",
+    "url": "https://legislative.gov.in/constitution-of-india"
   },
   {
-    "title": "Whistleblower Protection: Encouraging Transparency and Accountability",
-    "description": "The Whistleblowers Protection Act, 2014, aims to protect individuals who expose corruption or malpractice in public offices. It provides a mechanism for receiving complaints and inquiry into disclosures, ensuring safeguards against victimization. However, its implementation has been slow, and the effectiveness is debated. The ongoing emphasis is on strengthening the legal framework, ensuring genuine protection for whistleblowers, and fostering a culture of transparency and accountability within governance.",
-    "source": "Whistleblowers Protection Act, 2014. Department of Personnel & Training (DoPT). Relevant IPC Sections: 186, 203, 211, 499 (Protection against false accusation/defamation).",
-    "url": "https://dopt.gov.in/sites/default/files/Whistle_Blowers_Protection_Act.pdf"
+    "title": "Police Accountability: Your Rights Against Misconduct",
+    "description": "Citizens have rights against police misconduct, including illegal detention, excessive force, or refusal to register an FIR. You can file a complaint with senior police officers, the State Human Rights Commission, or even approach the courts. The Supreme Court has laid down guidelines to ensure police accountability and respect for human rights during investigations and arrests. Knowing these avenues is vital for justice.",
+    "source": "Ministry of Home Affairs, Code of Criminal Procedure, 1973; IPC Sections 166A, 330, 331; Prakash Singh vs Union of India (Police Reforms case)",
+    "url": "https://www.humanrights.nic.in/"
   },
   {
-    "title": "Safe Workplaces for Women: Addressing Sexual Harassment",
-    "description": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (POSH Act), mandates safe working environments for women and provides a robust mechanism for addressing sexual harassment complaints. It requires internal complaints committees (ICCs) in organizations. Recent efforts focus on stricter compliance, sensitizing workplaces, and ensuring timely and fair redressal. The aim is to create respectful and secure professional spaces, fostering women's participation in the workforce.",
-    "source": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013. Relevant IPC Sections: 354, 354A, 509.",
-    "url": "https://wcd.nic.in/act/sexual-harassment-women-workplace-prevention-prohibition-and-redressal-act-2013"
+    "title": "Bail vs. Jail: Understanding Your Right to Liberty",
+    "description": "The principle 'bail is the rule, jail is the exception' underlines the importance of an individual's liberty. For bailable offenses, bail is a right. For non-bailable offenses, it's at the discretion of the court, considering factors like the severity of the crime, flight risk, and evidence tampering. The Code of Criminal Procedure outlines procedures for securing bail, allowing accused persons to remain free pending trial, except in serious cases.",
+    "source": "Ministry of Law and Justice, Code of Criminal Procedure, 1973, Sections 436, 437, 439",
+    "url": "https://legislative.gov.in/sites/default/files/A1974-02.pdf"
   },
   {
-    "title": "Road Safety Laws: Curbing Accidents and Ensuring Accountability",
-    "description": "With India having one of the highest road accident rates globally, road safety laws are a critical area of focus. The Motor Vehicles (Amendment) Act, 2019, introduced stricter penalties for traffic violations, enhanced motor vehicle registration norms, and provisions for driver safety. The trend involves increased enforcement, public awareness campaigns on safe driving practices, and efforts to improve road infrastructure to reduce accidents, aiming for safer commutes for all citizens.",
-    "source": "Motor Vehicles Act, 1988 (amended 2019). Relevant IPC Sections: 279, 304A (Rash driving, Causing death by negligence).",
-    "url": "https://morth.nic.in/motor-vehicles-act-and-rules"
+    "title": "Online Gaming Regulations: Player Protection and Fair Play",
+    "description": "With the boom in online gaming, the government is formulating regulations to ensure player protection, prevent addiction, and curb illegal betting. These regulations aim to promote responsible gaming, identify verifiable online games, and ensure transparent user policies. While still evolving, these measures seek to balance industry growth with consumer safety, offering recourse against unfair practices in the gaming ecosystem.",
+    "source": "Ministry of Electronics and Information Technology, Draft Online Gaming Rules (under IT Act, 2000)",
+    "url": "https://www.meity.gov.in/online-gaming-rules"
   },
   {
-    "title": "Transgender Rights: Towards Equality and Non-Discrimination",
-    "description": "The Transgender Persons (Protection of Rights) Act, 2019, prohibits discrimination against transgender individuals in various spheres like education, employment, and healthcare. It also grants the right to self-perceived gender identity. While a significant step, concerns exist regarding certain provisions. The ongoing trend is towards full social inclusion, ensuring dignity, and protecting the fundamental rights of transgender persons, moving beyond mere legal recognition to genuine equality.",
-    "source": "Transgender Persons (Protection of Rights) Act, 2019. NALSA v. Union of India Judgment (2014).",
-    "url": "https://socialjustice.gov.in/schemes/26"
+    "title": "Right to Health: Access to Healthcare Services",
+    "description": "While not explicitly a fundamental right, the right to health is implied under Article 21 (Right to Life) by judicial pronouncements. This means the state has an obligation to provide healthcare facilities. Initiatives like Ayushman Bharat aim to provide health insurance coverage. Patients have rights to informed consent, privacy, and humane treatment in hospitals. Advocacy continues for explicit constitutional recognition of the right to health.",
+    "source": "Ministry of Health and Family Welfare, Article 21 (Right to Life), National Health Policy 2017",
+    "url": "https://www.mohfw.gov.in/"
   },
   {
-    "title": "Right to Speedy Trial: Expediting Justice Delivery",
-    "description": "The right to a speedy trial is an integral part of the right to life and liberty under Article 21, ensuring that justice is not delayed indefinitely. However, judicial backlogs and procedural inefficiencies often lead to prolonged trials. Recent efforts focus on leveraging technology, increasing judicial strength, and reforming criminal procedure to reduce pendency. This trend aims to uphold fundamental rights by ensuring timely justice, preventing prolonged incarceration of undertrials, and improving public trust in the legal system.",
-    "source": "Constitution of India, Article 21. Code of Criminal Procedure, 1973 (procedural aspects). Bharatiya Nagarik Suraksha Sanhita, 2023 (new procedural law).",
-    "url": "https://www.livelaw.in/tags/right-to-speedy-trial"
+    "title": "Access to Public Services: Ensuring Timely Delivery",
+    "description": "Several states have enacted 'Right to Public Services' legislation, guaranteeing citizens timely delivery of notified public services (e.g., birth certificates, land records, driving licenses). If services are not delivered within the stipulated time, citizens can appeal, and defaulting officials may face penalties. This empowers citizens by making government services time-bound and accountable, reducing corruption and delays.",
+    "source": "State Specific Right to Public Services Acts (e.g., Madhya Pradesh Lok Seva Pradhan Ki Guarantee Adhiniyam, 2010)",
+    "url": "https://legislative.gov.in/state-acts"
   },
   {
-    "title": "Environmental Offences: Stricter Penalties for Polluters",
-    "description": "India is increasingly imposing stricter penalties for environmental offences, recognizing the severe impact of pollution and ecological destruction. Laws like the Environment (Protection) Act, 1986, and specific acts for air and water pollution, provide for fines and imprisonment. Recent judicial trends include holding corporate entities accountable and imposing 'polluter pays' principles. This aims to deter environmental crimes, promote corporate responsibility, and safeguard natural resources for future generations.",
-    "source": "Environment (Protection) Act, 1986. Water (Prevention and Control of Pollution) Act, 1974. Air (Prevention and Control of Pollution) Act, 1981. Relevant IPC Sections: 277, 278, 284, 285, 286, 426.",
-    "url": "https://moef.gov.in/acts-rules/"
+    "title": "Surrogacy Regulation: Ethical Practices and Rights",
+    "description": "The Surrogacy (Regulation) Act, 2021, and Assisted Reproductive Technology (Regulation) Act, 2021, regulate surrogacy and ART clinics in India. They prohibit commercial surrogacy, allowing only altruistic surrogacy for infertile Indian couples. The laws aim to protect the rights of the surrogate mother and the child, ensuring ethical practices and preventing exploitation. These are crucial steps in a rapidly evolving medical field.",
+    "source": "Ministry of Health and Family Welfare, The Surrogacy (Regulation) Act, 2021; The ART (Regulation) Act, 2021",
+    "url": "https://www.mohfw.gov.in/acts-and-rules"
   },
   {
-    "title": "Right to Live-in Relationships: Legal Recognition and Rights",
-    "description": "While not equivalent to marriage, live-in relationships are increasingly recognized by Indian courts, with partners accorded certain rights similar to married couples, particularly regarding maintenance and child custody. Courts have acknowledged the need to protect partners in such relationships, especially women, from exploitation and abandonment. This legal trend reflects evolving societal norms and aims to provide a safety net for individuals choosing alternative forms of partnership.",
-    "source": "Domestic Violence Act, 2005 (for 'domestic relationship'). Code of Criminal Procedure, 1973, Section 125 (Maintenance). Supreme Court judgments (e.g., D. Velusamy v. D. Patchaiammal).",
-    "url": "https://www.scobserver.in/journal/live-in-relationships-in-india-the-legal-landscape/"
+    "title": "Right to be Forgotten: Erasing Your Online Past",
+    "description": "The 'Right to be Forgotten' allows individuals to request search engines and data fiduciaries to delist or remove certain personal information that is no longer relevant, excessive, or accurate. While not explicitly codified in Indian law yet, judicial pronouncements and the Digital Personal Data Protection Act, 2023, implicitly support this right. It empowers individuals to control their digital identity and past information.",
+    "source": "Digital Personal Data Protection Act, 2023 (Section 17 - Right of Erasure); Various High Court judgments, Article 21",
+    "url": "https://www.meity.gov.in/data-protection"
   },
   {
-    "title": "Judicial Reforms: Towards Accessible and Efficient Courts",
-    "description": "Judicial reforms are a continuous process in India, aiming to enhance the accessibility, efficiency, and effectiveness of the justice system. Efforts include digitalization of courts (e-Courts project), alternative dispute resolution mechanisms, and procedural amendments to reduce delays. The recent overhaul of major criminal laws is part of this broader reform agenda. This trend emphasizes leveraging technology, simplifying processes, and improving infrastructure to ensure timely and affordable justice for all citizens.",
-    "source": "e-Courts Project. Legal Services Authorities Act, 1987. Bharatiya Nagarik Suraksha Sanhita, 2023.",
-    "url": "https://ecourts.gov.in/"
+    "title": "Labour Codes: Impact on Workers' Rights",
+    "description": "India has consolidated various labour laws into four codes: Code on Wages, Industrial Relations Code, Code on Social Security, and Occupational Safety, Health and Working Conditions Code. While aiming for simplification, concerns have been raised about potential impacts on workers' rights, especially regarding trade unions, strikes, and retrenchment. Understanding these new codes is vital for both employees and employers.",
+    "source": "Ministry of Labour & Employment, The Labour Codes 2020",
+    "url": "https://labour.gov.in/labour-codes"
   },
   {
-    "title": "Right to Vote: Ensuring Electoral Integrity",
-    "description": "The right to vote is a cornerstone of Indian democracy, ensuring citizens' participation in governance. Recent discussions and reforms focus on electoral integrity, including issues like voter registration, electronic voting machine (EVM) security, and curbing electoral malpractices like 'booth capturing' or voter intimidation. The Election Commission of India continually works to make elections free, fair, and accessible, upholding the sanctity of the democratic process and citizens' fundamental political right.",
-    "source": "Constitution of India, Articles 326. Representation of the People Act, 1950 & 1951. Election Commission of India.",
-    "url": "https://eci.gov.in/electoral-laws/the-representation-of-the-people-act-1950-rpa-1950/"
+    "title": "Prisoners' Rights: Humane Treatment and Fair Trial",
+    "description": "Even under detention, prisoners retain fundamental rights, including the right to life and dignity (Article 21), right to legal aid, right to speedy trial, and protection against torture. The Supreme Court has consistently intervened to ensure humane conditions, medical care, and family visits for prisoners. These rights are essential to uphold justice and prevent human rights abuses within correctional facilities.",
+    "source": "Ministry of Home Affairs, Prisons Act, 1894; Code of Criminal Procedure, 1973; Article 21",
+    "url": "https://www.humanrights.nic.in/publications/rights-prisoners"
   },
   {
-    "title": "Prevention of Corruption: Strengthening Anti-Graft Measures",
-    "description": "India is continuously strengthening its legal framework to combat corruption, a major impediment to good governance and development. The Prevention of Corruption Act, 1988 (amended 2018), penalizes giving and taking bribes, with stricter punishments. Recent efforts include leveraging technology for transparency, improving vigilance mechanisms, and protecting whistleblowers. The ongoing trend reflects a firm resolve to promote ethical conduct in public life and ensure accountability of public servants.",
-    "source": "Prevention of Corruption Act, 1988 (amended 2018). Lokpal and Lokayuktas Act, 2013. Relevant IPC Sections: 161, 165 (Repealed and covered by PC Act).",
-    "url": "https://www.cbi.gov.in/important-acts/prevention-corruption-act-1988"
+    "title": "Right to Safe Drinking Water: A Fundamental Need",
+    "description": "The right to safe drinking water is recognized as a part of the fundamental Right to Life under Article 21 by various judicial pronouncements. This implies a state obligation to ensure access to clean and potable water. While significant progress has been made through schemes like Jal Jeevan Mission, challenges remain. Citizens can advocate for this right and seek redressal against water contamination or scarcity.",
+    "source": "Ministry of Jal Shakti, Article 21 (Right to Life)",
+    "url": "https://jalshakti-ddws.gov.in/"
   },
   {
-    "title": "Intellectual Property Rights: Protecting Innovation and Creativity",
-    "description": "Intellectual Property Rights (IPR), including patents, copyrights, and trademarks, are crucial for fostering innovation and creativity. India's IPR laws (e.g., Patents Act, Copyright Act, Trademarks Act) protect creators' exclusive rights to their inventions, literary works, and brand identities. The trend involves streamlining IP registration, strengthening enforcement against infringement, and raising awareness, encouraging a culture of innovation and ensuring creators receive due recognition and reward.",
-    "source": "Patents Act, 1970. Copyright Act, 1957. Trademarks Act, 1999. Ministry of Commerce and Industry.",
-    "url": "https://ipindia.gov.in/laws-and-rules.htm"
+    "title": "Inter-faith Marriages: Protection Against Harassment",
+    "description": "Adults have the right to marry a person of their choice, irrespective of religion, as affirmed by various High Court and Supreme Court rulings. Instances of harassment against inter-faith couples by family or community members are illegal. Courts have emphasized that conversion for marriage purposes is not always required, and protection must be provided to such couples. Freedom to choose partner is integral to personal liberty.",
+    "source": "Supreme Court of India, Article 21 (Right to Life and Personal Liberty); IPC Sections 340, 342, 365 (Wrongful Confinement/Abduction)",
+    "url": "https://www.supremecourt.gov.in/judgments"
   },
   {
-    "title": "Right to Repair: Empowering Consumers and Promoting Sustainability",
-    "description": "The 'right to repair' movement is gaining momentum, advocating for consumers' ability to repair their own products or get them repaired easily, rather than being forced to buy new ones. This includes advocating for access to spare parts, tools, and repair manuals from manufacturers. While not yet a specific law, policy discussions are underway to introduce regulations. This trend aims to reduce e-waste, promote circular economy principles, and empower consumers with greater product longevity.",
-    "source": "Policy discussions by Department of Consumer Affairs. Potential amendments to Consumer Protection Act, 2019.",
-    "url": "https://consumeraffairs.nic.in/press-releases/dca-constitutes-committee-right-repair"
+    "title": "Road Safety: Victims' Rights and Compensation",
+    "description": "The Motor Vehicles (Amendment) Act, 2019, enhances victim protection in road accidents. It mandates compulsory insurance for vehicles, establishes a Motor Vehicle Accident Fund, and increases compensation for victims. Victims or their families have the right to claim compensation through Motor Accident Claims Tribunals (MACT). This aims to provide timely and adequate relief to those affected by road accidents.",
+    "source": "Ministry of Road Transport and Highways, Motor Vehicles (Amendment) Act, 2019",
+    "url": "https://morth.nic.in/mv-amendment-act-2019"
   },
   {
-    "title": "Street Vendor Protection: Securing Livelihoods and Dignity",
-    "description": "The Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014, aims to protect the rights of urban street vendors and regulate vending activities. It mandates town vending committees to identify vending zones and issue licenses, preventing arbitrary evictions. The ongoing challenge is effective implementation, ensuring vendors are not harassed, have designated spaces, and can conduct their business with dignity, recognizing their vital contribution to urban economies.",
-    "source": "Street Vendors (Protection of Livelihood and Regulation of Street Vending) Act, 2014. Ministry of Housing and Urban Affairs.",
-    "url": "https://mohua.gov.in/acts-rules/street-vendors-act"
+    "title": "Workplace Safety: Ensuring a Safe Working Environment",
+    "description": "The Occupational Safety, Health and Working Conditions Code, 2020, aims to consolidate laws relating to safety, health, and working conditions. Employers have a statutory duty to provide a safe workplace, conduct risk assessments, and provide protective equipment. Workers have the right to a safe environment and to report unsafe conditions. This code aims to reduce occupational hazards and improve industrial safety standards.",
+    "source": "Ministry of Labour & Employment, Occupational Safety, Health and Working Conditions Code, 2020",
+    "url": "https://labour.gov.in/labour-codes"
   },
   {
-    "title": "Right to Clean Water: Ensuring Access to a Basic Necessity",
-    "description": "Access to clean and safe drinking water is increasingly recognized as an essential component of the right to life under Article 21. While India has extensive water management policies, challenges remain in ensuring universal access and preventing pollution. The government's 'Jal Jeevan Mission' aims to provide tap water to all rural households. Legal trends include stricter enforcement against water pollution and judicial interventions to protect water bodies, ensuring this fundamental resource for all citizens.",
-    "source": "Constitution of India, Article 21. Water (Prevention and Control of Pollution) Act, 1974. Jal Jeevan Mission.",
-    "url": "https://jaljeevanmission.gov.in/"
+    "title": "Intellectual Property Rights: Protecting Your Creativity",
+    "description": "India's IP laws, including the Copyright Act, 1957, Patents Act, 1970, and Trademarks Act, 1999, protect creators' rights to their original works, inventions, and brands. These rights encourage innovation and creativity by granting exclusive usage. Knowing your IP rights is crucial for artists, innovators, and businesses to prevent unauthorized use of their creations and to leverage their intellectual assets.",
+    "source": "Ministry of Commerce and Industry, The Copyright Act, 1957; The Patents Act, 1970; The Trademarks Act, 1999",
+    "url": "https://ipindia.gov.in/"
   },
   {
-    "title": "Tenant Rights: Balancing Landlord-Tenant Interests",
-    "description": "Tenant rights in India are primarily governed by state-specific rent control acts, often favoring tenants but leading to complexities. The Model Tenancy Act, 2021, aims to modernize tenancy laws, creating a more balanced framework for both landlords and tenants. It proposes a fair rent authority, clear provisions for security deposits, and structured eviction processes. This shift seeks to formalize the rental housing market, reduce disputes, and encourage investment in rental properties.",
-    "source": "Model Tenancy Act, 2021. State Rent Control Acts. Relevant IPC Sections: 441 (Criminal Trespass), 403 (Dishonest Misappropriation).",
-    "url": "https://mohua.gov.in/upload/uploadfiles/files/Model_Tenancy_Act_2021.pdf"
+    "title": "Startup Employees' Rights: Fair Employment Practices",
+    "description": "As the startup ecosystem grows, ensuring fair employment practices for startup employees is crucial. While existing labour laws apply, the unique nature of startups can lead to issues like equity options, notice periods, and intellectual property ownership. Employees should understand their employment contracts thoroughly, including ESOPs and non-compete clauses, to protect their interests in a dynamic work environment.",
+    "source": "Ministry of Labour & Employment, Indian Contract Act, 1872; Shops and Establishments Acts (State specific)",
+    "url": "https://labour.gov.in/"
   },
   {
-    "title": "Data Localisation: Storing Indian Data Within India",
-    "description": "Data localisation is a trending policy where digital data collected from Indian citizens must be stored and processed within India's geographical boundaries. While not a standalone law, various sector-specific regulations and the Digital Personal Data Protection Act, 2023, include provisions encouraging or mandating it. Proponents argue it enhances data security, enables law enforcement access, and boosts local digital infrastructure. The debate balances national security with global data flows and business operations.",
-    "source": "Digital Personal Data Protection Act, 2023. RBI Data Storage Circular. Ministry of Electronics and Information Technology.",
-    "url": "https://www.meity.gov.in/content/digital-personal-data-protection-act-2023"
+    "title": "Caste-Based Discrimination: Prohibition and Penalties",
+    "description": "The Constitution of India prohibits discrimination on grounds of caste (Article 15), and the Scheduled Castes and the Scheduled Tribes (Prevention of Atrocities) Act, 1989 (PoA Act), provides stringent measures to prevent atrocities against SC/ST communities. It mandates special courts and provides for compensation to victims. This law is crucial for upholding dignity and ensuring justice for marginalized communities.",
+    "source": "Ministry of Social Justice and Empowerment, The SC and ST (Prevention of Atrocities) Act, 1989; Constitution of India, Article 15",
+    "url": "https://socialjustice.gov.in/acts-rules/15"
   },
   {
-    "title": "Online Content Regulation: Managing Digital Expression",
-    "description": "The regulation of online content is a significant legal and policy challenge, balancing freedom of expression with the need to curb harmful content like misinformation, hate speech, and incitement to violence. The Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, place greater responsibility on social media intermediaries to remove unlawful content. The ongoing trend involves refining these rules and enforcing accountability while safeguarding users' rights to legitimate online expression.",
-    "source": "Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021. Relevant IPC Sections: 153A, 295A, 499, 505.",
-    "url": "https://www.meity.gov.in/content/it-rules-2021"
+    "title": "Right to Speedier Trial: Timely Justice for All",
+    "description": "The right to a speedy trial is implicitly recognized as part of the fundamental Right to Life and Personal Liberty under Article 21 of the Constitution. Prolonged incarceration as an undertrial violates this right. Courts have consistently pushed for timely disposal of cases, including granting bail in cases of inordinate delay. This ensures justice is not denied due to systemic delays.",
+    "source": "Supreme Court of India, Code of Criminal Procedure, 1973; Article 21 (Right to Life)",
+    "url": "https://www.supremecourt.gov.in/judgments"
   },
   {
-    "title": "Protection of Journalists: Safeguarding Press Freedom",
-    "description": "The safety and protection of journalists are crucial for a free press and functioning democracy. While no specific central law exists, various IPC sections offer protection. Concerns persist regarding attacks, intimidation, and false cases against journalists. There's a growing demand for a dedicated law and stricter enforcement to ensure journalists can report without fear. This trend highlights the importance of press freedom and the need to protect those who uphold the public's right to know.",
-    "source": "Constitution of India, Article 19(1)(a). Relevant IPC Sections: 307, 323, 325, 332, 353 (Assault, Obstruction, etc.).",
-    "url": "https://www.presscouncil.nic.in/Content/17_act.aspx"
+    "title": "Online Transactions: Your Rights as E-consumer",
+    "description": "The Consumer Protection Act, 2019, specifically extends its ambit to e-commerce, bringing online transactions under its purview. E-consumers have rights against unfair trade practices, misleading advertisements on e-platforms, and defective products purchased online. E-commerce entities are now liable for product defects or non-delivery, and consumers can file complaints through online redressal mechanisms. Know your rights when shopping online.",
+    "source": "Ministry of Consumer Affairs, Food & Public Distribution, The Consumer Protection Act, 2019",
+    "url": "https://consumeraffairs.nic.in/sites/default/files/CP%20Act%202019.pdf"
   },
   {
-    "title": "Startup Compliance: Easing Regulatory Burdens",
-    "description": "India is focusing on easing the regulatory and legal compliance burden for startups to foster entrepreneurship and innovation. Initiatives include self-certification schemes, simplified labor and environmental compliances, and faster intellectual property registration processes. The aim is to create a more startup-friendly ecosystem, reducing red tape and allowing young businesses to focus on growth and job creation, rather than being bogged down by complex legal procedures.",
-    "source": "Startup India Action Plan. Various Acts (Companies Act, Labour Laws, Environmental Laws) with specific exemptions/relaxations for startups. Department for Promotion of Industry and Internal Trade (DPIIT).",
-    "url": "https://www.startupindia.gov.in/content/sih/en/startup-scheme.html"
+    "title": "Property Registration: Ensuring Clear Ownership",
+    "description": "Property registration under the Registration Act, 1908, is crucial for establishing clear ownership and preventing disputes. It involves registering documents like sale deeds, gift deeds, and mortgages with the sub-registrar. This process provides legal sanctity to transactions, makes them public, and helps prevent fraud. Knowing the process ensures your property rights are legally recognized and protected.",
+    "source": "Ministry of Law and Justice, The Registration Act, 1908; Transfer of Property Act, 1882",
+    "url": "https://legislative.gov.in/acts"
+  },
+  {
+    "title": "Child Marriage Prohibition: Safeguarding Childhood",
+    "description": "The Prohibition of Child Marriage Act, 2006, prohibits marriage below the age of 18 for girls and 21 for boys. It declares such marriages voidable and provides for penalties for those who solemnize, promote, or participate in child marriages. The Act aims to protect children from exploitation, ensure their right to education, and promote their overall well-being. Reporting child marriage is a civic duty.",
+    "source": "Ministry of Women and Child Development, The Prohibition of Child Marriage Act, 2006",
+    "url": "https://www.wcd.nic.in/acts/prohibition-child-marriage-act-2006"
+  },
+  {
+    "title": "Right to Vote: Your Democratic Power",
+    "description": "The right to vote is a constitutional right, allowing every citizen above 18 years of age to elect their representatives. This fundamental pillar of democracy empowers individuals to shape governance and hold leaders accountable. It is crucial to register as a voter and exercise this right responsibly, participating actively in the democratic process and influencing public policy through your ballot.",
+    "source": "Election Commission of India, Constitution of India, Article 326; Representation of the People Act, 1950 & 1951",
+    "url": "https://eci.gov.in/"
+  },
+  {
+    "title": "RERA Act: Protecting Homebuyers' Rights",
+    "description": "The Real Estate (Regulation and Development) Act, 2016 (RERA), brought much-needed transparency and accountability to the real estate sector. It mandates registration of projects and real estate agents, ensures timely delivery, and provides a robust grievance redressal mechanism for homebuyers. RERA protects homebuyers from builder delays, fraudulent practices, and ensures their investment is safe, empowering them in a historically unregulated market.",
+    "source": "Ministry of Housing and Urban Affairs, The Real Estate (Regulation and Development) Act, 2016",
+    "url": "https://mohua.gov.in/real-estate-rera-act-2016"
   }
 ]

@@ -1,380 +1,302 @@
 [
   {
-    "title": "Amicable Split: Mutual Consent Divorce",
-    "description": "Rahul and Priya, married for five years, realized their differences were irreconcilable. They decided to part ways amicably, filing for a mutual consent divorce. Indian law allows couples to seek divorce by mutual agreement after one year of marriage, provided they genuinely wish to dissolve it. This process involves two court appearances with a cooling-off period in between, ensuring both parties have time to reconsider. It streamlines separation, making it less adversarial and more dignified for both individuals.",
+    "title": "Amicable Split? Know Your Mutual Consent Divorce Rights",
+    "description": "If both spouses agree to separate, Indian law allows for divorce by mutual consent. This process, governed by the Hindu Marriage Act, involves two motions with a cooling-off period, typically six to eighteen months, to ensure the decision is not impulsive. It streamlines the divorce process, saving time and emotional distress compared to contested divorces. Both parties must resolve issues like child custody, maintenance, and property division beforehand.",
     "source": "Hindu Marriage Act, 1955, Section 13B",
-    "url": "https://indiankanoon.org/doc/112676/"
+    "url": "https://indiankanoon.org/doc/885698/#section-13B"
   },
   {
-    "title": "Child's Best Interest: Custody Battles",
-    "description": "Following their divorce, Sameer and Anjali were locked in a bitter dispute over their daughter Maya's custody. Indian courts prioritize the child's welfare above all else when deciding custody matters. Factors like the child's age, preference (if mature enough), parents' financial stability, moral character, and living environment are considered. The goal is to ensure the child receives the best possible upbringing and environment, whether through sole custody to one parent or shared custody arrangements, always safeguarding the child's future.",
-    "source": "Guardians and Wards Act, 1890; Hindu Minority and Guardianship Act, 1956",
-    "url": "https://indiankanoon.org/doc/1749503/"
+    "title": "Who Gets the Kids? Child Custody Laws Explained",
+    "description": "When parents divorce, the court's primary concern for child custody is the child's welfare, not the parents' wishes. Courts consider factors like the child's age, gender, preference (if mature enough), parental capacity, and emotional bond. Both parents have rights, and joint custody or visitation rights are common. The Guardian and Wards Act along with personal laws govern these decisions, ensuring the child's best interests are paramount for their upbringing and well-being.",
+    "source": "Guardian and Wards Act, 1890; Hindu Minority and Guardianship Act, 1956",
+    "url": "https://indiankanoon.org/doc/1359280/#guard_wards_act & https://indiankanoon.org/doc/1715494/#hmga"
   },
   {
-    "title": "Daughter's Equal Share: Inheritance Rights",
-    "description": "After her father's demise, Riya was shocked when her brothers claimed exclusive rights to the ancestral property, denying her a share. However, the Hindu Succession (Amendment) Act, 2005, significantly changed this. Daughters now have equal coparcenary rights in ancestral property by birth, just like sons. This means Riya has an equal right to her father's self-acquired and ancestral property, ensuring gender equality in inheritance matters. She can legally claim her rightful share, challenging any discriminatory practices.",
-    "source": "Hindu Succession Act, 1956 (Amended 2005), Section 6",
-    "url": "https://indiankanoon.org/doc/1063630/"
+    "title": "Financial Support After Divorce: Understanding Alimony",
+    "description": "Indian law provides for financial support, or alimony, for a spouse unable to maintain themselves after divorce. This can be a one-time lump sum payment or periodic payments, decided by the court based on factors like the duration of the marriage, lifestyle, earning capacity of both parties, and responsibilities. Both wives and husbands can seek maintenance. The goal is to ensure the financially weaker spouse can maintain a reasonable standard of living post-divorce.",
+    "source": "Hindu Marriage Act, 1955, Section 25; Code of Criminal Procedure, 1973, Section 125",
+    "url": "https://indiankanoon.org/doc/885698/#section-25 & https://indiankanoon.org/doc/1727788/#section-125"
   },
   {
-    "title": "Wife's Right: Maintenance After Divorce",
-    "description": "Poonam, a homemaker, found herself in a vulnerable position after her divorce, with no independent source of income. Indian law provides for the right to maintenance for a wife, and sometimes even the husband, after divorce, if they are unable to support themselves. The court considers factors like the parties' financial status, lifestyle, and earning capacity. This ensures that a spouse, especially one who sacrificed their career for the family, isn't left destitute post-separation, providing essential financial security.",
-    "source": "Code of Criminal Procedure, 1973, Section 125; Hindu Marriage Act, 1955, Section 25",
-    "url": "https://indiankanoon.org/doc/593335/"
-  },
-  {
-    "title": "Protecting From Abuse: Domestic Violence Act",
-    "description": "Seema endured years of physical and emotional abuse from her husband. The Protection of Women from Domestic Violence Act, 2005, offers a crucial lifeline. This law protects women from various forms of domestic violence – physical, emotional, sexual, verbal, and economic – within a domestic relationship. Seema can seek protection orders, residence orders (staying in the shared household), monetary relief, and even custody orders for children, providing immediate legal recourse and safeguarding her well-being.",
+    "title": "Stop the Abuse: Your Rights Under Domestic Violence Law",
+    "description": "The Protection of Women from Domestic Violence Act, 2005, safeguards women from various forms of abuse: physical, emotional, verbal, sexual, and economic. A woman experiencing violence, or anyone on her behalf, can file a complaint. The law allows for protection orders, residence orders (staying in the shared household), monetary relief, and custody orders for children. It aims to provide immediate relief and prevent further harm, ensuring safety and dignity for victims.",
     "source": "Protection of Women from Domestic Violence Act, 2005",
-    "url": "https://indiankanoon.org/doc/1844979/"
+    "url": "https://indiankanoon.org/doc/1769188/"
   },
   {
-    "title": "Legalizing Love: Special Marriage Act",
-    "description": "Anand and Sara, from different religious backgrounds, wanted to marry without converting. The Special Marriage Act, 1954, allowed them to do just that. This Act provides a secular option for marriage registration, irrespective of the parties' religion, caste, or creed. It ensures that their union is legally recognized, providing them with all the rights and responsibilities of a married couple under Indian law, promoting interfaith and inter-caste marriages without religious ceremonies.",
+    "title": "Equal Share: Daughters' Rights to Parental Property",
+    "description": "Following amendments to the Hindu Succession Act, daughters now have equal coparcenary rights in ancestral property as sons, irrespective of their marital status. This means a daughter has the same birthright to her father's ancestral property as a son, and she can demand a partition. This landmark change ensures gender equality in inheritance, empowering women economically and recognizing their rightful share in family assets. It applies retrospectively if the father was alive on the date of amendment.",
+    "source": "Hindu Succession Act, 1956, Section 6 (as amended in 2005)",
+    "url": "https://indiankanoon.org/doc/171343/#section-6"
+  },
+  {
+    "title": "Live-in, Still Covered? Maintenance Rights for Partners",
+    "description": "While not legally recognized as marriage, live-in relationships are increasingly acknowledged by Indian courts for certain rights. If a live-in relationship is 'in the nature of marriage' (long-term, shared household, public recognition), a female partner may be entitled to maintenance under the Domestic Violence Act if she faces abuse or abandonment. Courts examine the duration, intent, and shared responsibilities to determine eligibility for protection and financial support, providing a safety net for vulnerable partners.",
+    "source": "Protection of Women from Domestic Violence Act, 2005; various Supreme Court judgments",
+    "url": "https://indiankanoon.org/doc/1769188/"
+  },
+  {
+    "title": "Building Families: Navigating Adoption in India",
+    "description": "Adoption in India is governed by the Hindu Adoption and Maintenance Act, 1956 (for Hindus, Jains, Sikhs, Buddhists) and the Juvenile Justice (Care and Protection of Children) Act, 2015, which is secular and governs adoptions by non-Hindus or inter-country adoptions. Prospective parents must meet eligibility criteria regarding age, marital status, and financial stability. The process involves CARA (Central Adoption Resource Authority) for transparency and ensuring the child's best interests, creating a legal and loving family.",
+    "source": "Hindu Adoption and Maintenance Act, 1956; Juvenile Justice (Care and Protection of Children) Act, 2015",
+    "url": "https://indiankanoon.org/doc/1769188/ & https://indiankanoon.org/doc/106954277/"
+  },
+  {
+    "title": "Was Your Marriage Void? Understanding Annulment",
+    "description": "Annulment declares a marriage legally void or voidable from its inception, as if it never happened. Grounds for annulment include bigamy, mental unsoundness, non-consummation due to impotence, underage marriage, fraud, or force. Unlike divorce, which ends a valid marriage, annulment declares it invalid from the start. It's crucial to understand the specific grounds under personal laws (e.g., Hindu Marriage Act) to determine if your marriage can be annulled based on these severe incapacities or improprieties.",
+    "source": "Hindu Marriage Act, 1955, Section 11 & 12",
+    "url": "https://indiankanoon.org/doc/885698/#section-11 & https://indiankanoon.org/doc/885698/#section-12"
+  },
+  {
+    "title": "Bringing Them Back: Restitution of Conjugal Rights",
+    "description": "When one spouse withdraws from the other's society without a valid reason, the aggrieved spouse can seek a court order for 'restitution of conjugal rights.' This unique provision aims to preserve the marriage by compelling the withdrawing spouse to return and resume marital cohabitation. If the order is not complied with, it can later serve as a ground for divorce. However, courts are cautious, ensuring it's not used as a tool for harassment and respects individual liberty.",
+    "source": "Hindu Marriage Act, 1955, Section 9; Special Marriage Act, 1954, Section 22",
+    "url": "https://indiankanoon.org/doc/885698/#section-9 & https://indiankanoon.org/doc/1640523/#section-22"
+  },
+  {
+    "title": "Say No to Dowry: Understanding Your Rights & Penalties",
+    "description": "Demanding or giving dowry is a criminal offense in India under the Dowry Prohibition Act, 1961. Dowry refers to any property or valuable security given or agreed to be given at or before or any time after the marriage in connection with the marriage. Offenders can face imprisonment and fines. This law aims to curb the social evil of dowry, protecting brides from exploitation and harassment. Women can report such demands to the police or seek legal recourse, ensuring their safety and dignity.",
+    "source": "Dowry Prohibition Act, 1961; Indian Penal Code (IPC) Sections 498A & 304B",
+    "url": "https://indiankanoon.org/doc/1649980/ & https://indiankanoon.org/doc/1018610/ & https://indiankanoon.org/doc/607519/"
+  },
+  {
+    "title": "Make it Official: Why Register Your Marriage",
+    "description": "Registering your marriage is crucial for legal recognition and securing rights. In India, marriages can be registered under the Hindu Marriage Act, 1955 (for Hindus, Sikhs, Jains, Buddhists) or the Special Marriage Act, 1954 (for inter-faith or civil marriages). Registration provides proof of marriage, essential for obtaining passports, visas, claiming inheritance, and maintenance. It also helps prevent bigamy and ensures legal protection for both spouses, particularly women, solidifying their marital status.",
+    "source": "Hindu Marriage Act, 1955; Special Marriage Act, 1954",
+    "url": "https://indiankanoon.org/doc/885698/ & https://indiankanoon.org/doc/1640523/"
+  },
+  {
+    "title": "One Spouse Only: The Law Against Bigamy",
+    "description": "In India, for communities governed by the Hindu Marriage Act, bigamy (marrying a second time while the first marriage is still legally valid) is a criminal offense. The second marriage is void. Penalties can include imprisonment and fines. While personal laws vary, most Indian laws prohibit bigamy. This provision protects the sanctity of marriage and prevents exploitation. Individuals contemplating remarriage must ensure their previous marriage is legally dissolved through divorce or annulment to avoid legal repercussions.",
+    "source": "Hindu Marriage Act, 1955, Section 5(i) & 17; Indian Penal Code (IPC) Sections 494 & 495",
+    "url": "https://indiankanoon.org/doc/885698/#section-17 & https://indiankanoon.org/doc/1841364/ & https://indiankanoon.org/doc/1649980/"
+  },
+  {
+    "title": "Love Beyond Law: Rights of Children Born Out of Wedlock",
+    "description": "Indian law increasingly grants rights to children born outside of a valid marriage, moving towards a more inclusive approach. While traditional Hindu law provided limited inheritance rights, modern interpretations and secular laws like the Code of Criminal Procedure, Section 125, ensure they can claim maintenance from their biological father. For property, courts often lean towards granting inheritance rights, particularly self-acquired property, ensuring no child is denied basic necessities or a share in their father's estate solely due to parental marital status.",
+    "source": "Code of Criminal Procedure, 1973, Section 125; various Supreme Court judgments",
+    "url": "https://indiankanoon.org/doc/1727788/#section-125 & https://indiankanoon.org/doc/1841364/"
+  },
+  {
+    "title": "Love Across Faiths: How Special Marriage Act Works",
+    "description": "The Special Marriage Act, 1954, provides a secular option for marriage, especially popular for inter-faith couples or those who prefer a civil ceremony over religious rituals. It allows any two individuals to marry regardless of their religion, caste, or creed. The process involves a 30-day notice period for objections, after which the marriage is solemnized by a Marriage Officer. This Act offers a uniform civil law framework for marriage, divorce, and succession, ensuring legal recognition and rights for diverse unions.",
     "source": "Special Marriage Act, 1954",
-    "url": "https://indiankanoon.org/doc/1769741/"
+    "url": "https://indiankanoon.org/doc/1640523/"
   },
   {
-    "title": "Adoption for All: Legal Adoption Process",
-    "description": "After years of trying, Rohan and Neha decided to adopt. India's legal framework for adoption, primarily through the Hindu Adoption and Maintenance Act, 1956 (for Hindus) and CARA guidelines (for all), ensures a streamlined and child-centric process. They followed procedures like registering with a recognized agency, home study, and court approval. This robust system safeguards the child's rights and well-being, providing a loving family while fulfilling the parents' dream, ensuring ethical and legal adoptions.",
-    "source": "Hindu Adoption and Maintenance Act, 1956; CARA Guidelines",
-    "url": "https://indiankanoon.org/doc/1653139/"
+    "title": "Who Cares for the Kids? Understanding Guardianship",
+    "description": "Guardianship laws determine who has legal authority over a minor's person and property. Under the Hindu Minority and Guardianship Act, 1956, the father is typically the natural guardian, followed by the mother. However, recent judgments emphasize the mother's equal right, especially for children below five. The Guardian and Wards Act, 1890, applies to all communities, focusing on the child's welfare as paramount. Courts appoint guardians to ensure a minor's proper care, upbringing, and protection of their assets until they become adults.",
+    "source": "Hindu Minority and Guardianship Act, 1956; Guardian and Wards Act, 1890",
+    "url": "https://indiankanoon.org/doc/1715494/ & https://indiankanoon.org/doc/1359280/"
   },
   {
-    "title": "Void Marriage: Challenging Validity",
-    "description": "Prakash discovered his wife was already married when they tied the knot, rendering their marriage invalid. Indian law specifies conditions for a valid marriage, such as monogamy. A marriage performed while one party has a living spouse is 'void ab initio,' meaning it's invalid from the start. Prakash can seek a declaration of nullity from the court. This legal provision protects individuals from bigamy and ensures the sanctity of marital institutions, providing remedies for such fraudulent unions.",
-    "source": "Hindu Marriage Act, 1955, Section 11",
-    "url": "https://indiankanoon.org/doc/952516/"
+    "title": "Plan Your Legacy: Why Write a Will",
+    "description": "A Will (testamentary succession) is a legal document specifying how your property should be distributed after your death. It allows you to designate beneficiaries, allocate assets, and appoint executors, ensuring your wishes are honored. Without a Will, property is distributed according to intestate succession laws, which can be complex and may not align with your desires, potentially causing family disputes. Drafting a Will provides clarity, prevents future conflicts, and protects your loved ones' interests.",
+    "source": "Indian Succession Act, 1925",
+    "url": "https://indiankanoon.org/doc/102029/"
   },
   {
-    "title": "Restitution of Conjugal Rights: Seeking Reunion",
-    "description": "When his wife, Meera, left him without a valid reason, Sanjeev felt distraught. He filed a petition for restitution of conjugal rights. This legal provision allows a spouse who has been deserted without reasonable cause to seek a court order compelling the other spouse to return and resume marital cohabitation. While often seen as controversial, it aims to preserve the marriage by encouraging reconciliation, giving a chance for couples to resolve differences before resorting to divorce.",
-    "source": "Hindu Marriage Act, 1955, Section 9",
-    "url": "https://indiankanoon.org/doc/1628173/"
+    "title": "No Will? Here’s How Your Property is Divided",
+    "description": "When a person dies without a valid Will (intestate), their property is distributed according to specific laws based on their religion. For Hindus, the Hindu Succession Act, 1956, governs this, prioritizing Class I heirs (spouse, children, mother) before others. For Muslims, it's Sharia law principles. Christians and Parsis are governed by the Indian Succession Act, 1925. These laws aim to ensure a fair distribution among legal heirs, though the process can be lengthy and complex without a clear Will.",
+    "source": "Hindu Succession Act, 1956; Indian Succession Act, 1925; Muslim Personal Law (Sharia Application) Act, 1937",
+    "url": "https://indiankanoon.org/doc/171343/ & https://indiankanoon.org/doc/102029/ & https://indiankanoon.org/doc/1990497/"
   },
   {
-    "title": "Ancestral Property: Birthright for Sons and Daughters",
-    "description": "After her father passed, Kavya learned that as a daughter, she was denied a share in the ancestral property, unlike her brothers. However, the Hindu Succession (Amendment) Act, 2005, significantly changed this. Daughters now have equal coparcenary rights in ancestral property by birth, just like sons. This means Kavya has an equal right to her father's self-acquired and ancestral property, ensuring gender equality in inheritance matters. She can legally claim her rightful share, challenging any discriminatory practices.",
-    "source": "Hindu Succession Act, 1956 (Amended 2005), Section 6",
-    "url": "https://indiankanoon.org/doc/1063630/"
-  },
-  {
-    "title": "Guardianship: Protecting Minors",
-    "description": "Following her parents' tragic accident, young Ritu needed a legal guardian to manage her affairs and welfare. The Guardians and Wards Act, 1890, along with personal laws, governs the appointment of guardians for minors. A court appoints a guardian based on the child's best interests, considering their welfare, upbringing, and property management. This ensures that vulnerable minors have a legal protector who can make decisions on their behalf, safeguarding their future and assets until they reach adulthood.",
-    "source": "Guardians and Wards Act, 1890",
-    "url": "https://indiankanoon.org/doc/1749503/"
-  },
-  {
-    "title": "Wife's Right to Residence: Shared Household",
-    "description": "After a dispute, Rohit asked his wife, Pooja, to leave their matrimonial home. Pooja, however, has a legal right to reside in the 'shared household' under the Domestic Violence Act. This right extends to the house where she lived with her husband or in-laws at any point. The court can pass residence orders preventing her eviction or allowing her to return, ensuring she isn't rendered homeless, especially if dependent, providing crucial protection against marital homelessness.",
-    "source": "Protection of Women from Domestic Violence Act, 2005, Section 17",
-    "url": "https://indiankanoon.org/doc/1844979/"
-  },
-  {
-    "title": "Child Marriage: Illegal and Punishable",
-    "description": "When 15-year-old Aarti was forced into marriage by her family, her neighbor intervened, knowing it was illegal. The Prohibition of Child Marriage Act, 2006, declares marriages where either party is below the legal age (18 for girls, 21 for boys) as voidable at the option of the minor. It also makes it a cognizable and non-bailable offense for those who solemnize, promote, or participate in such marriages, aiming to eliminate this harmful practice and protect children's futures.",
+    "title": "Too Young to Marry: The Law Against Child Marriage",
+    "description": "The Prohibition of Child Marriage Act, 2006, declares marriages where either the bride is under 18 or the groom is under 21 years of age as voidable at the option of the minor. It imposes strict penalties on those who solemnize, promote, or participate in child marriages. The law aims to protect children from early marriage, ensuring their right to education, health, and a full childhood, preventing the social and physical harm associated with such practices.",
     "source": "Prohibition of Child Marriage Act, 2006",
-    "url": "https://indiankanoon.org/doc/1720816/"
+    "url": "https://indiankanoon.org/doc/1973634/"
   },
   {
-    "title": "Alimony for Husband: Gender-Neutral Maintenance",
-    "description": "When Kavish, a software engineer, lost his job due to illness and his wife, a successful doctor, initiated divorce, he worried about his financial future. While less common, Indian law, under the Hindu Marriage Act, 1955, also allows for the husband to claim maintenance from his wife if he is unable to support himself and she has sufficient means. This provision ensures that financial support is not strictly gender-biased, promoting fairness in post-divorce financial arrangements for both spouses.",
-    "source": "Hindu Marriage Act, 1955, Section 24 & 25",
-    "url": "https://indiankanoon.org/doc/1063630/"
+    "title": "NRI Divorce: Navigating Indian Laws from Abroad",
+    "description": "NRIs (Non-Resident Indians) seeking divorce have options: either file in the country of residence or in India, provided jurisdictional conditions are met (e.g., one spouse residing in India, or marriage solemnized in India). Indian courts apply personal laws (Hindu, Muslim, Christian) or the Special Marriage Act. It's crucial to understand issues like service of summons, enforcement of foreign decrees, and child custody implications across borders. Legal advice is essential to choose the appropriate jurisdiction and procedure.",
+    "source": "Code of Civil Procedure, 1908; relevant personal laws",
+    "url": "https://indiankanoon.org/doc/885698/ & https://indiankanoon.org/doc/1640523/"
   },
   {
-    "title": "Irretrievable Breakdown of Marriage: New Ground for Divorce",
-    "description": "Suresh and Lakshmi had been living separately for ten years, with no hope of reconciliation, yet lacked grounds for divorce. The Supreme Court has increasingly recognized 'irretrievable breakdown of marriage' as a ground for divorce under Article 142 of the Constitution, allowing courts to grant divorce in cases where the marriage has completely failed. While not yet a statutory ground under the HMA, this progressive interpretation aims to reduce prolonged suffering and allow parties to move on with their lives.",
-    "source": "Supreme Court Judgments (e.g., Shilpa Sailesh v. Varun Sreenivasan), Article 142, Constitution of India",
-    "url": "https://indiankanoon.org/doc/1709401/"
+    "title": "Inclusive Families: Rights of Transgender Persons",
+    "description": "The Transgender Persons (Protection of Rights) Act, 2019, aims to prevent discrimination against transgender individuals and affirm their rights. While specific family law provisions are still evolving, this Act provides legal recognition of their gender identity. This is a step towards ensuring their right to marry, adopt, and form families, though personal laws might still pose challenges. Courts are increasingly interpreting laws to be inclusive, pushing for legal recognition of gender-affirming marriages and parental rights.",
+    "source": "Transgender Persons (Protection of Rights) Act, 2019",
+    "url": "https://indiankanoon.org/doc/114979313/"
   },
   {
-    "title": "Live-in Relationships: Rights and Recognition",
-    "description": "Priya and Arjun had been in a long-term live-in relationship, and Priya worried about her rights if they separated. While not a marriage, Indian courts have increasingly recognized certain rights for partners in 'relationships in the nature of marriage,' especially concerning maintenance and shared household. The Domestic Violence Act, 2005, specifically includes such relationships, providing protection against abuse and the right to maintenance. This progressive stance offers a safety net for individuals in non-marital cohabitation.",
-    "source": "Protection of Women from Domestic Violence Act, 2005; Supreme Court Judgments",
-    "url": "https://indiankanoon.org/doc/1844979/"
-  },
-  {
-    "title": "Annulment of Marriage: Voidable Marriages",
-    "description": "When Reema discovered her husband had concealed a serious mental illness before marriage, she sought an annulment. A 'voidable marriage' under the Hindu Marriage Act, 1955, can be annulled by a court on specific grounds like non-consummation, fraud, force, or mental unsoundness of a spouse at the time of marriage. Annulment declares the marriage invalid from its inception, as if it never occurred, providing a legal remedy for unions entered into under false pretenses or incapacities.",
-    "source": "Hindu Marriage Act, 1955, Section 12",
-    "url": "https://indiankanoon.org/doc/1297693/"
-  },
-  {
-    "title": "Children Born Out of Live-in Relationships: Legitimacy and Rights",
-    "description": "Sunita and Ravi had a child during their long-term live-in relationship. When they separated, questions arose about their child's legitimacy and inheritance. Indian courts have held that children born out of long-term live-in relationships are legitimate and have a right to inherit their parents' property. This progressive view protects the child's rights, ensuring they are not discriminated against due to their parents' marital status, aligning with the principle of safeguarding a child's welfare.",
-    "source": "Supreme Court Judgments (e.g., S.P.S. Balasubramanyam v. Suruttayan, D. Velusamy v. D. Patchaiammal)",
-    "url": "https://indiankanoon.org/doc/81692/"
-  },
-  {
-    "title": "Cruelty as Ground for Divorce: Mental and Physical Abuse",
-    "description": "Rani suffered constant verbal abuse and harassment from her in-laws and husband, causing severe mental distress. Indian law recognizes 'cruelty' as a ground for divorce. Cruelty can be physical, mental, or emotional, making it unbearable for a spouse to live with the other. Evidence of such prolonged harassment, even without physical violence, can lead to divorce, providing a pathway out of toxic relationships and protecting an individual's mental and physical well-being.",
+    "title": "The Invisible Hurt: Divorce on Grounds of Mental Cruelty",
+    "description": "Mental cruelty is a valid and increasingly common ground for divorce under various personal laws, including the Hindu Marriage Act. It encompasses a wide range of behaviors that cause mental suffering, making it impossible for the aggrieved spouse to live with the other. This can include persistent nagging, false accusations, humiliation, neglect, or unreasonable behavior leading to emotional distress. Courts assess the specific circumstances, considering the sensitivity of the victim and the intensity and duration of the cruel conduct.",
     "source": "Hindu Marriage Act, 1955, Section 13(1)(ia)",
-    "url": "https://indiankanoon.org/doc/112676/"
+    "url": "https://indiankanoon.org/doc/885698/#section-13"
   },
   {
-    "title": "Pre-Nuptial Agreements: Limited Enforceability in India",
-    "description": "Before their wedding, Akash and Disha considered signing a pre-nuptial agreement to protect their individual assets. While popular in Western countries, pre-nuptial agreements have limited enforceability in India. They are generally not legally binding under personal laws, as marriage is considered a sacrament, not a contract. However, courts may consider the terms as evidence of mutual understanding, especially in divorce settlements, but cannot enforce them strictly, highlighting India's unique legal perspective on marriage.",
-    "source": "Indian Contract Act, 1872 (General principles); Hindu Marriage Act, 1955 (Implied principles)",
-    "url": "https://indiankanoon.org/doc/1063630/"
-  },
-  {
-    "title": "Inheritance of Self-Acquired Property: Will vs. Succession",
-    "description": "Mr. Sharma owned significant self-acquired property and wanted to ensure his property was distributed as per his wishes after his demise. He made a Will. Indian law allows individuals to dispose of their self-acquired property through a Will, overriding general succession laws. If a person dies 'intestate' (without a Will), the property is distributed according to succession laws applicable to their religion (e.g., Hindu Succession Act, Muslim Personal Law). A Will provides clarity and control over asset distribution.",
-    "source": "Indian Succession Act, 1925; Hindu Succession Act, 1956",
-    "url": "https://indiankanoon.org/doc/171804/"
-  },
-  {
-    "title": "Muslim Women's Rights: Divorce and Maintenance",
-    "description": "Fatima, a Muslim woman, sought divorce from her husband. The Dissolution of Muslim Marriages Act, 1939, allows Muslim women to seek divorce on various grounds like cruelty, desertion, or failure to provide maintenance. Additionally, the Muslim Women (Protection of Rights on Divorce) Act, 1986, ensures a divorced Muslim woman receives reasonable and fair maintenance for life, or until she remarries, not just during the Iddat period, as well as return of dower and all matrimonial property.",
-    "source": "Dissolution of Muslim Marriages Act, 1939; Muslim Women (Protection of Rights on Divorce) Act, 1986",
-    "url": "https://indiankanoon.org/doc/1446755/"
-  },
-  {
-    "title": "Bigamy: A Criminal Offense",
-    "description": "Suresh married Radha without divorcing his first wife, Meena. In India, bigamy is a criminal offense under the Indian Penal Code, 1860, for Hindus, Christians, and Parsis, if the first marriage is still subsisting. The second marriage is considered void. Meena can file a police complaint against Suresh, and he can face imprisonment and fine. This law reinforces the principle of monogamy in these personal laws, protecting the rights of the first spouse and the sanctity of marriage.",
-    "source": "Indian Penal Code, 1860, Section 494; Hindu Marriage Act, 1955, Section 17",
-    "url": "https://indiankanoon.org/doc/1529126/"
-  },
-  {
-    "title": "Foreign Marriages: Recognition in India",
-    "description": "Rohan, an Indian citizen, married Maria, a German citizen, in Germany. When they returned to India, they needed to ensure their marriage was legally recognized. The Foreign Marriage Act, 1969, governs marriages solemnized abroad where at least one party is an Indian citizen. It provides for registration of such marriages, ensuring their validity in India and conferring the same legal rights and responsibilities as marriages solemnized domestically, facilitating international unions for Indian citizens.",
-    "source": "Foreign Marriage Act, 1969",
-    "url": "https://indiankanoon.org/doc/1743152/"
-  },
-  {
-    "title": "Restitution of Stridhan: Wife's Absolute Property",
-    "description": "After a marital dispute, Aarti's in-laws refused to return her 'Stridhan' (gifts received by her before, during, and after marriage). Stridhan is a woman's absolute property, and she has exclusive rights over it. Neither her husband nor in-laws can claim ownership. If denied, she can seek its recovery through legal means, including civil suits or complaints under the Domestic Violence Act. This right protects a woman's financial autonomy and provides a safety net.",
-    "source": "Hindu Succession Act, 1956; Protection of Women from Domestic Violence Act, 2005",
-    "url": "https://indiankanoon.org/doc/1063630/"
-  },
-  {
-    "title": "Parental Responsibility: Maintenance for Children",
-    "description": "When Raj separated from his wife, he tried to avoid financially supporting their two children. Indian law mandates that parents have a legal obligation to maintain their minor children, regardless of whether they are living with them or divorced. The courts can order either parent to pay child maintenance, considering their income, lifestyle, and the child's needs. This ensures that children's well-being and upbringing are not compromised by parental separation.",
-    "source": "Code of Criminal Procedure, 1973, Section 125; Hindu Adoption and Maintenance Act, 1956, Section 20",
-    "url": "https://indiankanoon.org/doc/593335/"
-  },
-  {
-    "title": "Desertion: Ground for Divorce",
-    "description": "When his wife, Sunita, left him and their children for over two years without explanation, Ramesh sought a divorce. 'Desertion' is a valid ground for divorce under various personal laws in India. It requires the abandoning spouse to have left without reasonable cause, without the consent of the other, and with the intention of bringing cohabitation to an end, for a continuous period (usually two years). This provides a legal remedy for spouses left abandoned.",
+    "title": "Left Alone: Divorce on Grounds of Desertion",
+    "description": "Desertion is a ground for divorce when one spouse abandons the other without reasonable cause and without their consent, intending to end the marriage permanently. Under the Hindu Marriage Act, this desertion must have continued for a minimum period of two years immediately preceding the filing of the divorce petition. It requires proof of both the fact of separation and the intention to desert, highlighting the gravity of one spouse unilaterally walking away from marital obligations.",
     "source": "Hindu Marriage Act, 1955, Section 13(1)(ib)",
-    "url": "https://indiankanoon.org/doc/112676/"
+    "url": "https://indiankanoon.org/doc/885698/#section-13"
   },
   {
-    "title": "Grandparents' Rights: Visitation and Custody",
-    "description": "After their son's divorce, grandparents Mr. and Mrs. Gupta were denied access to their grandchildren by their daughter-in-law. While primary custody usually rests with parents, Indian courts are increasingly recognizing the 'visitation rights' of grandparents, especially if it's in the child's best interest. In exceptional circumstances, if both parents are deemed unfit, grandparents can even seek custody. The law acknowledges the crucial role grandparents play in a child's holistic development.",
-    "source": "Guardians and Wards Act, 1890; Judicial Precedents (based on child's welfare)",
-    "url": "https://indiankanoon.org/doc/1749503/"
+    "title": "Child's Right to Support: Parental Maintenance Obligations",
+    "description": "Both parents have a legal obligation to maintain their minor children, irrespective of their marital status or divorce. Section 125 of the Code of Criminal Procedure allows a child to claim maintenance from their father or mother if they are unable to maintain themselves. This includes adult children with physical or mental disabilities. The amount is decided based on the parents' financial capacity and the child's needs, ensuring children's basic needs for food, shelter, education, and medical care are met.",
+    "source": "Code of Criminal Procedure, 1973, Section 125; Hindu Adoption and Maintenance Act, 1956, Section 20",
+    "url": "https://indiankanoon.org/doc/1727788/#section-125 & https://indiankanoon.org/doc/1769188/#section-20"
   },
   {
-    "title": "Rights of an Adopted Child: Inheritance and Status",
-    "description": "Rahul, adopted as a child, wondered about his legal standing concerning inheritance from his adoptive and biological families. Under the Hindu Adoption and Maintenance Act, 1956, an adopted child is deemed to be the natural child of the adoptive parents for all purposes from the date of adoption. This means they acquire all rights, including inheritance, in the adoptive family and cease to have any rights in their biological family, ensuring full integration and legal recognition.",
-    "source": "Hindu Adoption and Maintenance Act, 1956, Section 12",
-    "url": "https://indiankanoon.org/doc/1653139/"
+    "title": "Widow's Rights: Property, Maintenance, and Dignity",
+    "description": "Indian law provides significant protections for widows. Under the Hindu Succession Act, a widow has the right to inherit her deceased husband's property, along with children and mother, as a Class I heir. She also has the right to maintenance from her husband's estate or his legal heirs if she cannot support herself. These provisions aim to ensure her financial security and dignified living after the loss of her spouse, preventing destitution and upholding her social standing.",
+    "source": "Hindu Succession Act, 1956; Hindu Adoption and Maintenance Act, 1956",
+    "url": "https://indiankanoon.org/doc/171343/ & https://indiankanoon.org/doc/1769188/"
   },
   {
-    "title": "Marriage Registration: Proof of Marriage",
-    "description": "After their traditional wedding, Rakesh and Seema decided to register their marriage. While not mandatory for validity under all personal laws, marriage registration provides crucial legal proof of marriage. It is essential for obtaining passports, visas, claiming inheritance, or asserting marital rights like maintenance. The registration process, governed by state-specific rules and acts like the Hindu Marriage Act or Special Marriage Act, offers undeniable legal documentation of the union.",
-    "source": "Hindu Marriage Act, 1955, Section 8; Special Marriage Act, 1954",
-    "url": "https://indiankanoon.org/doc/1628173/"
+    "title": "Dads Too: Understanding Paternity Leave Rules",
+    "description": "While there isn't a central, universal law mandating paternity leave in India for the private sector, government employees are entitled to 15 days of paternity leave. This leave can be taken before or up to 6 months after the child's birth, including for adoption of a child below one year. The aim is to allow fathers to support their partners and bond with the newborn, promoting shared parental responsibilities. Private companies often have their own policies, which vary widely.",
+    "source": "Central Civil Services (Leave) Rules, 1972",
+    "url": "https://indiankanoon.org/doc/1651527/"
   },
   {
-    "title": "False Accusations in Divorce: Legal Consequences",
-    "description": "During her divorce, Maya made false accusations of domestic violence against her husband, leading to his arrest. Indian courts view false accusations seriously. If proven, such malicious prosecution can constitute 'cruelty' on the part of the accuser, providing grounds for divorce for the falsely accused spouse. It can also lead to legal action for defamation or perjury against the accuser, emphasizing accountability and deterring misuse of legal provisions in matrimonial disputes.",
-    "source": "Hindu Marriage Act, 1955 (Cruelty as ground); Indian Penal Code, 1860 (Defamation, Perjury)",
-    "url": "https://indiankanoon.org/doc/112676/"
+    "title": "Welcoming Baby, Protecting Mom: Maternity Leave Rights",
+    "description": "The Maternity Benefit Act, 1961, provides for paid maternity leave for women employed in establishments with 10 or more employees. Women are entitled to 26 weeks of paid leave (8 weeks before delivery, 18 weeks after) for their first two children. For subsequent children, it's 12 weeks. The Act also ensures crèche facilities, nursing breaks, and protection against dismissal during pregnancy or maternity leave, promoting women's participation in the workforce while supporting motherhood.",
+    "source": "Maternity Benefit Act, 1961",
+    "url": "https://indiankanoon.org/doc/1063675/"
   },
   {
-    "title": "Separation Period for Mutual Consent Divorce: One Year Rule",
-    "description": "When Rohan and Priya decided to divorce by mutual consent, they learned they needed to have lived separately for at least one year. Section 13B of the Hindu Marriage Act mandates a minimum one-year separation period before a couple can file for mutual consent divorce. This cooling-off period is crucial, allowing couples time to reconsider their decision or attempt reconciliation, ensuring that the divorce is a well-thought-out and final decision, not an impulsive one.",
-    "source": "Hindu Marriage Act, 1955, Section 13B(1)",
-    "url": "https://indiankanoon.org/doc/112676/"
-  },
-  {
-    "title": "Second Marriage While First is Pending Divorce: Legal Risk",
-    "description": "Sanjay, while his divorce case was still ongoing, married someone else. This action could render his second marriage void and potentially lead to charges of bigamy. Until a decree of divorce is finalized and issued by the court, the previous marriage is legally subsisting. Marrying again before the legal dissolution of the first marriage is illegal under most Indian personal laws, highlighting the importance of awaiting final divorce orders.",
-    "source": "Hindu Marriage Act, 1955, Section 5; Indian Penal Code, 1860, Section 494",
-    "url": "https://indiankanoon.org/doc/1529126/"
-  },
-  {
-    "title": "Interim Maintenance: Financial Relief During Proceedings",
-    "description": "During her divorce proceedings, Sunita found herself in financial distress as her husband stopped providing support. Indian law allows for 'interim maintenance' (also known as 'pendente lite' maintenance). This means a court can order the earning spouse to provide temporary financial support to the dependent spouse and children during the pendency of divorce or other matrimonial proceedings. This crucial provision ensures that the dependent spouse is not left without basic necessities during a lengthy legal battle.",
-    "source": "Hindu Marriage Act, 1955, Section 24",
-    "url": "https://indiankanoon.org/doc/1063630/"
-  },
-  {
-    "title": "Inheritance of Property by Widow: Absolute Ownership",
-    "description": "After her husband's demise, Geeta's in-laws tried to restrict her rights over her deceased husband's property, claiming it was only for her lifetime. However, the Hindu Succession Act, 1956, converted a Hindu female's limited estate into an absolute estate. This means a Hindu widow inherits her husband's property as an absolute owner, with full rights to sell, gift, or bequeath it, dispelling the traditional notion of limited ownership and empowering widows.",
-    "source": "Hindu Succession Act, 1956, Section 14",
-    "url": "https://indiankanoon.org/doc/1063630/"
-  },
-  {
-    "title": "Annulment due to Non-Consummation: Voidable Marriage",
-    "description": "After their marriage, Neha discovered her husband was impotent and unable to consummate the marriage. This can be a ground for 'annulment' of marriage. The Hindu Marriage Act, 1955, allows a marriage to be declared 'voidable' if it has not been consummated due to the impotence of the respondent. This provides a legal remedy for spouses whose marriages remain unconsummated, recognizing it as a fundamental aspect of marital union.",
-    "source": "Hindu Marriage Act, 1955, Section 12(1)(a)",
-    "url": "https://indiankanoon.org/doc/1297693/"
-  },
-  {
-    "title": "Parental Rights: Education and Healthcare Decisions",
-    "description": "Following their separation, Rohan and Priya disagreed on their child's schooling and medical treatment. Indian law emphasizes joint parental responsibility even after separation or divorce regarding major decisions affecting the child's upbringing, education, and health. Unless one parent has sole custody by court order, both parents typically have rights to be consulted and involved in significant decisions, ensuring the child's best interests are paramount and shared responsibility prevails.",
-    "source": "Guardians and Wards Act, 1890; Judicial Precedents (focus on child welfare)",
-    "url": "https://indiankanoon.org/doc/1749503/"
-  },
-  {
-    "title": "Domestic Violence Against Men: Limited Legal Recourse",
-    "description": "Rahul faced severe emotional and verbal abuse from his wife and in-laws, yet found limited specific legal protection. While the Protection of Women from Domestic Violence Act, 2005, primarily protects women, men facing domestic abuse have fewer direct legal avenues. They can file criminal complaints under general IPC sections for cruelty, hurt, or harassment, or seek divorce on grounds of cruelty. However, the absence of a specific gender-neutral domestic violence law remains a gap in Indian family law.",
-    "source": "Indian Penal Code, 1860; Hindu Marriage Act, 1955",
-    "url": "https://indiankanoon.org/doc/1844979/"
-  },
-  {
-    "title": "Inheritance of Stepchildren: Limited Rights",
-    "description": "After his father's remarriage, young Aryan wondered if he would inherit from his stepmother's property. Generally, under Indian succession laws, stepchildren do not automatically inherit from their stepparents unless specified in a Will or if they are formally adopted. The legal relationship for inheritance purposes is typically between a child and their biological or adopted parents, highlighting the importance of a Will to include stepchildren if desired.",
-    "source": "Hindu Succession Act, 1956; Indian Succession Act, 1925",
-    "url": "https://indiankanoon.org/doc/1063630/"
-  },
-  {
-    "title": "Interfaith Marriage: Special Marriage Act or Personal Laws",
-    "description": "When Aisha and Ravi decided to marry, they had two options: marry under their respective personal laws (if one converted) or under the Special Marriage Act. The Special Marriage Act, 1954, allows interfaith couples to marry without religious conversion, ensuring their union is legally recognized regardless of their faith. Alternatively, one partner converting to the other's religion allows marriage under that personal law. This provides flexibility while ensuring legal validity.",
-    "source": "Special Marriage Act, 1954; Hindu Marriage Act, 1955 (if conversion occurs)",
-    "url": "https://indiankanoon.org/doc/1769741/"
-  },
-  {
-    "title": "Wills and Probate: Ensuring Property Transfer",
-    "description": "Mr. Das made a Will to divide his assets among his children. For the Will to be legally enforced, especially for immovable property in certain cities like Mumbai, Kolkata, and Chennai, it needs to be 'probated.' Probate is a legal process where the Will's validity is certified by a court, granting the executor authority to distribute assets as per the Will. This ensures transparent and legitimate transfer of property, preventing future disputes.",
-    "source": "Indian Succession Act, 1925, Sections 213, 222",
-    "url": "https://indiankanoon.org/doc/171804/"
-  },
-  {
-    "title": "Judicial Separation: A Chance Before Divorce",
-    "description": "Frustrated with marital issues, Rima wanted a legal separation but wasn't ready for divorce. Judicial separation allows a couple to live apart while remaining legally married. It can be sought on similar grounds as divorce, such as cruelty or desertion. After a period of judicial separation (typically one year), if reconciliation fails, either party can use it as a ground for divorce. It offers a cooling-off period and a legal framework for separation without immediate dissolution of marriage.",
-    "source": "Hindu Marriage Act, 1955, Section 10",
-    "url": "https://indiankanoon.org/doc/1726978/"
-  },
-  {
-    "title": "Rights of an Unmarried Mother: Child's Custody and Support",
-    "description": "When her live-in partner abandoned her and their child, single mother Divya worried about her child's future. Indian law unequivocally recognizes the rights of an unmarried mother to the custody and guardianship of her child. She can independently apply for custody and claim maintenance from the biological father under Section 125 CrPC. This ensures that a child born outside of marriage has the right to parental care and financial support, safeguarding their upbringing.",
-    "source": "Guardians and Wards Act, 1890; Code of Criminal Procedure, 1973, Section 125; Supreme Court Judgments",
-    "url": "https://indiankanoon.org/doc/593335/"
-  },
-  {
-    "title": "Annulment of Marriage: Fraudulent Consent",
-    "description": "Priya discovered her husband had lied about his educational qualifications and financial status before marriage. If consent for marriage is obtained by fraud, the marriage can be annulled. The Hindu Marriage Act, 1955, allows annulment if consent was obtained by force or fraud regarding the 'nature of the ceremony' or 'any material fact or circumstance concerning the respondent'. This protects individuals from marriages entered into under significant deception, ensuring genuine consent.",
-    "source": "Hindu Marriage Act, 1955, Section 12(1)(c)",
-    "url": "https://indiankanoon.org/doc/1297693/"
-  },
-  {
-    "title": "Property Acquired During Marriage: Matrimonial Property",
-    "description": "After a divorce, both Rakesh and Meena claimed full ownership of the flat they bought together during their marriage. Indian law generally does not recognize 'community property' or 'matrimonial property' in the same way as some Western jurisdictions. Property acquired by either spouse, even during marriage, is typically considered their individual property. However, courts consider contributions (monetary or non-monetary) to the acquisition of assets during divorce settlements, aiming for equitable distribution or compensation.",
-    "source": "Hindu Marriage Act, 1955 (principles of Section 27); Supreme Court Judgments",
-    "url": "https://indiankanoon.org/doc/1063630/"
-  },
-  {
-    "title": "Hindu Undivided Family (HUF): Rights and Implications",
-    "description": "Rajesh was born into a large joint family and wanted to understand his rights in the Hindu Undivided Family (HUF) property. A HUF is a distinct legal entity in India, comprising all persons lineally descended from a common ancestor. Members, including daughters post-2005, have coparcenary rights by birth in ancestral property. It offers tax benefits and a specific succession scheme, but also entails shared responsibilities and potential complexities in property management and partition.",
-    "source": "Hindu Law; Income Tax Act, 1961 (for tax implications); Hindu Succession Act, 1956",
-    "url": "https://indiankanoon.org/doc/1063630/"
-  },
-  {
-    "title": "Parental Responsibility: Education and Healthcare Decisions",
-    "description": "Following their separation, Rohan and Priya disagreed on their child's schooling and medical treatment. Indian law emphasizes joint parental responsibility even after separation or divorce regarding major decisions affecting the child's upbringing, education, and health. Unless one parent has sole custody by court order, both parents typically have rights to be consulted and involved in significant decisions, ensuring the child's best interests are paramount and shared responsibility prevails. Courts prioritize the child's welfare above all else.",
-    "source": "Guardians and Wards Act, 1890; Judicial Precedents",
-    "url": "https://indiankanoon.org/doc/1749503/"
-  },
-  {
-    "title": "Rights of Daughters in Father's Self-Acquired Property",
-    "description": "After her father passed away without a Will, Nisha's brothers argued that she had no right to his self-acquired property. However, under the Hindu Succession Act, 1956, if a Hindu male dies intestate (without a Will), his self-acquired property is equally inherited by his Class I legal heirs, which include his widow, sons, and daughters. This ensures that daughters have an equal share in their father's individual property, promoting gender equality in inheritance.",
-    "source": "Hindu Succession Act, 1956, Section 8",
-    "url": "https://indiankanoon.org/doc/1063630/"
-  },
-  {
-    "title": "Mental Illness as Ground for Divorce",
-    "description": "Rajat discovered his wife suffered from a severe and incurable mental illness that made cohabitation impossible. Indian law recognizes mental illness as a ground for divorce if it is of such a kind and to such an extent that the petitioner cannot reasonably be expected to live with the respondent. The illness must be incurable and of a specified duration, ensuring a balance between protecting marital sanctity and providing relief in extreme cases.",
-    "source": "Hindu Marriage Act, 1955, Section 13(1)(iii)",
-    "url": "https://indiankanoon.org/doc/112676/"
-  },
-  {
-    "title": "Adoption by Single Parents: Legal Eligibility",
-    "description": "Priya, a single woman, yearned to become a mother through adoption. Under Indian law and CARA guidelines, single individuals are eligible to adopt. A single female can adopt a child of any gender, while a single male can only adopt a son. This progressive stance allows more children to find loving homes and acknowledges diverse family structures, focusing on the prospective parent's capability to provide care and nurture.",
-    "source": "Hindu Adoption and Maintenance Act, 1956 (for Hindus); CARA Adoption Regulations, 2017",
-    "url": "https://indiankanoon.org/doc/1653139/"
-  },
-  {
-    "title": "Protection from Dowry Harassment: Anti-Dowry Laws",
-    "description": "Sunita faced constant harassment and demands for more dowry from her in-laws after marriage. The Dowry Prohibition Act, 1961, and relevant sections of the Indian Penal Code make giving or taking dowry a punishable offense. Section 498A IPC specifically addresses 'cruelty by husband or relatives of husband,' which includes harassment for dowry, providing a strong legal deterrent and recourse for women facing such exploitation, aiming to eradicate this social evil.",
-    "source": "Dowry Prohibition Act, 1961; Indian Penal Code, 1860, Section 498A",
-    "url": "https://indiankanoon.org/doc/1297693/"
-  },
-  {
-    "title": "Parental Alienation: Impact on Child Custody",
-    "description": "During a bitter custody battle, Sneha noticed her ex-husband was manipulating their child against her. Parental alienation, where one parent deliberately turns a child against the other, is a growing concern. While not a specific legal ground, courts increasingly consider it when deciding custody. If proven, it can negatively impact the alienating parent's custody prospects, as it's detrimental to the child's psychological well-being and relationship with both parents. The child's welfare remains paramount.",
-    "source": "Guardians and Wards Act, 1890 (principles of child's welfare); Judicial Precedents",
-    "url": "https://indiankanoon.org/doc/1749503/"
-  },
-  {
-    "title": "Void Marriage: Prohibition of Sapinda Relationship",
-    "description": "Maya and her cousin, who fell within the 'sapinda' relationship (closely related through common ancestors), wished to marry. However, Hindu law prohibits marriages between individuals who are sapindas of each other, unless custom permits. Such marriages are considered void from the outset. This rule aims to prevent consanguineous marriages and uphold traditional societal norms within Hinduism, ensuring a valid union.",
-    "source": "Hindu Marriage Act, 1955, Section 5(v)",
-    "url": "https://indiankanoon.org/doc/1628173/"
-  },
-  {
-    "title": "Maintenance for Parents: Adult Children's Duty",
-    "description": "Elderly Mr. and Mrs. Sharma, unable to support themselves, were neglected by their well-off children. The Maintenance and Welfare of Parents and Senior Citizens Act, 2007, makes it a legal obligation for children or relatives to maintain their parents or senior citizens who are unable to maintain themselves. Parents can apply to a Tribunal for maintenance, ensuring they receive the necessary financial support in their old age, promoting filial responsibility.",
+    "title": "Elder Care: Maintenance Rights for Senior Citizens",
+    "description": "The Maintenance and Welfare of Parents and Senior Citizens Act, 2007, makes it a legal obligation for children or relatives to provide maintenance to their parents or senior citizens who are unable to maintain themselves. Parents can apply to a Tribunal for an order of maintenance. The Act also provides for the establishment of old age homes and protection of their life and property. It ensures that elders live with dignity and are not neglected by their families.",
     "source": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
-    "url": "https://indiankanoon.org/doc/1785237/"
+    "url": "https://indiankanoon.org/doc/90369/"
   },
   {
-    "title": "Divorce Based on Conversion: Change of Religion",
-    "description": "After five years of marriage, Rohit converted to another religion, deeply upsetting his wife, Pooja, who felt abandoned by his actions. Indian personal laws allow 'conversion' to another religion by one spouse as a ground for divorce. If one spouse ceases to be a Hindu (or adheres to their specific religion) by conversion to another religion, the other spouse can seek a divorce, as it signifies a fundamental shift in the marital bond.",
-    "source": "Hindu Marriage Act, 1955, Section 13(1)(ii)",
-    "url": "https://indiankanoon.org/doc/112676/"
+    "title": "Daughters-in-Law: Your Rights in the Marital Home",
+    "description": "While a daughter-in-law does not automatically inherit her in-laws' property, she has significant rights within the shared household. Under the Domestic Violence Act, she has a right to reside in the matrimonial home, even if it belongs to her in-laws, and cannot be forcefully evicted without due process. If her husband dies, she has a right to maintenance from his estate and can inherit his share of property. Her financial and residential security within the marriage and after is protected.",
+    "source": "Protection of Women from Domestic Violence Act, 2005",
+    "url": "https://indiankanoon.org/doc/1769188/"
   },
   {
-    "title": "Adoption of Stepchild: Legal Formalities",
-    "description": "After marrying, Ramesh wanted to legally adopt his wife's daughter from her previous marriage. Adoption of a stepchild involves specific legal formalities. Under the Hindu Adoption and Maintenance Act, 1956, a stepparent can adopt a stepchild, but usually with the consent of the biological parent (if alive and competent) and ensuring the child is under 15 years old. This formal adoption grants the stepchild all rights, including inheritance, in the adoptive family, just like a biological child.",
-    "source": "Hindu Adoption and Maintenance Act, 1956",
-    "url": "https://indiankanoon.org/doc/1653139/"
+    "title": "Solving Family Disputes: Role of Family Courts",
+    "description": "The Family Courts Act, 1984, established Family Courts across India to deal exclusively with matters relating to family disputes. These courts aim for conciliation and settlement before litigation, focusing on amicable resolutions. They handle cases like divorce, maintenance, child custody, guardianship, and property disputes between spouses. The procedure is less formal than regular courts, often involving counselors, to create a less adversarial environment conducive to preserving family dignity and promoting quick, harmonious settlements.",
+    "source": "Family Courts Act, 1984",
+    "url": "https://indiankanoon.org/doc/106338/"
   },
   {
-    "title": "Property Rights of Women in Agricultural Land",
-    "description": "After her father's death, Sarita was denied her share in the agricultural land, unlike her brothers. While the Hindu Succession Act, 1956, granted equal rights to daughters in ancestral property, the devolution of agricultural land often falls under state-specific land reform laws. These state laws sometimes had provisions that excluded daughters. However, judicial interpretations and some state amendments are increasingly aligning with the HSA's spirit, ensuring daughters' equal rights in agricultural land as well, though variations exist.",
-    "source": "Hindu Succession Act, 1956; State Land Revenue/Tenancy Laws; Supreme Court Judgments",
-    "url": "https://indiankanoon.org/doc/1063630/"
+    "title": "My Property, My Right: Reclaiming Your Stridhan",
+    "description": "Stridhan refers to property a woman receives before, during, or after marriage, which is her absolute property, not joint marital property. It includes gifts from parents, relatives, or husband, earnings, and property acquired through her own skill. A woman retains full ownership and control over her Stridhan. If her Stridhan is misappropriated by her husband or in-laws, she has the legal right to reclaim it. Courts can order its restitution, ensuring women's financial independence and proprietary rights within marriage.",
+    "source": "Hindu Succession Act, 1956; Protection of Women from Domestic Violence Act, 2005; Indian Penal Code (IPC) Section 406",
+    "url": "https://indiankanoon.org/doc/171343/ & https://indiankanoon.org/doc/1769188/ & https://indiankanoon.org/doc/995952/"
   },
   {
-    "title": "Surrogacy Laws: Regulating Assisted Reproduction",
-    "description": "When an infertile couple decided to pursue surrogacy, they navigated India's evolving legal landscape. The Surrogacy (Regulation) Act, 2021, and Assisted Reproductive Technology (Regulation) Act, 2021, now strictly regulate surrogacy, making commercial surrogacy illegal. Only altruistic surrogacy for infertile, heterosexual Indian couples who meet specific criteria is permitted. These laws aim to protect the rights of surrogate mothers and children born through ART, ensuring ethical practices and preventing exploitation.",
-    "source": "Surrogacy (Regulation) Act, 2021; Assisted Reproductive Technology (Regulation) Act, 2021",
-    "url": "https://indiankanoon.org/doc/29528738/"
+    "title": "A Break, Not a Breakup: Understanding Judicial Separation",
+    "description": "Judicial separation allows married couples to live separately without legally dissolving their marriage. It's an alternative to immediate divorce, often sought when a couple needs a temporary separation period or hopes for reconciliation. While a decree of judicial separation permits living apart, the marital bond technically remains. After one year of judicial separation, if reconciliation fails, either party can use it as a ground for seeking divorce, offering a structured path to a potential marital dissolution.",
+    "source": "Hindu Marriage Act, 1955, Section 10",
+    "url": "https://indiankanoon.org/doc/885698/#section-10"
   },
   {
-    "title": "Wife's Share in Husband's Self-Acquired Property Upon Death",
-    "description": "After her husband's sudden demise without a Will, Mrs. Rao worried about her share in his self-acquired property. Under the Hindu Succession Act, 1956, if a Hindu male dies intestate, his self-acquired property is equally divided among his Class I heirs. These include his widow, sons, and daughters. This means the widow has an equal right to inherit her husband's individual property alongside his children, providing her with financial security and ownership.",
-    "source": "Hindu Succession Act, 1956, Section 8",
-    "url": "https://indiankanoon.org/doc/1063630/"
+    "title": "Invalid Marriages: Void, Voidable, and Your Rights",
+    "description": "Indian law distinguishes between void and voidable marriages. A void marriage is invalid from the start, as if it never existed (e.g., bigamy, prohibited relationships). No court decree is needed for it to be void, though a declaration can be sought. A voidable marriage is valid until one party seeks to annul it through a court decree (e.g., non-consummation, fraud, minor partner). Understanding this distinction is crucial for determining legal status, legitimacy of children, and rights to property or maintenance.",
+    "source": "Hindu Marriage Act, 1955, Section 11 & 12",
+    "url": "https://indiankanoon.org/doc/885698/#section-11 & https://indiankanoon.org/doc/885698/#section-12"
   },
   {
-    "title": "Restraint on Marriage: Void Agreements",
-    "description": "Before their wedding, a couple signed an agreement that if one spouse remarried after divorce, they would forfeit all property. Under the Indian Contract Act, 1872, any agreement that is in 'restraint of marriage' of any person, other than a minor, is void. This means such clauses are generally unenforceable. The law promotes freedom to marry and remarry, upholding individual liberty and ensuring that contractual clauses don't infringe upon fundamental rights related to marriage.",
-    "source": "Indian Contract Act, 1872, Section 26",
-    "url": "https://indiankanoon.org/doc/60782/"
+    "title": "Beyond Repair: Divorce for Irretrievable Breakdown",
+    "description": "While not yet a standalone ground under the Hindu Marriage Act, the concept of 'irretrievable breakdown of marriage' is frequently recognized by the Supreme Court as a basis for divorce, especially when couples have lived separately for a long period with no hope of reconciliation. The Law Commission has also recommended its inclusion. This principle acknowledges that if a marriage has genuinely broken down beyond repair, forcing continuation is unjust, providing an equitable path to divorce.",
+    "source": "Various Supreme Court judgments; Law Commission Reports",
+    "url": "https://indiankanoon.org/doc/1359280/"
   },
   {
-    "title": "Legal Heir Certificate: Proving Relationship",
-    "description": "After her father's death, Priya needed to prove her relationship to him for various purposes like claiming insurance or transferring property. A Legal Heir Certificate, issued by the Tahsildar/Taluk office or District Collectorate, identifies the legal heirs of a deceased person. It's crucial for establishing legal relationships for claiming benefits, transferring utilities, or asserting inheritance rights, simplifying administrative processes for the rightful successors.",
-    "source": "State-specific Revenue Department rules (not a central act); Relevant Succession Laws",
-    "url": "https://www.india.gov.in/service/legal-heir-certificate"
+    "title": "Nikah and Talaq: Understanding Muslim Marriage and Divorce",
+    "description": "Muslim marriages (Nikah) are contractual agreements rather than sacraments. They require an offer, acceptance, and dower (Mahr). Divorce in Muslim law includes various forms like Talaq (by husband, now mostly through judicial process), Khula (by wife with husband's consent), and Mubara'at (mutual consent). After the Triple Talaq Act, instant triple talaq is illegal. Courts now play a significant role in ensuring fair dissolution, particularly regarding dower, maintenance during iddat, and post-iddat maintenance for divorced Muslim women.",
+    "source": "Muslim Personal Law (Sharia Application) Act, 1937; Muslim Women (Protection of Rights on Marriage) Act, 2019",
+    "url": "https://indiankanoon.org/doc/1990497/ & https://indiankanoon.org/doc/1715494/"
   },
   {
-    "title": "Rights of Children Born from Void or Voidable Marriages",
-    "description": "When a marriage was declared void, a couple worried about their child's legitimacy and rights. Indian law, particularly under the Hindu Marriage Act, 1955, explicitly protects the legitimacy of children born out of void or voidable marriages. Such children are deemed legitimate and have rights to inherit their parents' property (both self-acquired and ancestral). This progressive provision ensures that children are not penalized for their parents' marital irregularities, safeguarding their future.",
-    "source": "Hindu Marriage Act, 1955, Section 16",
-    "url": "https://indiankanoon.org/doc/1393645/"
+    "title": "Christian Unions: Marriage and Divorce Laws",
+    "description": "Marriages for Christians in India are governed by the Indian Christian Marriage Act, 1872, and divorce by the Indian Divorce Act, 1869. Grounds for divorce include adultery, cruelty, desertion (for two years), conversion, or incurable insanity. Divorce by mutual consent is also available. The law outlines procedures for solemnization, registration, and dissolution of marriage, aiming to balance religious practices with modern legal principles, ensuring specific rights and obligations for Christian spouses.",
+    "source": "Indian Christian Marriage Act, 1872; Indian Divorce Act, 1869",
+    "url": "https://indiankanoon.org/doc/1063261/ & https://indiankanoon.org/doc/125304/"
   },
   {
-    "title": "Property Division in Divorce: No Fixed Formula",
-    "description": "During their divorce, Rakesh and Seema debated how their jointly acquired assets would be divided. Unlike some countries with specific community property laws, India does not have a fixed formula for property division in divorce. Courts generally decide based on the contributions of each spouse (monetary and non-monetary), their financial needs, dependent children's welfare, and individual circumstances, aiming for a fair and equitable settlement rather than a strict 50/50 split.",
-    "source": "Hindu Marriage Act, 1955, Section 27 (power to dispose of joint property); Judicial precedents",
-    "url": "https://indiankanoon.org/doc/1063630/"
+    "title": "Parsi Pledges: Marriage and Divorce Laws",
+    "description": "The Parsi Marriage and Divorce Act, 1936, exclusively governs the marriages and divorces of Parsis in India. It requires marriages to be solemnized by a Parsi priest in the presence of two witnesses. Grounds for divorce include non-consummation, unsound mind, desertion, cruelty, or adultery. Divorce by mutual consent is also provided. The Act also addresses restitution of conjugal rights, judicial separation, and maintenance, providing a comprehensive legal framework tailored to the Parsi community's customs and traditions.",
+    "source": "Parsi Marriage and Divorce Act, 1936",
+    "url": "https://indiankanoon.org/doc/1651527/"
+  },
+  {
+    "title": "Simplest Path: How to Get a Court Marriage",
+    "description": "A court marriage, performed under the Special Marriage Act, 1954, is a civil ceremony open to individuals of any religion, making it a popular choice for inter-faith couples or those desiring a non-religious wedding. The process involves giving a notice of intended marriage to the Marriage Officer, followed by a 30-day objection period. If no valid objections are raised, the marriage is solemnized. It's a straightforward, legally recognized method providing full marital rights and legitimacy without religious rituals.",
+    "source": "Special Marriage Act, 1954",
+    "url": "https://indiankanoon.org/doc/1640523/"
+  },
+  {
+    "title": "Separated But Still Spouse: Your Rights as a Wife",
+    "description": "Even if separated from her husband, a wife retains several legal rights until the marriage is formally dissolved. She is entitled to maintenance from her husband under Section 125 CrPC or relevant personal laws, if she is unable to maintain herself. She also has a right to residence in the shared household under the Domestic Violence Act. These provisions ensure that a wife, even during separation, is not left financially vulnerable and has access to shelter and support.",
+    "source": "Code of Criminal Procedure, 1973, Section 125; Protection of Women from Domestic Violence Act, 2005",
+    "url": "https://indiankanoon.org/doc/1727788/#section-125 & https://indiankanoon.org/doc/1769188/"
+  },
+  {
+    "title": "NRI Marriage Woes: Overcoming Registration Hurdles",
+    "description": "NRIs often face challenges in registering their marriages in India, especially if one spouse is foreign or if they reside abroad. Requirements like physical presence, specific documents, and adherence to notice periods can be cumbersome. While Indian embassies abroad offer some services, it's often more practical to register the marriage in India under the Special Marriage Act or the Hindu Marriage Act, ensuring proper documentation and legal recognition, crucial for future immigration or legal needs.",
+    "source": "Hindu Marriage Act, 1955; Special Marriage Act, 1954; Foreign Marriage Act, 1969",
+    "url": "https://indiankanoon.org/doc/885698/ & https://indiankanoon.org/doc/1640523/ & https://indiankanoon.org/doc/169131/"
+  },
+  {
+    "title": "Breaking Up the HUF: Understanding Property Partition",
+    "description": "A Hindu Undivided Family (HUF) owns ancestral property, and its members (coparceners) have a birthright to it. Any coparcener, including daughters after the 2005 amendment, can demand a partition of the HUF property. This process divides the joint family property into individual shares, terminating the HUF status. Valuation of assets, liabilities, and equitable distribution are key challenges. Partition ensures that each member receives their rightful share, transforming joint ownership into separate, absolute ownership.",
+    "source": "Hindu Succession Act, 1956, Section 6",
+    "url": "https://indiankanoon.org/doc/171343/#section-6"
+  },
+  {
+    "title": "Adultery: Still a Divorce Ground, No Longer a Crime",
+    "description": "While adultery was historically a criminal offense for men, the Supreme Court decriminalized it in 2018. However, it remains a valid ground for divorce under various personal laws (e.g., Hindu Marriage Act, Indian Divorce Act). If one spouse has voluntary sexual intercourse with someone other than their spouse, the aggrieved party can seek a divorce. The decriminalization means no criminal prosecution, but the civil remedy of divorce based on marital infidelity persists, protecting marital sanctity.",
+    "source": "Hindu Marriage Act, 1955, Section 13(1)(i); Indian Divorce Act, 1869; Supreme Court Judgment (Joseph Shine v. Union of India)",
+    "url": "https://indiankanoon.org/doc/885698/#section-13 & https://indiankanoon.org/doc/125304/"
+  },
+  {
+    "title": "Forced into Marriage? Your Right to Annulment",
+    "description": "If a marriage was solemnized under force or coercion, it can be declared voidable under Indian law. The Hindu Marriage Act allows a petition for annulment if consent was obtained by force or fraud. The petition must be filed within one year of the force ceasing or the fraud being discovered. This provision protects individuals from being compelled into unwanted unions, ensuring that consent is freely given for a marriage to be legally and morally valid.",
+    "source": "Hindu Marriage Act, 1955, Section 12(1)(c)",
+    "url": "https://indiankanoon.org/doc/885698/#section-12"
+  },
+  {
+    "title": "Don't Go Alone: Accessing Legal Aid for Family Cases",
+    "description": "Many individuals facing family legal issues, especially women and children, cannot afford legal representation. The Legal Services Authorities Act, 1987, ensures free legal aid is available to eligible persons, including women, children, economically weaker sections, and victims of domestic violence. This aid covers legal advice, representation in court, and mediation services. Accessing legal aid ensures that financial constraints do not hinder anyone from seeking justice in crucial family matters like divorce, custody, or maintenance.",
+    "source": "Legal Services Authorities Act, 1987",
+    "url": "https://indiankanoon.org/doc/1359280/"
+  },
+  {
+    "title": "Special Needs, Special Rights: Protecting Children with Disabilities",
+    "description": "Children with disabilities have enhanced rights under various Indian laws. The Rights of Persons with Disabilities Act, 2016, ensures their right to education, equality, non-discrimination, and accessibility. They also have a clear right to maintenance from parents under Section 125 CrPC, even if they are adults, as long as they cannot maintain themselves due to their disability. These laws aim to integrate them into society, protect them from neglect, and ensure they receive necessary support and care.",
+    "source": "Rights of Persons with Disabilities Act, 2016; Code of Criminal Procedure, 1973, Section 125",
+    "url": "https://indiankanoon.org/doc/1715494/ & https://indiankanoon.org/doc/1727788/#section-125"
+  },
+  {
+    "title": "Single and Ready to Parent: Adoption for Individuals",
+    "description": "Indian law permits single individuals to adopt children. The Juvenile Justice (Care and Protection of Children) Act, 2015, allows single males to adopt a child of any gender, but single females are restricted to adopting a female child or a male child. They must meet specific eligibility criteria, including age and financial stability. This provision offers loving homes to children in need and enables individuals who may not be in a traditional marital setup to fulfill their desire for parenthood.",
+    "source": "Juvenile Justice (Care and Protection of Children) Act, 2015; CARA Guidelines",
+    "url": "https://indiankanoon.org/doc/106954277/"
+  },
+  {
+    "title": "Support During the Fight: Interim Maintenance Rights",
+    "description": "During ongoing divorce or separation proceedings, a financially dependent spouse can seek 'interim maintenance' from the court. This temporary financial support ensures that the applicant can cover their basic needs and litigation expenses until a final decision is reached. The court assesses the income and assets of both parties to determine a just amount. This provision prevents economic hardship for the weaker spouse while the legal battle unfolds, ensuring access to justice.",
+    "source": "Hindu Marriage Act, 1955, Section 24; Code of Criminal Procedure, 1973, Section 125",
+    "url": "https://indiankanoon.org/doc/885698/#section-24 & https://indiankanoon.org/doc/1727788/#section-125"
+  },
+  {
+    "title": "Talk It Out: The Role of Counselling in Family Cases",
+    "description": "Indian family courts heavily emphasize reconciliation and often mandate pre-litigation counselling or mediation in family disputes like divorce or separation. This non-adversarial approach aims to help couples resolve conflicts amicably, understand their differences, and explore possibilities of saving the marriage or reaching a mutually agreeable settlement on issues like child custody and maintenance. Counsellors facilitate dialogue, reducing emotional distress and potentially avoiding lengthy and costly court battles, prioritizing the family's well-being.",
+    "source": "Family Courts Act, 1984",
+    "url": "https://indiankanoon.org/doc/106338/"
+  },
+  {
+    "title": "Mental Health and Marriage: Rights of an Unsound Spouse",
+    "description": "While incurable mental illness can be a ground for divorce under various personal laws (e.g., Hindu Marriage Act), the law also protects the rights of a mentally ill spouse. They are entitled to maintenance. If they cannot manage their affairs, a guardian or manager can be appointed by the court. The courts ensure that divorce based on mental illness is granted only after medical assessment and only if the condition is truly incurable and severe enough to prevent normal marital life, safeguarding vulnerable individuals.",
+    "source": "Hindu Marriage Act, 1955, Section 13(1)(iii); Mental Healthcare Act, 2017",
+    "url": "https://indiankanoon.org/doc/885698/#section-13 & https://indiankanoon.org/doc/141444161/"
+  },
+  {
+    "title": "Marrying Abroad? Your Rights Under the Foreign Marriage Act",
+    "description": "The Foreign Marriage Act, 1969, governs marriages solemnized outside India involving at least one Indian citizen. It allows an Indian citizen to marry a foreign national or another Indian citizen in a foreign country by complying with certain procedures, including giving notice to the Marriage Officer at the Indian Embassy/Consulate. This Act ensures legal validity of such marriages in India, offering a streamlined process and preventing complications related to marital status, divorce, and inheritance for Indians living overseas.",
+    "source": "Foreign Marriage Act, 1969",
+    "url": "https://indiankanoon.org/doc/169131/"
+  },
+  {
+    "title": "Grandparents' Role: Custody and Visitation Rights",
+    "description": "While parents are natural guardians, Indian courts increasingly recognize the significant role of grandparents in a child's life, especially in cases of parental death, separation, or neglect. Although not explicitly codified in many personal laws, grandparents can petition for custody or visitation rights, with the court prioritizing the child's welfare and emotional well-being. Judges consider the child's bond with grandparents and the stability they can offer, often granting visitation rights to maintain familial connections vital for the child's development.",
+    "source": "Guardian and Wards Act, 1890; various High Court and Supreme Court judgments",
+    "url": "https://indiankanoon.org/doc/1359280/"
   }
 ]

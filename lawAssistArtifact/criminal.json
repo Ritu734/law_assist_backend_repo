@@ -1,308 +1,344 @@
 [
-    {
-        "title": "Know Why You're Arrested!",
-        "description": "If the police arrest you, they must immediately tell you why. You have a right to understand the exact charges or reasons for your arrest. This prevents arbitrary detentions and ensures you aren't held without proper cause, allowing you to prepare your defense or inform your family. It's a fundamental safeguard against misuse of power, ensuring transparency from the very start of police involvement.",
-        "source": "Code of Criminal Procedure (CrPC) Section 50(1)",
-        "url": "https://indiankanoon.org/doc/845173/"
-    },
-    {
-        "title": "Right to a Lawyer from Arrest",
-        "description": "Upon arrest, you have the right to speak with and be represented by a lawyer of your choice. The police cannot deny this. If you cannot afford one, the state must provide a free lawyer. This ensures you have legal advice and representation from the very beginning, safeguarding your rights during questioning and throughout the legal process.",
-        "source": "Constitution of India Article 22(1), CrPC Section 50(3), 303, 304",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Must Be Taken to a Judge Within 24 Hours",
-        "description": "After arrest, the police must produce you before a Magistrate (judge) within 24 hours, excluding travel time. This rule prevents prolonged detention by the police without judicial oversight. It ensures that a neutral authority reviews your arrest, protecting you from unlawful imprisonment and potential abuse in custody.",
-        "source": "Constitution of India Article 22(2), CrPC Section 57",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "You Can't Be Forced to Testify Against Yourself",
-        "description": "No person accused of any crime can be forced to be a witness against themselves. You have the right to remain silent during police interrogation. Any confession made to a police officer generally cannot be used as evidence in court, unless made before a Magistrate. This protects you from self-incrimination and coercive tactics.",
-        "source": "Constitution of India Article 20(3), Indian Evidence Act Section 25",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "No Punishment Twice for the Same Crime",
-        "description": "You cannot be prosecuted and punished more than once for the same offense. If you have been acquitted or convicted by a court for a specific crime, you cannot be tried again for that exact same crime. This principle prevents harassment and ensures finality in judicial decisions, offering protection against repeated legal battles for one incident.",
-        "source": "Constitution of India Article 20(2), CrPC Section 300",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Your Right to Bail",
-        "description": "For certain less serious crimes (bailable offenses), you have a right to be released on bail, usually by paying a sum of money or providing a guarantee. For serious crimes (non-bailable offenses), bail is at the court's discretion but is generally granted unless strong reasons exist to deny it. This ensures you are not unduly detained before trial, especially if innocent.",
-        "source": "Code of Criminal Procedure (CrPC) Sections 436, 437, 439",
-        "url": "https://indiankanoon.org/doc/114966/"
-    },
-    {
-        "title": "Free Legal Aid for the Poor",
-        "description": "If you cannot afford a lawyer, you have a right to free legal services provided by the state. This ensures that economic hardship does not prevent anyone from getting a fair trial and proper legal representation. This right is crucial for equal access to justice, especially for vulnerable sections of society.",
-        "source": "Constitution of India Article 39A, CrPC Section 304",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Medical Check-up for Arrested Persons",
-        "description": "When arrested, you have the right to undergo a medical examination by a registered medical practitioner. This can be at your request or the police's. It helps document any injuries at the time of arrest or those sustained later in custody, serving as crucial evidence against custodial torture or to prove existing injuries.",
-        "source": "Code of Criminal Procedure (CrPC) Section 54",
-        "url": "https://indiankanoon.org/doc/1841364/"
-    },
-    {
-        "title": "Special Rules for Women's Arrest",
-        "description": "A woman can only be arrested by a female police officer. She cannot be arrested after sunset and before sunrise, except in exceptional circumstances with a Magistrate's permission. She cannot be taken to a police station just for questioning without a formal arrest. These rules aim to ensure dignity and safety for women during police interactions.",
-        "source": "Code of Criminal Procedure (CrPC) Section 46(4), 160 proviso",
-        "url": "https://indiankanoon.org/doc/1703273/"
-    },
-    {
-        "title": "Right to Know Your Accuser (FIR Copy)",
-        "description": "If someone files a complaint against you at a police station, leading to a First Information Report (FIR), you have the right to obtain a free copy of this FIR. This allows you to know the exact allegations against you and prepare your defense. It ensures transparency and prevents secret accusations.",
-        "source": "Code of Criminal Procedure (CrPC) Section 154(2)",
-        "url": "https://indiankanoon.org/doc/1614949/"
-    },
-    {
-        "title": "Protection Against Cruel or Unusual Punishment",
-        "description": "While not explicitly stated, the right to life and personal liberty includes the right to be treated with dignity and not be subjected to cruel, inhuman, or degrading treatment, especially while in custody or as a prisoner. Courts have emphasized that custodial torture is a grave violation of human rights.",
-        "source": "Constitution of India Article 21",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Your Right to a Speedy Trial",
-        "description": "Every accused person has an implied fundamental right to a speedy trial. Justice delayed is justice denied. Prolonged delays in investigation or trial violate this right. Courts can intervene to ensure timely proceedings, preventing indefinite detention or mental anguish due to pending cases.",
-        "source": "Constitution of India Article 21",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Right to be Present During Trial",
-        "description": "Generally, you have the right to be present in court during your trial. This ensures you can hear the evidence against you, instruct your lawyer, and assist in your defense. While exceptions exist (e.g., for disruptive behaviour), the default is your presence for a fair hearing.",
-        "source": "Code of Criminal Procedure (CrPC) Section 273",
-        "url": "https://indiankanoon.org/doc/1126743/"
-    },
-    {
-        "title": "Right to Receive Police Report (Charge-sheet)",
-        "description": "Once the police complete their investigation, they file a report (charge-sheet) in court. You have the right to receive a copy of this entire report, including all documents the prosecution relies upon. This allows you to understand the evidence and charges against you before the trial begins.",
-        "source": "Code of Criminal Procedure (CrPC) Sections 173(2), 207",
-        "url": "https://indiankanoon.org/doc/1614949/"
-    },
-    {
-        "title": "Right to Anticipatory Bail",
-        "description": "If you anticipate arrest for a non-bailable offense, you can apply to the Sessions Court or High Court for 'anticipatory bail'. If granted, you are released on bail immediately upon arrest. This protects individuals from false accusations and harassment by preventing their arrest in the first place, provided they cooperate with the investigation.",
-        "source": "Code of Criminal Procedure (CrPC) Section 438",
-        "url": "https://indiankanoon.org/doc/114966/"
-    },
-    {
-        "title": "Protection from Ex-Post Facto Laws",
-        "description": "You cannot be punished for an act that was not a crime at the time it was committed. Also, you cannot be subjected to a penalty greater than what was prescribed by the law at the time the offense was committed. This ensures fairness and predictability in law, preventing retroactive application of criminal statutes.",
-        "source": "Constitution of India Article 20(1)",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Rights During Police Search",
-        "description": "If police want to search your home or person, they generally need a search warrant. If no warrant, they must record reasons. Searches must be conducted in the presence of two independent witnesses from the locality. Women must be searched by women. These rules prevent arbitrary and invasive searches, protecting your privacy and property.",
-        "source": "Code of Criminal Procedure (CrPC) Sections 100, 165, 51",
-        "url": "https://indiankanoon.org/doc/1614949/"
-    },
-    {
-        "title": "Victim Compensation Scheme",
-        "description": "If you are a victim of a crime and have suffered loss or injury, you have the right to apply for compensation from the state. This scheme aims to provide financial aid to victims, especially those who cannot afford medical treatment or have lost their livelihood due to the crime. It acknowledges the state's responsibility towards crime victims.",
-        "source": "Code of Criminal Procedure (CrPC) Sections 357A",
-        "url": "https://indiankanoon.org/doc/1359781/"
-    },
-    {
-        "title": "Juvenile Justice: Separate Rules for Minors",
-        "description": "If a person below 18 years (a juvenile) commits an offense, they are not treated as adults. They are dealt with under special laws focused on reform and rehabilitation, not punishment. They appear before a Juvenile Justice Board, not a regular court, and are kept in observation homes, not adult jails. This system aims to protect and reintegrate young offenders.",
-        "source": "Juvenile Justice (Care and Protection of Children) Act, 2015",
-        "url": "https://indiankanoon.org/doc/1298150/"
-    },
-    {
-        "title": "Right to Appeal a Conviction",
-        "description": "If you are convicted by a court, you have the fundamental right to appeal the decision to a higher court. This allows for a review of the judgment and ensures that any errors or injustices can be corrected. It's a crucial safeguard against wrongful convictions, providing a chance for reconsideration.",
-        "source": "Code of Criminal Procedure (CrPC) Sections 372 onwards",
-        "url": "https://indiankanoon.org/doc/295964/"
-    },
-    {
-        "title": "Habeas Corpus: Challenging Unlawful Detention",
-        "description": "If you or someone you know is unlawfully detained by police or anyone else, you can file a 'Habeas Corpus' petition in the High Court or Supreme Court. The court will demand the detained person be produced and inquire into the legality of the detention, ordering immediate release if the detention is found unlawful. It's a powerful tool against arbitrary arrests.",
-        "source": "Constitution of India Article 32, 226",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Right to Call a Relative or Friend on Arrest",
-        "description": "When arrested, you have the right to have one relative or friend informed about your arrest. Police must inform you of this right. This ensures that your family or close contacts know about your whereabouts, helping to arrange legal assistance and support.",
-        "source": "Code of Criminal Procedure (CrPC) Section 50A",
-        "url": "https://indiankanoon.org/doc/845173/"
-    },
-    {
-        "title": "No Arrest Without Reason (Section 41A CrPC)",
-        "description": "For offenses punishable with up to seven years in prison, police generally cannot arrest you without first issuing a notice. You are required to appear before them as per the notice. Arrest only happens if you fail to comply or if arrest is absolutely necessary to prevent further crime. This aims to reduce unnecessary arrests for minor offenses.",
-        "source": "Code of Criminal Procedure (CrPC) Section 41A",
-        "url": "https://indiankanoon.org/doc/1841364/"
-    },
-    {
-        "title": "Rights During Identification Parade",
-        "description": "If you are arrested and the police wish to conduct a Test Identification Parade (TIP) for witnesses to identify you, it must be done fairly. It should be conducted by a Magistrate, not police, and must include several similar-looking individuals alongside you to ensure fairness and prevent suggestive identification.",
-        "source": "Code of Criminal Procedure (CrPC) Section 54A",
-        "url": "https://indiankanoon.org/doc/1841364/"
-    },
-    {
-        "title": "Protection Against Self-Incrimination by Confession",
-        "description": "A confession made by an accused person while in police custody is not admissible in court as evidence against them, unless it is recorded by a Magistrate. This is to prevent police from using coercion or torture to extract confessions. However, if a fact is discovered as a result of such a confession, that specific part related to discovery may be admissible.",
-        "source": "Indian Evidence Act Sections 25, 26, 27",
-        "url": "https://indiankanoon.org/doc/1897486/"
-    },
-    {
-        "title": "Rights for Persons with Mental Illness",
-        "description": "If an accused person appears to be mentally ill and unable to defend themselves, the court must stop the trial and get them medically examined. If found mentally ill, they are sent for treatment, and the trial only resumes once they are fit to understand proceedings. This ensures fair trial for those with mental health conditions.",
-        "source": "Code of Criminal Procedure (CrPC) Sections 328-339",
-        "url": "https://indiankanoon.org/doc/1126743/"
-    },
-    {
-        "title": "Right to Fair Investigation",
-        "description": "Every accused person has a fundamental right to a fair investigation. This means the police must conduct a thorough, impartial, and honest investigation without bias or manipulation. If the investigation is flawed or biased, courts can intervene to ensure justice, as an unfair investigation leads to an unfair trial.",
-        "source": "Constitution of India Article 21",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Right to Cross-Examine Witnesses",
-        "description": "During a trial, when the prosecution brings witnesses against you, your lawyer has the right to question them thoroughly (cross-examination). This allows your defense to test the witness's credibility, expose inconsistencies, and present your side of the story. It's a cornerstone of a fair trial, ensuring the truth is uncovered.",
-        "source": "Indian Evidence Act Sections 137, 138",
-        "url": "https://indiankanoon.org/doc/1908977/"
-    },
-    {
-        "title": "No Arrest Without Proper Authority",
-        "description": "A police officer cannot arrest you without proper legal authority, which usually means a warrant issued by a court, or under specific circumstances defined by law where a warrant is not needed. If an arrest is made without proper legal backing, it is considered unlawful detention. This protects citizens from arbitrary actions by law enforcement.",
-        "source": "Code of Criminal Procedure (CrPC) Section 41",
-        "url": "https://indiankanoon.org/doc/1841364/"
-    },
-    {
-        "title": "Right to Compound Offences",
-        "description": "For certain less serious crimes, especially those affecting private individuals more than society, the law allows for 'compounding' the offense. This means the victim and accused can settle the matter out of court, often involving compensation. Once compounded, the case is closed, avoiding a full trial. This promotes reconciliation and reduces court burden.",
-        "source": "Code of Criminal Procedure (CrPC) Section 320",
-        "url": "https://indiankanoon.org/doc/1126743/"
-    },
-    {
-        "title": "Rights of Under-Trial Prisoners",
-        "description": "Persons awaiting trial, known as under-trials, are presumed innocent until proven guilty. They have rights to humane conditions in prison, including adequate food, medical care, and family visits. Their fundamental rights are not completely extinguished, and they cannot be subjected to harsher conditions than convicted prisoners. They should also have access to legal aid.",
-        "source": "Constitution of India Article 21, various Supreme Court judgments",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Right to Parole and Furlough",
-        "description": "Convicted prisoners, after serving a certain period of their sentence, may be eligible for temporary release on 'parole' or 'furlough'. Parole is for a specific purpose (e.g., family emergency) and can be granted multiple times, while furlough is a longer, regular break to maintain family ties. These are reformative measures, not a right, but granted under specific rules.",
-        "source": "Prison Act, 1894, State Prison Rules",
-        "url": "https://indiankanoon.org/doc/1723223/"
-    },
-    {
-        "title": "Victim's Right to be Heard",
-        "description": "In many criminal cases, particularly those involving serious offenses, the victim has the right to be heard by the court before a decision like bail or sentencing is made. They can also file an appeal against an acquittal or insufficient sentence. This ensures the victim's perspective is considered, granting them a more active role in the justice process.",
-        "source": "Code of Criminal Procedure (CrPC) Sections 372 Proviso",
-        "url": "https://indiankanoon.org/doc/295964/"
-    },
-    {
-        "title": "Rights of Persons with Disabilities in Justice System",
-        "description": "Persons with disabilities have the right to reasonable accommodations in the criminal justice system. This includes accessible courtrooms, sign language interpreters, or assistive devices. Police and courts must ensure they can effectively participate in proceedings and understand their rights, preventing discrimination and ensuring equal access to justice.",
-        "source": "Rights of Persons with Disabilities Act, 2016",
-        "url": "https://indiankanoon.org/doc/902482/"
-    },
-    {
-        "title": "Protection for Child Victims (POCSO Act)",
-        "description": "Children who are victims of sexual offenses have special protections. Their statements are recorded sensitively, often by a female officer and not in front of the accused. Their identity is kept confidential, and speedy trial is mandated. The focus is on their well-being and preventing further trauma.",
-        "source": "Protection of Children from Sexual Offences (POCSO) Act, 2012",
-        "url": "https://indiankanoon.org/doc/106560965/"
-    },
-    {
-        "title": "Right to Not Be Called to Police Station Unnecessarily",
-        "description": "Police cannot compel you to attend a police station for questioning if you are a male below 15 or above 65 years of age, or a woman. Their statement must be recorded at their residence. This protects vulnerable individuals from harassment or intimidation at police stations, ensuring their comfort and safety during investigation.",
-        "source": "Code of Criminal Procedure (CrPC) Section 160",
-        "url": "https://indiankanoon.org/doc/1614949/"
-    },
-    {
-        "title": "Rights During Statement Recording by Police",
-        "description": "When police question you, you are legally bound to answer truthfully, except for questions that might incriminate you. Your statement made to the police cannot be used as evidence against you in court. This ensures you don't falsely implicate yourself under pressure during interrogation.",
-        "source": "Code of Criminal Procedure (CrPC) Section 161",
-        "url": "https://indiankanoon.org/doc/1614949/"
-    },
-    {
-        "title": "Magistrate Recorded Confessions Are Valid",
-        "description": "If you wish to make a confessional statement, it must be recorded by a Magistrate, not a police officer. Before recording, the Magistrate must ensure it is voluntary and that you understand you are not bound to make it and it can be used against you. This adds a layer of protection, ensuring confessions are genuine and not coerced.",
-        "source": "Code of Criminal Procedure (CrPC) Section 164",
-        "url": "https://indiankanoon.org/doc/1614949/"
-    },
-    {
-        "title": "Protection Against Police Torture",
-        "description": "No person, regardless of their alleged crime, can be subjected to torture, cruel, or inhuman treatment by police or anyone else in custody. Any evidence obtained through torture is inadmissible. Victims of custodial torture have the right to medical aid and legal recourse. This is a crucial right against abuse of power.",
-        "source": "Constitution of India Article 21, Supreme Court Judgments",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Right to Demand Legal Practitioner's Presence During Interrogation",
-        "description": "While being interrogated by the police, you have the right to have your lawyer present. While the lawyer may not actively participate in the questioning, their presence can ensure that your rights are not violated and that the interrogation proceeds fairly, preventing coercion or undue influence.",
-        "source": "Constitution of India Article 22(1)",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Rights Regarding Electronic Evidence",
-        "description": "Electronic evidence (like phone data, emails, CCTV footage) must be collected and presented in court according to specific rules to be admissible. It requires proper certification and safeguards against tampering. If rules are not followed, such evidence can be challenged, ensuring its reliability and preventing misuse.",
-        "source": "Indian Evidence Act Section 65B, Information Technology Act, 2000",
-        "url": "https://indiankanoon.org/doc/1908977/"
-    },
-    {
-        "title": "No Arrest for Civil Disputes",
-        "description": "Police cannot arrest you for purely civil disputes, such as non-payment of debt or breach of contract, unless there's a clear criminal offense involved like fraud. Criminal law is meant for offenses against society, not for resolving private disagreements. This prevents misuse of police power in civil matters.",
-        "source": "General legal principles, not specific section but implied by CrPC scope",
-        "url": "https://indiankanoon.org/doc/1614949/"
-    },
-    {
-        "title": "Right to Get Back Seized Property",
-        "description": "If your property (e.g., vehicle, documents) is seized by the police during an investigation, you have the right to apply to the court for its return once it's no longer needed for investigation or trial. The court will decide on its release, often with conditions, ensuring your property is not indefinitely held.",
-        "source": "Code of Criminal Procedure (CrPC) Section 451, 452",
-        "url": "https://indiankanoon.org/doc/114966/"
-    },
-    {
-        "title": "Rights During Search of a Female",
-        "description": "When a female's person needs to be searched, it must be done by another female with strict regard to decency. This ensures the privacy and dignity of the individual during potentially intrusive procedures. Any violation of this rule can lead to legal consequences for the officers involved.",
-        "source": "Code of Criminal Procedure (CrPC) Section 51(2)",
-        "url": "https://indiankanoon.org/doc/1841364/"
-    },
-    {
-        "title": "Right to Get a Copy of Judgment",
-        "description": "After a criminal trial concludes and a judgment (conviction or acquittal) is pronounced, you have the right to obtain a free copy of the full judgment immediately. This allows you and your lawyer to understand the court's reasoning and decide on future legal steps, such as filing an appeal.",
-        "source": "Code of Criminal Procedure (CrPC) Section 363",
-        "url": "https://indiankanoon.org/doc/1359781/"
-    },
-    {
-        "title": "Rights of Foreigners in India's Legal System",
-        "description": "Foreign nationals arrested in India have the right to immediate consular access and assistance from their country's embassy or consulate. They are also entitled to free legal aid and translation services if they do not understand the language of the court. Their basic human rights remain protected under Indian law.",
-        "source": "Constitution of India Article 21, Vienna Convention on Consular Relations",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Protection Against Defamation by Media (Limited)",
-        "description": "While media has freedom of expression, it cannot publish baseless or defamatory content about an accused person that prejudges guilt before trial. Courts can issue orders to prevent such reporting that might prejudice a fair trial. However, this right is balanced against the public's right to information.",
-        "source": "Constitution of India Article 21, various Supreme Court judgments",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Right to Choose Your Defence",
-        "description": "You have the right to choose how you want to defend yourself in court. This includes selecting your own lawyer, deciding whether to present witnesses, or even defending yourself personally if you wish. The court cannot compel you to adopt a particular defense strategy, ensuring your autonomy in your legal battle.",
-        "source": "Constitution of India Article 22(1)",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Rights Against Discrimination in Justice System",
-        "description": "No person can be denied justice or subjected to discriminatory treatment in the criminal legal system based on religion, race, caste, sex, or place of birth. Every individual is entitled to equal protection of the laws and a fair trial, regardless of their background.",
-        "source": "Constitution of India Article 14, 15",
-        "url": "https://indiankanoon.org/doc/1715423/"
-    },
-    {
-        "title": "Right to Transfer a Case",
-        "description": "If you believe you cannot get a fair trial in a particular court or district due to local prejudice, political influence, or other reasons, you have the right to request the transfer of your case to another court of equal or superior jurisdiction. This ensures impartiality and a just trial.",
-        "source": "Code of Criminal Procedure (CrPC) Sections 406, 407",
-        "url": "https://indiankanoon.org/doc/114966/"
-    },
-    {
-        "title": "Protection Against Arbitrary Investigation",
-        "description": "Police must follow proper procedures during investigation, respecting your rights. They cannot conduct arbitrary or illegal interrogations, searches, or seizures. Any evidence collected illegally may be challenged in court. This ensures accountability for law enforcement and protects citizens from overreach.",
-        "source": "Code of Criminal Procedure (CrPC) various sections (e.g., 100, 165)",
-        "url": "https://indiankanoon.org/doc/1614949/"
-    }
+  {
+    "title": "Your Right to Know: Grounds for Arrest",
+    "description": "If you are arrested in India, the police must immediately inform you about the exact reasons for your arrest. This fundamental right ensures transparency and prevents arbitrary detentions. It allows you to understand the charges and prepare your defense effectively, including seeking legal counsel. Not being informed of the grounds could make your detention unlawful, empowering you to challenge it.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 50(1) & The Constitution of India - Article 22(1)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Access to Justice: Right to Consult a Lawyer",
+    "description": "Upon arrest, every person has a right to consult and be defended by a legal practitioner of their choice. This right is immediate and extends throughout the detention period. It ensures that you receive proper legal advice from the moment of arrest, protecting you from self-incrimination or unfair treatment. Police cannot prevent you from meeting your lawyer.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 50(3) & The Constitution of India - Article 22(1)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "24-Hour Rule: Production Before Magistrate",
+    "description": "Anyone arrested and detained without a warrant must be produced before the nearest Magistrate within 24 hours of arrest, excluding travel time. This crucial safeguard prevents illegal and prolonged police custody, ensuring judicial scrutiny over the arrest. If the police fail to do so, the detention becomes unlawful, and you can be released.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 57 & The Constitution of India - Article 22(2)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Right to Silence: Protection Against Self-Incrimination",
+    "description": "No person accused of any offence shall be compelled to be a witness against themselves. This means you have the right to remain silent during police interrogation and cannot be forced to give statements that might incriminate you. Any confession obtained through coercion or force is inadmissible in court, safeguarding your fundamental rights during investigation.",
+    "source": "The Constitution of India - Article 20(3)",
+    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+  },
+  {
+    "title": "No Double Jeopardy: Protection Against Repeated Punishment",
+    "description": "No person shall be prosecuted and punished for the same offence more than once. This principle, known as 'double jeopardy,' means if you have been tried and acquitted or convicted for a specific crime, you cannot be tried again for the exact same offence based on the same facts. It provides finality to legal proceedings and prevents harassment.",
+    "source": "The Constitution of India - Article 20(2)",
+    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+  },
+  {
+    "title": "Ex-Post Facto Laws: No Punishment for Past Actions",
+    "description": "No person shall be convicted of any offence except for violation of a law in force at the time of the commission of the act charged as an offence. This means you cannot be punished for an act that was not illegal when you committed it, nor can you be subjected to a penalty greater than what was prescribed at that time. It ensures fairness and predictability in law.",
+    "source": "The Constitution of India - Article 20(1)",
+    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+  },
+  {
+    "title": "Free Legal Aid: A Right for the Vulnerable",
+    "description": "If you cannot afford a lawyer, the state must provide free legal aid. This right is available to those who are poor or belong to certain vulnerable groups, ensuring that economic or social disadvantages do not prevent access to justice. It's a fundamental aspect of a fair trial, guaranteeing equal opportunities for defense.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 304 & The Constitution of India - Article 39A",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Women's Rights During Arrest",
+    "description": "A woman can only be arrested by a female police officer, and ideally, only between sunrise and sunset, except in exceptional circumstances with prior permission from a Judicial Magistrate. This ensures dignity and prevents harassment during arrest. Furthermore, a woman accused of an offense punishable with less than seven years' imprisonment should not be arrested solely because it's a cognizable offence.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 46(4)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Medical Examination of the Accused",
+    "description": "When there are reasonable grounds to believe that a medical examination will provide evidence, a police officer not below the rank of sub-inspector can request a registered medical practitioner to examine the arrested person. This includes cases of alleged rape. The accused can also request a medical examination to prove their innocence, ensuring transparency and proper evidence collection.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 53 & 53A",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Inform a Friend or Relative About Arrest",
+    "description": "Every person arrested has the right to have one relative, friend, or other person known to them informed of their arrest and the place where they are being held. The police officer making the arrest must inform the arrested person of this right immediately. This ensures the well-being of the arrested person and prevents secret detentions.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 50A",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Automatic Bail for Bailable Offenses",
+    "description": "If you are arrested for a 'bailable offence' (less serious crimes listed in the CrPC as bailable), you have an automatic right to bail. You must be released on bail, either with or without sureties, when you are prepared to furnish security. The police officer or the court has no discretion to refuse bail in such cases, ensuring immediate release.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 436",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Anticipatory Bail: Pre-Arrest Protection",
+    "description": "If you apprehend arrest for a non-bailable offence, you can apply to the High Court or Sessions Court for 'anticipatory bail'. If granted, you will be released on bail even before arrest. This provision protects individuals from false accusations or harassment, allowing them to participate in the investigation without being immediately taken into custody.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 438",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Regular Bail: Post-Arrest Release",
+    "description": "After an arrest for a non-bailable offence, you can apply for 'regular bail' to the court. Unlike bailable offences, granting regular bail is at the court's discretion, considering factors like the nature and gravity of the offence, risk of fleeing, or tampering with evidence. The court ensures your presence for trial while safeguarding your liberty.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 437 & 439",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Confession to Police: Inadmissible in Court",
+    "description": "A confession made by an accused person to a police officer cannot be used as evidence against them in court. This rule is a vital safeguard against police coercion and torture to extract confessions. While certain exceptions exist (like discovery of facts), the general principle protects individuals from being convicted solely on police statements.",
+    "source": "The Indian Evidence Act, 1872 - Section 25",
+    "url": "https://legislative.gov.in/sites/default/files/A1872-01.pdf"
+  },
+  {
+    "title": "Rights During Police Interrogation",
+    "description": "During interrogation, you have the right to remain silent and are not obligated to answer every question. You cannot be subjected to torture, cruel, or inhuman treatment. You also have the right to have your lawyer present during interrogation, although not necessarily within earshot, ensuring your rights are protected throughout the questioning process.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 161 & The Constitution of India - Article 20(3)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Right to a Fair Trial",
+    "description": "Every person accused of a crime has the right to a fair trial, which includes being heard by an impartial court, having adequate time and facilities for preparing a defence, examining witnesses, and being tried without undue delay. This fundamental right ensures justice is served fairly, protecting individuals from arbitrary and biased legal proceedings.",
+    "source": "The Constitution of India - Article 21 & The Code of Criminal Procedure, 1973 (CrPC)",
+    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+  },
+  {
+    "title": "Presumption of Innocence: Guilty Until Proven",
+    "description": "In the Indian legal system, an accused person is presumed innocent until proven guilty beyond a reasonable doubt. The burden of proof lies entirely on the prosecution to establish guilt. This fundamental principle ensures that no one is wrongly convicted and underscores the importance of a robust defense and credible evidence in securing a conviction.",
+    "source": "The Indian Evidence Act, 1872 - Section 101 & General Principles of Criminal Jurisprudence",
+    "url": "https://legislative.gov.in/sites/default/files/A1872-01.pdf"
+  },
+  {
+    "title": "Victim's Right to FIR Copy",
+    "description": "Any person can obtain a copy of the First Information Report (FIR) free of charge from the police station where it was registered. This right ensures transparency and allows victims or their representatives to know the details of the complaint, aiding them in understanding the investigation process and participating effectively in the legal proceedings.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 154(2)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Right to Copies of Documents",
+    "description": "Before the start of a trial, the accused has the right to receive copies of the police report, FIR, statements of witnesses recorded by the police, and other relevant documents. This ensures the accused has full knowledge of the evidence against them, enabling them to prepare their defense effectively and ensure a fair trial process.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 207",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Right to Speedy Trial",
+    "description": "While not explicitly stated in one section, the right to a speedy trial is a fundamental aspect of the Right to Life and Personal Liberty. Undue delay in trial can violate an accused person's rights. Courts often intervene to ensure trials are concluded within a reasonable timeframe, preventing prolonged incarceration of undertrials and ensuring timely justice.",
+    "source": "The Constitution of India - Article 21 & Supreme Court Judgments (e.g., Hussainara Khatoon v. Home Secretary)",
+    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+  },
+  {
+    "title": "Protection from Torture and Ill-Treatment",
+    "description": "No person, whether arrested or in custody, can be subjected to torture, cruel, inhuman, or degrading treatment. This right is derived from the fundamental right to life and personal liberty. Any evidence obtained through torture is inadmissible, and perpetrators can face legal action. This safeguards human dignity even during legal proceedings.",
+    "source": "The Constitution of India - Article 21 & The Indian Penal Code, 1860 (IPC) - Section 330 & 331",
+    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+  },
+  {
+    "title": "Rights of Juvenile Accused",
+    "description": "A child in conflict with the law (below 18 years) has distinct rights under the Juvenile Justice (Care and Protection of Children) Act. They cannot be held in adult prisons, have a right to legal aid, and their identity must be protected. The focus is on rehabilitation rather than punishment, ensuring a child-friendly justice system.",
+    "source": "The Juvenile Justice (Care and Protection of Children) Act, 2015",
+    "url": "https://legislative.gov.in/sites/default/files/A2015-02.pdf"
+  },
+  {
+    "title": "Rights of Persons with Disabilities",
+    "description": "Persons with disabilities involved in criminal cases have specific rights, including accessible courtrooms, reasonable accommodations, and the provision of support persons like interpreters for sign language or guides for the visually impaired. The justice system must ensure their effective participation and prevent discrimination, upholding their dignity and equality.",
+    "source": "The Rights of Persons with Disabilities Act, 2016 (RPwD Act) - Section 12",
+    "url": "https://legislative.gov.in/sites/default/files/A2016-49.pdf"
+  },
+  {
+    "title": "Quashing of FIR: Challenging False Cases",
+    "description": "If an FIR (First Information Report) is lodged against you that is frivolous, malicious, or lacks any legal basis, you have the right to approach the High Court to 'quash' (cancel) it. This power is exercised by the High Court to prevent abuse of the legal process and ensure that innocent individuals are not subjected to unnecessary prosecution.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 482",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Compounding of Offences: Settling Out of Court",
+    "description": "For certain less serious offences, specified in the law as 'compoundable offences', the victim or aggrieved party can agree to drop the charges against the accused, usually in exchange for compensation or an apology. This allows for amicable settlement and saves court time. Once compounded, the accused is acquitted, closing the case.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 320",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Plea Bargaining: Negotiating a Lighter Sentence",
+    "description": "In certain cases, an accused person can opt for 'plea bargaining', where they admit guilt to a lesser charge in exchange for a lighter sentence. This can result in a quicker resolution of the case, reduced legal costs, and a less severe punishment. It is a voluntary process that requires the consent of both the accused and the victim.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Chapter XXIA (Sections 265A to 265L)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Rights During Search and Seizure",
+    "description": "When police conduct a search, they must do so in the presence of two independent and respectable witnesses from the locality. A list of all seized items must be prepared and a copy given to the person from whose premises the items were seized. This ensures transparency and prevents planting of evidence or false allegations.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 100",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "No Arrest Without Warrant for Non-Cognizable Offence",
+    "description": "For 'non-cognizable offences' (less serious crimes where police cannot arrest without a warrant), a police officer cannot arrest you without a warrant issued by a Magistrate. This is a crucial protection against arbitrary arrest for minor infractions, ensuring that judicial oversight is required before your liberty is curtailed.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 41",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "FIR Registration for Cognizable Offences",
+    "description": "If information relating to a 'cognizable offence' (serious crimes where police can arrest without a warrant) is given orally or in writing to an officer-in-charge of a police station, they must record it as a First Information Report (FIR). This is a legal duty, and refusal to register an FIR can lead to legal action against the officer.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 154(1)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Magistrate's Power to Order Investigation",
+    "description": "If police refuse to register an FIR for a cognizable offence, or if you are dissatisfied with an investigation, you have the right to approach a Magistrate. The Magistrate can then order the police to investigate the matter. This provides a judicial recourse for citizens when police fail to perform their duties in registering or investigating crimes.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 156(3)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Discharge of Accused Before Trial",
+    "description": "If, after considering the police report and other documents, the court finds that there are insufficient grounds to proceed against the accused, or that the charge is groundless, the accused can be 'discharged' even before the trial formally begins. This prevents unnecessary and prolonged prosecution in cases lacking prima facie evidence.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 239 & 245",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Right to Know the Charges Framed",
+    "description": "Before the trial proceeds, the court must frame specific charges against the accused. These charges must clearly state the offence committed and the specific legal provisions violated. The accused has the right to understand these charges fully, which is essential for preparing an effective defence and ensures a fair and transparent trial.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 228 & 240",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Right to Cross-Examine Witnesses",
+    "description": "In a criminal trial, the accused or their lawyer has the right to cross-examine prosecution witnesses. This means questioning them to test the veracity of their statements and expose any inconsistencies or biases. This right is fundamental to a fair trial, allowing the defense to challenge the evidence presented against the accused.",
+    "source": "The Indian Evidence Act, 1872 - Section 137",
+    "url": "https://legislative.gov.in/sites/default/files/A1872-01.pdf"
+  },
+  {
+    "title": "Right to Appeal Against Conviction",
+    "description": "If convicted by a lower court, the accused has the right to appeal the conviction to a higher court. This allows for judicial review of the verdict and sentence, ensuring that no miscarriage of justice occurs. Different types of appeals are available depending on the original court and the nature of the offence.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 374",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Victim's Right to Appeal Against Acquittal",
+    "description": "While traditionally only the state could appeal an acquittal, now a victim also has the right to appeal an order of acquittal, or a conviction for a lesser offence, or inadequacy of compensation. This empowers victims to challenge court decisions they believe are unjust, ensuring their voice is heard in the criminal justice process.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 372 (Proviso)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Arrest by Private Person: Citizen's Power",
+    "description": "A private person can arrest anyone who, in their presence, commits a non-bailable and cognizable offence, or any proclaimed offender. The arrested person must then be handed over to a police officer without unnecessary delay. This allows citizens to act in immediate emergencies but mandates swift transfer to law enforcement.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 43",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Arrest by a Magistrate: Direct Intervention",
+    "description": "Any Judicial Magistrate or Executive Magistrate can personally arrest, or order the arrest of, any person who commits an offence in their presence and within their local jurisdiction. The arrested person must then be committed to custody. This power enables Magistrates to take immediate action against offenders observed by them.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 44",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Release on Bond After Arrest Without Warrant",
+    "description": "If a person arrested without a warrant for a non-cognizable offence is unable to furnish bail, and the police officer believes there's no need for further investigation, the person may be released on executing a bond, with or without sureties. This helps avoid unnecessary detention for minor offences, balancing liberty with investigative needs.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 59",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Rights of Mentally Ill Persons in Criminal Justice",
+    "description": "The law provides specific safeguards for persons with mental illness involved in criminal cases. This includes mandatory psychiatric evaluation, provision for treatment instead of imprisonment, and the right to legal aid. The focus is on their well-being and ensuring that their mental health condition is appropriately addressed throughout the legal process.",
+    "source": "The Mental Healthcare Act, 2017 (MHA) - Section 103",
+    "url": "https://legislative.gov.in/sites/default/files/A2017-10.pdf"
+  },
+  {
+    "title": "Confession Recorded by Magistrate",
+    "description": "While confessions to police are inadmissible, an accused person can make a confession to a Magistrate. Before recording, the Magistrate must ensure the confession is voluntary and inform the person they are not bound to confess. If recorded correctly, such a confession can be used as evidence, providing a critical distinction from police statements.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 164",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Protection of Witnesses: Ensuring Fair Testimony",
+    "description": "Witnesses in criminal cases have a right to protection from intimidation, harassment, or harm. While a comprehensive witness protection law is still evolving, courts often pass orders to ensure their safety and allow them to depose freely. This is crucial for obtaining truthful evidence and ensuring the integrity of the judicial process.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) & Supreme Court Judgments (e.g., Mahender Chawla v. Union of India)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Production of Documents by Order of Court",
+    "description": "Any court can order a person to produce a document or thing that is necessary or desirable for the purpose of any investigation, inquiry, trial, or other proceeding. This power ensures that relevant evidence is brought before the court, aiding in the discovery of truth and fair adjudication of criminal matters.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 91",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Dying Declaration as Evidence",
+    "description": "When a person is on the verge of death and makes a statement about the cause of their death or circumstances leading to it, this statement, known as a 'dying declaration,' can be admitted as evidence in court. This is an exception to the hearsay rule, based on the belief that a person nearing death would not lie.",
+    "source": "The Indian Evidence Act, 1872 - Section 32(1)",
+    "url": "https://legislative.gov.in/sites/default/files/A1872-01.pdf"
+  },
+  {
+    "title": "Separation of Undertrials from Convicts",
+    "description": "Undertrial prisoners, who are still awaiting trial or whose trial is ongoing, have the right to be kept separate from convicted criminals in jails. This is a crucial distinction to uphold the presumption of innocence and prevent contamination of undertrials by association with hardened criminals, promoting their eventual rehabilitation.",
+    "source": "Prison Manuals & United Nations Standard Minimum Rules for the Treatment of Prisoners (Nelson Mandela Rules)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Commutation and Remission of Sentences",
+    "description": "After conviction, prisoners have the right to apply for 'commutation' (reducing the severity of punishment, e.g., death to life imprisonment) or 'remission' (reducing the duration of punishment). These powers are exercised by the President, Governors, or appropriate governments based on good conduct or special circumstances, offering a chance for reform.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Sections 432 & 433 & The Constitution of India - Article 72 & 161",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Habeas Corpus: Challenging Unlawful Detention",
+    "description": "The writ of 'Habeas Corpus' (Latin for 'you may have the body') is a powerful legal remedy that can be filed in the High Court or Supreme Court to challenge unlawful detention. If a person is held without legal authority or proper procedure, the court can order their production and immediate release, ensuring individual liberty.",
+    "source": "The Constitution of India - Article 32 & 226",
+    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+  },
+  {
+    "title": "Rights of Accused During Remand",
+    "description": "When an accused person is in police or judicial custody (remand), they retain several rights. This includes the right to a medical examination, to meet their lawyer, to receive proper food and hygiene, and protection from torture. Periodic production before a Magistrate ensures continuous judicial oversight of their detention.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 167 & The Constitution of India - Article 21",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Women Not to Be Called to Police Station at Night",
+    "description": "A woman cannot be required to attend a police station for interrogation or examination after sunset and before sunrise. This provision is designed to protect women's dignity and safety during investigations. In exceptional circumstances, with written permission from a judicial magistrate, an exception may be made, but typically, police must respect this boundary.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 160 (Proviso)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Police Officer's Duty to Wear Identification",
+    "description": "Every police officer, including those in plain clothes, must wear a name tag with their designation. This ensures accountability and allows citizens to identify the officer they are interacting with. It is a simple yet effective measure to prevent misconduct and ensure transparency in police actions, upholding the public's right to know who is exercising authority.",
+    "source": "Police Act, 1861 & State Police Manuals (often implemented via court directions)",
+    "url": "https://legislative.gov.in/sites/default/files/A1861-05.pdf"
+  },
+  {
+    "title": "Right to Dignity During Custody and Investigation",
+    "description": "Every person, even when arrested or in custody, retains their fundamental right to dignity. This means police and judicial authorities must treat them with respect, avoiding physical or verbal abuse, public humiliation, or inhumane conditions. This right is derived from Article 21 of the Constitution, ensuring humanity in the criminal justice process.",
+    "source": "The Constitution of India - Article 21 & Supreme Court Judgments (e.g., D.K. Basu v. State of West Bengal)",
+    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+  },
+  {
+    "title": "Right to be Informed about Free Legal Aid",
+    "description": "Upon arrest, it is the duty of the police officer to inform the arrested person that they are entitled to free legal aid if they are unable to arrange for legal representation. This ensures that the right to free legal services is not merely on paper but effectively communicated to those who need it most, facilitating access to justice.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 50(2)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "No Arrest for Minor Offences (7-Year Rule)",
+    "description": "For offences punishable with imprisonment up to 7 years, police should not make an arrest automatically. They must first issue a notice to the person to appear, and arrest only if necessary for reasons like preventing further offence, proper investigation, or ensuring court appearance. This reduces unnecessary arrests for less serious crimes.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 41A & 41(1)(b)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Right to Information About Bailable/Non-Bailable Status",
+    "description": "When a police officer arrests a person without a warrant for a non-bailable offence, they must inform the person that they are entitled to be released on bail if sureties are provided. While discretionary, this informs the accused of their potential route to freedom, even for more serious charges, ensuring procedural fairness.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 50(2)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Right to be Present During Trial",
+    "description": "An accused person has the right to be physically present in court during their trial, unless specifically exempted by the court for reasons like disorderly conduct or voluntarily waiving the right. Their presence allows them to hear the evidence against them, instruct their lawyer, and participate in their defense, ensuring a fair and transparent process.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 273",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Protection Against Arbitrary Searches of Body",
+    "description": "When a person is arrested and needs to be searched, the search must be conducted with strict regard to decency. For women, the search must be carried out by another woman with strict regard to decency. This ensures the protection of dignity and privacy during personal searches, preventing arbitrary or humiliating procedures.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 51(2)",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Right to Recall Witnesses",
+    "description": "After a witness has been examined, either the prosecution or the defence can apply to the court to recall them for further cross-examination or re-examination. This right is crucial for clarifying points, introducing new evidence, or rectifying omissions, ensuring that all relevant facts are brought before the court for a just decision.",
+    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 311",
+    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+  },
+  {
+    "title": "Fair Opportunity to Defend",
+    "description": "Every accused person has the right to a fair opportunity to present their defence. This includes calling their own witnesses, producing documents, and arguing their case. The court must provide ample time and facilities for the defence, ensuring a level playing field and preventing conviction based on incomplete or unchallenged evidence.",
+    "source": "The Constitution of India - Article 21 & The Code of Criminal Procedure, 1973 (CrPC) - Section 233 & 243",
+    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+  }
 ]
