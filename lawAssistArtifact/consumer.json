@@ -1,338 +1,308 @@
 [
   {
-    "title": "Got a Faulty Fridge? Know Your Right to Replacement!",
-    "description": "Imagine buying a brand new refrigerator, only for it to stop cooling within a week. As a consumer in India, you're protected against such defects. The law ensures you have the right to get a replacement, repair, or even a refund if the product is found to be faulty. Don't let retailers push you away; keep your purchase receipt and demand what's rightfully yours under consumer protection laws for defective goods.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Defect in Goods)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Received a Faulty Gadget? Your Right to a Refund is Strong!",
+    "description": "Consumers receiving defective products have clear rights. If an item is not fit for purpose or doesn't match its description, you can demand repair, replacement, or a full refund. Retailers cannot deny these rights based on vague policies. Understand your options and don't settle for less than what you paid for. File a complaint if needed.",
+    "url": "https://www.livelaw.in/news-updates/consumer-protection-act-2019-defective-products-rights-208945",
+    "ipc_section": "CPA, 2019, Section 2(10), Section 2(47)"
   },
   {
-    "title": "Ad Promised Gold, Delivered Brass? Fight Misleading Ads!",
-    "description": "Have you ever bought something based on an advertisement, only to find the product doesn't live up to the claims? Indian consumer law strictly penalizes misleading advertisements. If an ad makes false promises about a product's quality, quantity, or performance, you have the right to complain. Keep evidence of the advertisement and your purchase. You can seek compensation for the deception and ensure others aren't fooled by similar dishonest marketing tactics.",
-    "source": "Consumer Protection Act, 2019, Chapter VI, Section 49 (Misleading Advertisements)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section49"
+    "title": "Misleading Ads: Don't Fall for False Claims, Report Them!",
+    "description": "Indian law protects consumers from misleading advertisements. If an ad makes false claims about a product's quality, quantity, or performance, it's a violation. Consumers can report such ads to consumer authorities. Manufacturers and endorsers can face penalties for making or promoting deceptive claims. Be vigilant and question exaggerated promises.",
+    "url": "https://economictimes.indiatimes.com/news/economy/policy/how-consumer-protection-act-2019-empowers-you-against-misleading-ads-and-unfair-trade-practices/articleshow/70275819.cms",
+    "ipc_section": "CPA, 2019, Section 2(28), Section 89"
   },
   {
-    "title": "Bank Failed to Update KYC? Know Your Rights Against Service Lapses!",
-    "description": "If your bank causes you inconvenience or financial loss due to its negligence, like failing to update KYC despite your submissions, it's considered a deficiency in service. Indian consumer law empowers you to seek redressal. You can file a complaint for the inconvenience caused, and the bank may be held liable to compensate you. Always keep records of your communications and transactions to strengthen your case and ensure fair banking practices.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Service Not Up to Mark? Know Your Rights Against Deficiency",
+    "description": "From telecom to banking, if a service falls short of its promised quality, standard, or type, you're protected. This includes delays, negligence, or inadequate service. Consumers can claim compensation for losses suffered due to such deficiencies. Document everything and lodge a formal complaint to seek redressal effectively.",
+    "url": "https://www.thehindubusinessline.com/news/national/consumer-protection-act-what-does-deficiency-in-service-mean/article65709569.ece",
+    "ipc_section": "CPA, 2019, Section 2(11)"
   },
   {
-    "title": "Airline Delayed Your Flight? Claim Compensation for Deficiency!",
-    "description": "Experiencing significant flight delays or cancellations can ruin your travel plans. Under Indian consumer laws, airlines have an obligation to provide services efficiently. If delays are due to the airline's fault and cause you substantial inconvenience or financial loss (like missing a connecting flight), you have the right to seek compensation. Keep all booking details, boarding passes, and records of communication. Your right to efficient service is paramount.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service by Airlines)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Unfair Trade Practices: What You Need to Know and How to Fight Back",
+    "description": "Sellers employing deceptive or fraudulent methods to promote goods or services are engaging in unfair trade practices. This includes false representation, pyramid schemes, or price manipulation. Consumers have the right to challenge such practices and seek compensation. Awareness is key to identifying and reporting these violations for justice.",
+    "url": "https://timesofindia.indiatimes.com/blogs/legal-eye/consumer-protection-act-2019-an-overview-of-the-rights-and-remedies/",
+    "ipc_section": "CPA, 2019, Section 2(47)"
   },
   {
-    "title": "Unfair Charges on Your Bill? Challenge Unfair Trade Practices!",
-    "description": "Have you noticed arbitrary or hidden charges added to your bill, perhaps at a restaurant or for a service? This could be an unfair trade practice. Indian consumer law protects you from such deceptive practices. Always scrutinize your bills. If you find unjust charges, you have the right to dispute them. Gather evidence like the bill and any prior agreements. You can report these practices to consumer forums and seek a refund for the excess amount.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "E-commerce Woes: Your Online Purchase Protection Explained",
+    "description": "Shopping online comes with its own set of risks. The Consumer Protection Act extends to e-commerce, holding platforms and sellers accountable for defective products, delayed delivery, or misleading information. Consumers can complain against e-commerce entities just as they would against traditional retailers. Keep digital records of all transactions.",
+    "url": "https://www.business-standard.com/article/economy-policy/e-commerce-firms-must-comply-with-consumer-rules-from-today-120072301053_1.html",
+    "ipc_section": "CPA, 2019, Section 2(16), Section 2(47)"
   },
   {
-    "title": "Doctor's Negligence Caused Harm? Seek Justice for Medical Deficiency!",
-    "description": "Medical services fall under the purview of consumer protection. If you suffer harm or injury due to a doctor's or hospital's negligence, misdiagnosis, or substandard care, you have the right to seek redressal. Keep all medical records, prescriptions, and bills. This allows you to file a complaint for medical negligence. The law ensures that healthcare providers are accountable for maintaining professional standards and providing due care to patients.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Medical Negligence)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "MRP Violations: Don't Pay More Than the Maximum Retail Price",
+    "description": "It's illegal for any retailer to charge more than the Maximum Retail Price (MRP) printed on a product. Consumers have the right to refuse to pay extra and can report such overcharging. This applies to packaged goods including water bottles and snacks. Always check the MRP and challenge any attempts to inflate prices.",
+    "url": "https://www.jagranjosh.com/general-knowledge/all-about-mrp-maximum-retail-price-1498634860-1",
+    "ipc_section": "Legal Metrology Act, 2009, Section 36"
   },
   {
-    "title": "Builder Delayed Your Flat? Demand Compensation for Late Possession!",
-    "description": "Buying a home is a big investment, and delays in possession by builders can cause immense financial and emotional distress. Indian consumer law considers this a deficiency in service. If your builder fails to deliver your flat by the promised date without valid reason, you have the right to claim compensation for the delay, rent paid, and mental agony. Keep your builder-buyer agreement safe, as it's key evidence for your claim.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Real Estate)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Data Privacy Breach? How Consumer Law Protects Your Information",
+    "description": "While not directly an IPC section, unauthorized sharing or misuse of personal data by service providers (banks, telecom, e-commerce) can be a deficiency in service. Consumers have the right to protection of their data. Report breaches and demand corrective action and compensation for any harm caused by data compromise. Your privacy matters.",
+    "url": "https://www.moneycontrol.com/news/india/consumer-protection-law-now-covers-online-transactions-1323321.html",
+    "ipc_section": "CPA, 2019, Section 2(11) (Deficiency in Service)"
   },
   {
-    "title": "Got a Scam Call? Beware of Deceptive Practices in Telecom!",
-    "description": "Unsolicited commercial calls, phishing attempts, or services activated without your consent by telecom providers fall under consumer issues. Indian law protects you from deceptive and unfair practices in the telecom sector. Report such instances to your service provider and, if unresolved, to consumer forums. Keep call records and messages as evidence. Your right to privacy and protection from unwanted communication is crucial.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Telecom)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Food Adulteration: Your Right to Safe and Pure Food",
+    "description": "Consuming adulterated food can be dangerous. Indian law strictly penalizes those who sell or manufacture impure food products. Consumers have the right to safe and wholesome food. Report suspected cases of adulteration to food safety authorities. Legal action can lead to hefty fines and imprisonment for offenders, ensuring public health.",
+    "url": "https://www.fssai.gov.in/cms/consumer-rights.php",
+    "ipc_section": "Food Safety and Standards Act, 2006, Section 50"
   },
   {
-    "title": "Restaurant Served Contaminated Food? Your Right to Safety Matters!",
-    "description": "Food safety is a fundamental consumer right. If a restaurant serves you contaminated or adulterated food, causing illness or discomfort, you have strong grounds for complaint. Indian law emphasizes the right to safety, ensuring products are not hazardous to health. Preserve samples of the food if possible, and gather medical records. You can seek compensation for health damages and hold the establishment accountable for negligence.",
-    "source": "Consumer Protection Act, 2019, Chapter II, Section 2(9) (Right to Safety)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section2"
+    "title": "Medical Negligence: When Healthcare Fails, You Have Recourse",
+    "description": "Patients are consumers of healthcare services. If a doctor or hospital provides substandard care, leading to injury or harm, it constitutes medical negligence. Victims or their families can file a complaint in consumer courts to seek compensation. It's crucial to gather medical records and consult legal experts for such cases.",
+    "url": "https://www.indiatvnews.com/news/india/consumer-court-rules-medical-negligence-falls-under-consumer-protection-act-2019-389140",
+    "ipc_section": "CPA, 2019, Section 2(11) (Deficiency in Service)"
   },
   {
-    "title": "Warranty Not Honored? Ensure Your Post-Sale Rights!",
-    "description": "A product warranty is a promise from the manufacturer or seller. If a product malfunctions within the warranty period and the seller or service center refuses to honor the warranty terms (repair, replacement, or refund), it constitutes a deficiency in service. Keep your warranty card and purchase invoice. You have the right to ensure the terms of the warranty are fulfilled. Don't hesitate to escalate the matter to consumer forums.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Warranty)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Insurance Claim Rejected? Know Your Rights to Fair Settlement",
+    "description": "Insurance policyholders have rights if their claims are unfairly rejected or delayed. Insurers must act in good faith. If you believe your claim was wrongly denied, you can approach consumer forums or the Insurance Ombudsman. Provide all necessary documents and understand your policy terms to strengthen your case for rightful compensation.",
+    "url": "https://www.livemint.com/money/personal-finance/what-to-do-when-your-insurance-claim-is-rejected-11679051390462.html",
+    "ipc_section": "CPA, 2019, Section 2(11) (Deficiency in Service)"
   },
   {
-    "title": "Hidden Terms in Your Policy? Right to be Informed is Key!",
-    "description": "When signing up for insurance or any complex service, companies must provide clear information about terms and conditions, especially exclusions. If crucial terms are hidden or not adequately explained, leading to your disadvantage later (e.g., insurance claim rejection), it violates your right to be informed. Always read documents carefully, ask questions, and keep copies. You can challenge policies based on misleading or insufficient information.",
-    "source": "Consumer Protection Act, 2019, Chapter II, Section 2(9) (Right to be Informed)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section2"
+    "title": "Real Estate Delays: Buyers Protected Against Unfair Practices",
+    "description": "Homebuyers often face delays in possession or receive properties different from what was promised. The RERA Act and Consumer Protection Act provide strong recourse. Buyers can seek refunds, compensation for delays, or demand completion. Document all communications and agreements meticulously to strengthen your legal position.",
+    "url": "https://housing.com/news/rera-consumer-protection-act/",
+    "ipc_section": "RERA Act, 2016, Section 18; CPA, 2019, Section 2(47)"
   },
   {
-    "title": "E-commerce Delivered Wrong Item? Get What You Paid For!",
-    "description": "Online shopping comes with consumer protections. If an e-commerce platform delivers a product different from what you ordered, or a damaged one, you have clear rights. The seller is liable for providing the correct, undamaged item as advertised. Take photos of the received product and packaging. Initiate a return/replacement request immediately. If unresolved, you can file a complaint for a defective product or deficient service.",
-    "source": "Consumer Protection Act, 2019, Chapter VI, Section 91 (E-commerce Liabilities)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section91"
+    "title": "Warranty Denied? Understand Your Consumer Rights on Guarantees",
+    "description": "When a product comes with a warranty, manufacturers and sellers are obligated to honor it. Unjustified denial of warranty service (repair or replacement) is a violation of consumer rights. Keep proof of purchase and warranty cards. If denied, file a complaint to ensure your product gets the service it's entitled to.",
+    "url": "https://www.legalserviceindia.com/legal/article-4330-consumer-rights-in-relation-to-warranty-and-guarantee.html",
+    "ipc_section": "CPA, 2019, Section 2(10), Section 2(47)"
   },
   {
-    "title": "Educational Institute Made False Promises? Challenge Misleading Claims!",
-    "description": "When choosing an educational institute, students and parents rely on promises regarding faculty, placements, or facilities. If these promises turn out to be false and misleading, it can be considered an unfair trade practice or deficiency in service. Keep prospectuses, brochures, and any communication as evidence. You have the right to seek redressal for the financial and academic loss incurred due to such deceptive practices.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Educational)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Refund Refused? Your Right to Money Back is Clear in India",
+    "description": "Under certain conditions, consumers have a clear right to a refund. This includes receiving defective goods, services not delivered, or cancellation within stipulated periods. Retailers cannot always impose 'no refund' policies. Understand when you're entitled to your money back and how to pursue it effectively through consumer forums.",
+    "url": "https://timesofindia.indiatimes.com/city/mumbai/consumers-can-demand-refund-for-faulty-items-consumer-court/articleshow/88022791.cms",
+    "ipc_section": "CPA, 2019, Section 2(47), Section 39"
   },
   {
-    "title": "Utility Service Interrupted Repeatedly? Your Right to Continuous Supply!",
-    "description": "Essential utilities like electricity, water, or gas are expected to be supplied continuously. Frequent, unexplained interruptions, or poor service from utility providers without proper notice or redressal, can be a deficiency in service. Keep records of outages, complaints lodged, and any financial losses incurred. Consumers have the right to reliable service and compensation for significant disruptions caused by provider negligence.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Utilities)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Unfair Contracts: How to Challenge One-Sided Agreements",
+    "description": "The Consumer Protection Act, 2019, specifically addresses unfair contracts – those that significantly favor the seller or service provider, causing an imbalance in consumer rights. Consumers can challenge such clauses in contracts for services like housing or finance. Seek legal advice if you suspect an unfair contract provision.",
+    "url": "https://www.business-standard.com/article/finance/consumer-protection-act-what-it-means-for-financial-sector-119102400115_1.html",
+    "ipc_section": "CPA, 2019, Section 2(46)"
   },
   {
-    "title": "Shop Refused MRP Sale? Know Your Right Against Overcharging!",
-    "description": "It's illegal for retailers to charge more than the Maximum Retail Price (MRP) printed on a product. If a shop attempts to overcharge you, you have the right to refuse the purchase or demand a refund for the excess amount. Keep the bill as evidence. This is a clear violation of fair trade practices. Report such instances to prevent exploitation of other consumers.",
-    "source": "Legal Metrology Act, 2009, Section 36 (Offences and Penalties for MRP)",
-    "url": "https://indianconsumerlaw.gov.in/act2009/section36"
+    "title": "High Parking Fees in Malls? Check Your Rights as a Consumer",
+    "description": "Many consumer forums have ruled against malls charging exorbitant parking fees, especially if shoppers are paying for goods/services inside. Charging for a 'free' amenity or excessive rates can be considered an unfair trade practice. Consumers can challenge such charges. Keep your parking ticket and bill as evidence.",
+    "url": "https://www.ndtv.com/india-news/malls-cant-charge-parking-fees-from-customers-says-telangana-high-court-1815152",
+    "ipc_section": "CPA, 2019, Section 2(47)"
   },
   {
-    "title": "Defective Car Engine? Product Liability Protects You!",
-    "description": "Purchasing a vehicle is a major investment. If your new car develops a significant defect, like an engine issue, shortly after purchase, you are protected by product liability laws. Manufacturers and sellers are responsible for ensuring their products are safe and free from defects. Document all issues and communications with the dealer. You can demand repair, replacement, or compensation for losses due to the faulty vehicle.",
-    "source": "Consumer Protection Act, 2019, Chapter V (Product Liability)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/chapter5"
+    "title": "Airline Delays & Cancellations: Your Right to Compensation",
+    "description": "Airline passengers have specific rights in case of flight delays, cancellations, or denied boarding. These include alternative flights, refunds, and sometimes compensation or accommodation. Airlines must adhere to DGCA regulations. If your rights are violated, file a complaint with the airline and escalate to consumer forums if unsatisfied.",
+    "url": "https://www.livemint.com/news/india/your-rights-when-airlines-cancel-flights-or-delay-it-1563290074602.html",
+    "ipc_section": "CPA, 2019, Section 2(11) (Deficiency in Service)"
   },
   {
-    "title": "Travel Agent Duped You? Seek Redressal for Fraudulent Services!",
-    "description": "If a travel agent or tour operator makes false promises about accommodations, itineraries, or inclusions, and delivers a significantly inferior service, it's considered fraud and deficiency in service. Collect all booking confirmations, brochures, and communication records. You have the right to seek compensation for the financial loss and distress caused by the misrepresented travel package. Report such agencies to consumer forums.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Fraudulent Service)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Banking Errors: How to Rectify Mistakes and Claim Compensation",
+    "description": "Banks are service providers and must operate with due diligence. Errors like unauthorized transactions, incorrect charges, or negligence in service can be challenged. Consumers can complain to the bank, then escalate to the Banking Ombudsman or consumer forums. Keep bank statements and transaction records for evidence.",
+    "url": "https://economictimes.indiatimes.com/wealth/save/how-to-deal-with-banking-errors-that-can-cost-you-money/articleshow/50824036.cms",
+    "ipc_section": "CPA, 2019, Section 2(11) (Deficiency in Service)"
   },
   {
-    "title": "Hotel Denied Booking Despite Payment? Your Reservation is Sacred!",
-    "description": "When you've paid for a hotel booking, they are obligated to honor it. If a hotel denies you a room without valid reason, or provides a significantly downgraded one, it's a clear deficiency in service. Keep your booking confirmation and payment proofs. You have the right to compensation for the inconvenience, additional expenses incurred for alternative accommodation, and mental agony. Your booked services must be delivered as promised.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Hospitality)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Defective Services: From Mechanics to Salons, Demand Quality",
+    "description": "Whether it's a shoddy repair job on your car or a botched service at a salon, deficiency in service is a consumer right violation. Consumers have the right to receive services with reasonable care and skill. If the service is poor, you can seek correction, partial refund, or compensation. Document the service and its outcome.",
+    "url": "https://www.consumercourt.in/types-of-cases/deficiency-in-service/",
+    "ipc_section": "CPA, 2019, Section 2(11)"
   },
   {
-    "title": "Insurance Claim Rejected Unfairly? Challenge the Insurer!",
-    "description": "Insurance policies are contracts of good faith. If your legitimate insurance claim (health, vehicle, life) is unfairly rejected, partially paid, or delayed without valid reason, it constitutes a deficiency in service. Gather all policy documents, claim submission proofs, and rejection letters. You have the right to challenge the insurer's decision and seek full settlement along with compensation for harassment and mental agony.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Insurance)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Spam Calls & Messages: Your Right to Opt-Out and Complain",
+    "description": "Unsolicited commercial calls and messages from telemarketers are a nuisance and a violation of privacy. Consumers can register for the National Do Not Call (NDNC) registry. If spam continues, complaints can be lodged with TRAI or consumer forums. Service providers are liable for failing to adhere to these regulations.",
+    "url": "https://www.trai.gov.in/sites/default/files/FAQs_Consumer_Rights_against_unsolicited_commercial_communication_0.pdf",
+    "ipc_section": "TRAI Act, 1997, Section 11; CPA, 2019, Section 2(11)"
   },
   {
-    "title": "Online Seller Sent Fake Goods? Combat Counterfeits on E-commerce!",
-    "description": "Receiving counterfeit or fake products when you expected genuine ones from an online purchase is a serious violation of consumer trust. E-commerce platforms and sellers are accountable for the authenticity of goods sold. Immediately report the issue to the platform, providing photos of the fake product. You have the right to a full refund or genuine replacement. Don't let online fraudsters get away with selling fakes.",
-    "source": "Consumer Protection Act, 2019, Chapter VI, Section 91 (E-commerce Liability for Counterfeits)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section91"
+    "title": "Online Shopping Scams: Recognize and Report Fraudulent Sellers",
+    "description": "Be wary of unusually low prices or requests for advance payments outside official platforms. Online shopping scams, where products are not delivered or are fake, fall under fraud. Consumers should report such incidents to cybercrime cells and consumer forums. Always use secure payment gateways and verify seller legitimacy.",
+    "url": "https://www.consumeradvice.in/articles/online-shopping-fraud-what-to-do-when-you-are-cheated/",
+    "ipc_section": "IPC, Section 420; CPA, 2019, Section 2(47)"
   },
   {
-    "title": "Mechanic Damaged Your Car Further? Seek Redressal for Poor Repair!",
-    "description": "When you entrust your vehicle to a mechanic for repair, you expect professional service. If the repair work is faulty, causes further damage, or uses substandard parts, it's a clear case of deficient service. Keep all service bills, repair estimates, and any evidence of the damage. You have the right to demand rectification of the repair, compensation for additional damages, and even a refund for the poor service.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Repairs)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Hotel Overcharging: Don't Pay More Than Advertised Rates",
+    "description": "Hotels charging more than the advertised or agreed-upon rates, or levying hidden charges, can be an unfair trade practice. Consumers have the right to transparency in pricing. Always confirm total costs beforehand and keep booking confirmations. Report unjustified charges to consumer authorities if not resolved directly.",
+    "url": "https://www.indiatoday.in/mail-today/story/hotel-overcharging-consumers-file-complaint-231669-2015-02-17",
+    "ipc_section": "CPA, 2019, Section 2(47)"
   },
   {
-    "title": "ATM Debited, No Cash Dispensed? Your Right to Swift Refund!",
-    "description": "It's frustrating when an ATM debits your account but fails to dispense cash. This is a clear service deficiency. Banks are mandated to reverse such transactions within a specific timeframe (usually a few days). Keep the transaction slip and immediately inform your bank. If the issue isn't resolved promptly, you have the right to claim compensation for the delay and inconvenience caused by the bank's system failure.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Banking)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Charging for Carry Bags: Is it Legal? Know Your Rights",
+    "description": "Many consumer forums have ruled against retailers charging extra for carry bags, especially if the store logo is printed on them. This can be deemed an unfair trade practice as it amounts to advertising for the store at the consumer's expense. You have the right to refuse to pay for such bags.",
+    "url": "https://www.financialexpress.com/money/consumer-rights-can-a-retailer-charge-you-for-a-carry-bag-find-out-here-2782766/",
+    "ipc_section": "CPA, 2019, Section 2(47)"
   },
   {
-    "title": "Shop Refused Exchange Despite Policy? Know Your Consumer Rights!",
-    "description": "Many retailers offer exchange or return policies. If a shop refuses to honor its stated policy (e.g., denying an exchange within the stipulated period for a non-defective product), it can be considered an unfair trade practice. Always check the return/exchange policy before purchase and keep your bill. You have the right to demand adherence to the store's own advertised policies, as they form part of the implicit contract.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Product Liability: Hold Manufacturers Accountable for Harm",
+    "description": "The Consumer Protection Act, 2019, introduces product liability, allowing consumers to seek compensation directly from manufacturers or sellers for harm caused by a defective product. This is a significant protection, holding entities accountable for product design, manufacturing, and marketing defects. Preserve the defective product as evidence.",
+    "url": "https://blog.ipleaders.in/all-you-need-to-know-about-product-liability-under-consumer-protection-act-2019/",
+    "ipc_section": "CPA, 2019, Section 2(34), Section 84"
   },
   {
-    "title": "Service Center Demanded Extra Fees? Fight Unjustified Charges!",
-    "description": "When getting a product repaired under warranty or even paid service, unexpected or unjustified additional fees can arise. If a service center demands extra charges beyond the agreed repair cost or warranty terms, challenge it. Get a detailed estimate beforehand. You have the right to transparent pricing and fair service. Document all communications and payments to contest arbitrary charges.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Service)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Cybercrime Fraud: Protecting Yourself from Online Financial Scams",
+    "description": "While general cybercrime falls under IT Act, financial frauds targeting consumers (e.g., phishing, fake offers) often involve IPC sections like cheating. Consumers must report such frauds to cybercrime police and their bank immediately. Be cautious of unsolicited links, calls, or emails asking for personal banking details. Prevention is key.",
+    "url": "https://www.moneycontrol.com/news/business/personal-finance/caught-in-a-cyber-fraud-heres-how-you-can-get-your-money-back-4720911.html",
+    "ipc_section": "IPC, Section 420; IT Act, 2000, Section 66D"
   },
   {
-    "title": "Subscription Auto-Renewed Without Consent? Cancel Unwanted Charges!",
-    "description": "Many digital services use auto-renewal, sometimes without clear consent or proper notification. If a subscription is auto-renewed and charged to you without your explicit approval or sufficient prior notice, it may constitute an unfair trade practice. Check your bank statements regularly. You have the right to dispute these charges and demand a refund. Companies must ensure clear opt-in and easy cancellation mechanisms.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Digital Services)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Cancellation Charges: When Are They Justified and When Not?",
+    "description": "Consumers often face cancellation charges for services like travel tickets or event bookings. While reasonable charges are permissible for administrative costs, exorbitant or non-transparent fees can be challenged. Understand the cancellation policy before booking. If charges feel unfair, raise a complaint with the service provider and consumer forum.",
+    "url": "https://www.consumerhelpline.gov.in/user/FAQs.aspx?catid=10",
+    "ipc_section": "CPA, 2019, Section 2(47) (Unfair Trade Practice)"
   },
   {
-    "title": "Salon Service Gone Wrong? Seek Compensation for Damaged Hair/Skin!",
-    "description": "Beauty and salon services, while often seen as luxury, are still covered by consumer protection. If a salon treatment leads to hair damage, skin issues, or other injuries due to negligence or use of harmful products, it's a deficiency in service. Take photos, seek medical advice, and keep receipts. You have the right to seek compensation for the physical harm, medical expenses, and emotional distress caused by substandard service.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Personal Care)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Grievance Redressal: Your Right to Fast & Effective Complaint Resolution",
+    "description": "Every consumer has the right to prompt and fair settlement of genuine grievances. The Consumer Protection Act, 2019, mandates robust grievance redressal mechanisms, including the establishment of Consumer Commissions. Companies must have internal mechanisms. If unresolved, approach the appropriate consumer forum for a speedy resolution.",
+    "url": "https://www.jagograhakjago.com/redressal-mechanism",
+    "ipc_section": "CPA, 2019, Section 35"
   },
   {
-    "title": "Online Reviews Manipulated? Fight Fake Information!",
-    "description": "The proliferation of fake or manipulated online reviews is a growing concern. If you realize that a business has misrepresented its products or services through fabricated testimonials or reviews, it's an unfair trade practice. This undermines your right to be informed. Report such practices to the e-commerce platform or regulatory bodies. Consumers have the right to genuine and unbiased information to make informed choices.",
-    "source": "Consumer Protection Act, 2019, Chapter VI, Section 91 (Unfair Trade Practice - Misleading Reviews)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section91"
+    "title": "Fake Reviews Online: Don't Trust Everything You Read, Check Authenticity",
+    "description": "Fake or misleading online reviews can influence purchasing decisions and constitute an unfair trade practice. Businesses that post or facilitate such reviews can face penalties. Consumers should be discerning and report suspicious reviews. Regulator bodies are working to curb this practice to ensure transparency in e-commerce.",
+    "url": "https://www.thehindubusinessline.com/news/national/beware-of-fake-reviews-online-govt-to-introduce-rules-for-e-commerce/article65646197.ece",
+    "ipc_section": "CPA, 2019, Section 2(47)"
   },
   {
-    "title": "Goods Sold with Defects Hidden? Demand Transparency!",
-    "description": "Sellers have a duty to disclose any known defects in goods before a sale. If a product is sold with hidden defects that were not disclosed, and they render the product useless or unsafe, it's a deceptive trade practice. Always inspect products thoroughly. You have the right to return the product, get a refund, or demand repair. The law protects you from being sold faulty goods without your knowledge.",
-    "source": "Consumer Protection Act, 2019, Chapter V, Section 83 (Product Liability - Manufacturer's Duty)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section83"
+    "title": "Electricity Bill Errors: How to Correct Wrong Charges and Get Refunds",
+    "description": "Consumers have the right to accurate billing for electricity services. Errors like overcharging, incorrect meter readings, or unapplied subsidies can be challenged. Approach your electricity board with documentation. If unresolved, escalate to the state electricity regulatory commission or consumer forum to rectify the issue and claim refunds.",
+    "url": "https://www.electricityconsumer.org/faq",
+    "ipc_section": "CPA, 2019, Section 2(11) (Deficiency in Service)"
   },
   {
-    "title": "Developer Failed on Amenities? Get What You Were Promised!",
-    "description": "Many real estate projects promise a range of amenities like swimming pools, gyms, or clubhouses. If the developer fails to provide these promised facilities even after possession, it's a clear deficiency in service. Refer to your sale agreement and brochures as evidence. You have the right to seek compensation for the non-provision of amenities, as they were part of the initial offering and impacted your purchase decision.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Real Estate Amenities)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Education Services: When Institutes Fail to Deliver on Promises",
+    "description": "Educational institutions are considered service providers under consumer law. If they fail to deliver promised courses, provide inadequate facilities, or engage in misleading advertising, students/parents can file complaints. This covers issues like false promises for placements or unapproved courses. Seek redressal in consumer forums for such deficiencies.",
+    "url": "https://timesofindia.indiatimes.com/readers-blog/the-lawyer-within-you/educational-institutions-under-the-purview-of-consumer-protection-act-13936/",
+    "ipc_section": "CPA, 2019, Section 2(11), Section 2(47)"
   },
   {
-    "title": "Investment Scheme Sounded Too Good? Beware of Financial Scams!",
-    "description": "Many fraudulent investment schemes promise unrealistically high returns. If you invest in such a scheme and lose money due to the deceptive practices of the promoters, you are a victim of financial fraud. Gather all communication, agreements, and payment proofs. While not strictly consumer law, such cases often involve elements of misleading promises, allowing for redressal. Always verify credentials before investing.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Financial Services)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Travel Agent Fraud: Protecting Your Holiday Plans from Scammers",
+    "description": "Fraudulent travel agents who take money but fail to provide services or deliver fake bookings can be prosecuted under criminal and consumer laws. Always verify the agent's credentials and insist on proper receipts and booking confirmations. Report such frauds to police and consumer forums for cheating and deficiency in service.",
+    "url": "https://www.consumerhelpline.gov.in/user/FAQs.aspx?catid=11",
+    "ipc_section": "IPC, Section 420; CPA, 2019, Section 2(11)"
   },
   {
-    "title": "Courier Lost Your Package? Demand Accountability for Delivery!",
-    "description": "When you entrust a courier service with your package, you expect safe and timely delivery. If a courier company loses your package or delivers it damaged, it's a clear deficiency in service. Keep your tracking number and dispatch receipt. You have the right to claim compensation for the value of the lost/damaged goods and the courier charges. Ensure you declare the correct value of your package when sending.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Courier)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Unsolicited Products: Receiving Items You Didn't Order? You're Protected!",
+    "description": "Sending unsolicited products or services with an expectation of payment is an unfair trade practice. Consumers are not obligated to pay for or return such items. If you receive something you didn't order, you can keep it as a gift or dispose of it. Report such practices to consumer authorities to prevent recurrence.",
+    "url": "https://www.jagograhakjago.com/consumer-rights-unsolicited-goods",
+    "ipc_section": "CPA, 2019, Section 2(47)"
   },
   {
-    "title": "Pre-loaded Apps in Phone Without Consent? Your Right to Choose!",
-    "description": "Buying a new smartphone only to find it pre-loaded with numerous unwanted apps, often called bloatware, without your consent, can be annoying. While not always directly covered, it touches upon the right to choose and transparent product information. If these apps significantly impact performance or privacy and weren't disclosed, you might have a case. Manufacturers should offer 'clean' phone options.",
-    "source": "Consumer Protection Act, 2019, Chapter II, Section 2(9) (Right to Choose)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section2"
+    "title": "EMI Defaults Due to Bank Errors: Know Your Rights and Recourse",
+    "description": "If your EMI payments default due to a bank's error (e.g., incorrect processing, technical glitches), it's a deficiency in service. This can impact your credit score. Document all communications and transactions, and raise a formal complaint. You can seek compensation for any financial losses or credit score damage caused.",
+    "url": "https://www.rbi.org.in/scripts/BS_DisplayFAQDetails.aspx?Id=146",
+    "ipc_section": "CPA, 2019, Section 2(11)"
   },
   {
-    "title": "Gym/Club Membership Cancelled Early? Get Your Refund!",
-    "description": "If you sign up for a long-term gym or club membership and need to cancel early due to unforeseen circumstances, and the establishment refuses a fair pro-rata refund as per terms, it can be a deficiency in service. Review your membership agreement carefully. You have the right to fair terms and transparent cancellation policies. Document all communication regarding your cancellation request and refund calculation.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Memberships)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Defective Vehicle: How to Get Resolution from Auto Dealers and Manufacturers",
+    "description": "Purchasing a new vehicle that turns out to be defective or has recurring issues is a major consumer concern. Buyers can demand repair, replacement, or even a refund if the defect is significant. Document all service records and communications with the dealer and manufacturer. Consumer courts frequently rule in favor of affected buyers.",
+    "url": "https://www.motorbeam.com/defective-car-what-are-your-consumer-rights/",
+    "ipc_section": "CPA, 2019, Section 2(10), Section 2(47)"
   },
   {
-    "title": "Broker Sold Wrong Property? Know Your Right to Accurate Info!",
-    "description": "Real estate brokers have a responsibility to provide accurate information about properties. If a broker misrepresents a property's features, legality, or ownership, leading to your financial loss, it's a deficiency in service and potentially fraud. Keep all communication, property documents, and agreements. You have the right to seek compensation from the broker for misleading information and financial damages incurred.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Real Estate Broker)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Gym Membership Issues: Your Rights Against Unfair Clauses",
+    "description": "Gym memberships often have strict, non-refundable clauses. However, if the gym fails to provide promised services, facilities, or closes down abruptly, consumers can claim refunds or compensation. Unfair terms and conditions can be challenged under the Consumer Protection Act. Read agreements carefully and complain if services are deficient.",
+    "url": "https://www.consumercomplaints.in/gym-membership-refund-c2057317",
+    "ipc_section": "CPA, 2019, Section 2(46), Section 2(11)"
   },
   {
-    "title": "Fake Discounts Offered? Beware of Deceptive Sale Tactics!",
-    "description": "Some retailers display inflated original prices to make discounts appear larger than they are, or offer 'discounts' on products that are actually expired or damaged. This is a deceptive trade practice. Always compare prices and inspect goods. You have the right to honest pricing and genuine discounts. Report such misleading sales tactics to consumer authorities to ensure fair business practices.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Deceptive Pricing)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Fake Discounts & Sales: Don't Get Fooled by Deceptive Pricing",
+    "description": "Advertising huge discounts that aren't genuine (e.g., inflating original price then discounting) is an unfair trade practice. Consumers have the right to transparent pricing. Always compare prices and be skeptical of 'too good to be true' offers. Report deceptive sales tactics to consumer authorities for investigation.",
+    "url": "https://www.firstpost.com/business/consumer-protection-act-2019-heres-what-new-rules-mean-for-e-commerce-companies-consumers-7049386.html",
+    "ipc_section": "CPA, 2019, Section 2(47)"
   },
   {
-    "title": "Restaurant Added Service Charge Mandatorily? It's Optional!",
-    "description": "Many restaurants add a 'service charge' to your bill. However, as per government guidelines, this charge is completely voluntary, and you are not obligated to pay it. If a restaurant forces you to pay a service charge, it's an unfair trade practice. You have the right to refuse to pay it. If coerced, you can complain to consumer forums.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Service Charge)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Repair & Maintenance Services: Demand Quality and Timeliness",
+    "description": "When you pay for repair or maintenance services (e.g., home appliances, ACs), you expect competent and timely work. If the service is shoddy, incomplete, or causes further damage, it's a deficiency. Document the fault, work done, and payment. You can claim rework, refund, or compensation from the service provider.",
+    "url": "https://www.consumercomplaints.in/repair-maintenance-c2057288",
+    "ipc_section": "CPA, 2019, Section 2(11)"
   },
   {
-    "title": "Used Goods Sold as New? Demand What You Paid For!",
-    "description": "Selling used or refurbished goods as brand new is a deceptive and unfair trade practice. Always inspect packaging and product condition carefully. If you discover a product sold to you as new was actually used, you have the right to demand a replacement with a genuinely new item or a full refund. Keep your bill and photographic evidence of the discrepancy to support your claim.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Misrepresentation)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Lost Baggage on Flights: Your Rights to Compensation from Airlines",
+    "description": "Airlines are responsible for passenger baggage. In case of lost, damaged, or delayed baggage, passengers are entitled to compensation as per international and domestic regulations. File a Property Irregularity Report (PIR) immediately at the airport. Keep all travel documents and baggage tags. Pursue your claim diligently.",
+    "url": "https://www.goindigo.in/information/baggage/damaged-lost-baggage.html",
+    "ipc_section": "CPA, 2019, Section 2(11) (Deficiency in Service)"
   },
   {
-    "title": "Loan Agent Charged Unexplained Fees? Demand Transparency!",
-    "description": "When seeking a loan, some agents or financial institutions may levy unexplained or excessive processing fees or hidden charges. This is a violation of your right to be informed and can be an unfair trade practice. Always demand a clear breakdown of all charges before signing any loan agreement. If you find discrepancies, you have the right to dispute these charges and seek redressal.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Financial Services)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Mobile Network Issues: Poor Coverage? Unfair Charges? Know Your Telecom Rights",
+    "description": "Telecom service providers must deliver services as promised. Issues like frequent call drops, poor network coverage, unexplained charges, or billing errors constitute deficiency in service. Consumers can complain to their service provider, then escalate to TRAI or consumer forums if the issue remains unresolved. Keep records of all complaints.",
+    "url": "https://www.trai.gov.in/telecom-consumers/rights-of-telecom-consumers",
+    "ipc_section": "CPA, 2019, Section 2(11); TRAI Act, 1997"
   },
   {
-    "title": "Packaged Food Less Than Advertised Weight? Fight Short-Weighting!",
-    "description": "Buying packaged goods, you expect the net weight to match what's printed on the label. If a product is consistently found to be short-weighted, it's a violation of legal metrology laws and an unfair trade practice. Keep the packaging and complain to the seller or manufacturer. You have the right to get the exact quantity you paid for. Such instances can be reported to consumer forums for action.",
-    "source": "Legal Metrology Act, 2009, Section 36 (Offences and Penalties for Weights)",
-    "url": "https://indianconsumerlaw.gov.in/act2009/section36"
+    "title": "Online Gaming & Betting Scams: Protecting Your Money from Fraud",
+    "description": "While regulations around online gaming and betting are evolving, many platforms engage in fraudulent practices or operate illegally. Consumers losing money to such scams often have limited recourse but can report to cybercrime. Be extremely cautious of platforms promising unrealistic returns or demanding personal financial details. Avoid unverified sites.",
+    "url": "https://www.consumerhelpline.gov.in/user/FAQs.aspx?catid=12",
+    "ipc_section": "IPC, Section 420; IT Act, 2000"
   },
   {
-    "title": "Online Gaming Platform Rigged? Seek Justice for Unfair Play!",
-    "description": "With the rise of online gaming, platforms must ensure fair play and transparent rules. If an online gaming platform is found to be rigged, or its rules are manipulated to disadvantage players, it could be a case of unfair trade practice. While specific laws are evolving, consumer protection principles of fair conduct and transparency apply. Keep evidence of suspicious activities and report them.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Online Services)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Defective Home Appliances: From Fridge to Washing Machine, Demand Resolution",
+    "description": "When a new refrigerator, washing machine, or other appliance stops working or has defects, consumers have rights to repair, replacement, or refund under warranty. Document the issue, contact customer service, and keep all purchase and service records. Unresolved issues can be taken to consumer commissions for justice.",
+    "url": "https://www.consumercomplaints.in/electronic-appliances-c2057316",
+    "ipc_section": "CPA, 2019, Section 2(10), Section 2(47)"
   },
   {
-    "title": "Car Dealer Refused Test Drive? Your Right to Informed Choice!",
-    "description": "Before purchasing a vehicle, a test drive is crucial for informed decision-making. If a car dealer refuses a test drive or prevents you from thoroughly inspecting the vehicle, it hinders your right to choose based on complete information. While not directly a defect, it can be a deceptive practice. Insist on a comprehensive test drive and inspection before finalizing any purchase.",
-    "source": "Consumer Protection Act, 2019, Chapter II, Section 2(9) (Right to Choose/Be Informed)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section2"
+    "title": "Tour Package Problems: When Your Holiday Dreams Turn Sour",
+    "description": "If a tour operator fails to deliver on promised itineraries, accommodations, or other services, it constitutes a deficiency in service. Consumers can seek compensation for the inconvenience and financial loss. Document all promises, brochures, and contracts. Complain to the tour operator, then consumer forums if necessary.",
+    "url": "https://www.livemint.com/news/india/what-to-do-if-your-tour-operator-abandons-you-11574677271457.html",
+    "ipc_section": "CPA, 2019, Section 2(11)"
   },
   {
-    "title": "Expired Products on Shelf? Your Right to Safe Goods!",
-    "description": "Selling expired food, medicines, or other products is a serious violation of consumer safety. If you find expired items on a shop's shelf, immediately inform the shopkeeper. If they refuse to remove them, report it to the Food Safety and Standards Authority of India (FSSAI) for food items, or consumer forums. You have the fundamental right to safe products that are fit for consumption or use.",
-    "source": "Food Safety and Standards Act, 2006; Consumer Protection Act, 2019, Chapter II, Section 2(9) (Right to Safety)",
-    "url": "https://indianconsumerlaw.gov.in/act2006/section63"
+    "title": "Rental Car Issues: Your Rights Against Hidden Charges and Poor Service",
+    "description": "Consumers renting vehicles are entitled to cars in good condition and transparent pricing. Issues like hidden charges, breakdown due to poor maintenance, or being provided a different vehicle are deficiencies. Document the condition of the car before and after, and keep all rental agreements. Lodge complaints if services are substandard.",
+    "url": "https://www.consumercomplaints.in/rental-car-c2057280",
+    "ipc_section": "CPA, 2019, Section 2(11), Section 2(47)"
   },
   {
-    "title": "Cyber Cafe Overcharging for Internet? Check Fair Usage!",
-    "description": "Cyber cafes or public Wi-Fi providers are expected to charge fair rates for their services. If you find yourself being overcharged, or if the service quality is abysmal compared to the price (e.g., extremely slow internet), it could be considered a deficiency in service. Always check rates beforehand. You have the right to reasonable pricing and adequate service quality for such utilities.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Internet)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Weight & Measurement Fraud: Ensure You Get What You Pay For",
+    "description": "Cheating in weight or measurement of goods is illegal and punishable. Consumers have the right to receive the exact quantity they pay for. This is covered by legal metrology laws. Always check packaging for net weight and verify measurements if possible. Report instances of short-weighing to authorities.",
+    "url": "https://consumeraffairs.nic.in/acts-and-rules/legal-metrology-act-2009",
+    "ipc_section": "Legal Metrology Act, 2009, Section 30"
   },
   {
-    "title": "Courier Company Held Your Package Hostage? Demand Delivery!",
-    "description": "Sometimes, courier companies might hold a package and demand extra payment for delivery due to unforeseen reasons or arbitrary charges. If the additional charge is not justified or was not communicated upfront, it can be an unfair trade practice. You have the right to receive your package upon payment of the agreed charges. Document the demand and dispute it if unfair.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Courier)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Pre-paid Services Not Delivered: Demand Your Money Back",
+    "description": "If you pay in advance for a service (e.g., gym, salon package, coaching classes) that is never delivered or ceases prematurely, you have the right to a refund. Document proof of payment and the service agreement. File a complaint for deficiency in service and unfair trade practice if your money is withheld.",
+    "url": "https://www.consumerhelpline.gov.in/user/FAQs.aspx?catid=10",
+    "ipc_section": "CPA, 2019, Section 2(11), Section 2(47)"
   },
   {
-    "title": "Damaged Baggage by Airline? Claim Compensation for Mishandling!",
-    "description": "Airlines are responsible for the safe handling of your checked baggage. If your luggage is damaged or contents are lost during transit, the airline is liable for compensation. Immediately report the damage at the airport baggage claim counter before leaving. Take photos and fill out a Property Irregularity Report (PIR). You have the right to seek fair compensation for the damage or loss incurred.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Airlines Baggage)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Dishonored Cheques: Your Rights When Banks Fail to Process Payments",
+    "description": "While dishonored cheques primarily fall under the Negotiable Instruments Act, banks can be held liable for deficiency in service if a cheque is dishonored due to their negligence or error. This could include incorrect account updates or processing delays. Consumers can seek compensation for losses and damage to reputation.",
+    "url": "https://www.livelaw.in/news-updates/cheque-bounce-consumer-protection-act-2019-218274",
+    "ipc_section": "CPA, 2019, Section 2(11); Negotiable Instruments Act, 1881"
   },
   {
-    "title": "No Bill Provided? Insist on Your Right to a Valid Invoice!",
-    "description": "Always insist on a bill or invoice for any purchase, big or small. Refusal to provide a bill or providing a handwritten, non-GST compliant slip without proper details is a red flag and an unfair trade practice. A valid bill is your primary proof of purchase, essential for warranty claims, returns, or any consumer dispute. Your right to proper documentation is fundamental.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Billing)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Gas Cylinder Safety: Rights Against Faulty Products and Hazardous Services",
+    "description": "Consumers have the right to safe domestic gas cylinders and installation services. If a cylinder is defective or the delivery/installation causes a hazard or injury, the gas agency/company is liable. Report safety concerns immediately. Victims can claim compensation for damages or injuries due to negligence or product defect.",
+    "url": "https://www.consumerhelpline.gov.in/user/FAQs.aspx?catid=13",
+    "ipc_section": "CPA, 2019, Section 2(10), Section 2(11), Section 84"
   },
   {
-    "title": "Gym Refused Membership Pause? Understand Your Terms!",
-    "description": "Many gyms offer a membership pause option for medical reasons or travel. If your gym refuses to honor this or levies unreasonable charges, contrary to their policy, it can be a deficiency in service. Always review the membership agreement's terms for pauses or cancellations. Keep doctor's notes or travel proofs as evidence. You have the right to fair and transparent membership terms.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Gym)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Delayed Home Renovation: What to Do When Contractors Fail to Deliver",
+    "description": "Hiring contractors for home renovation can be tricky. Delays, shoddy work, or abandonment of projects constitute deficiency in service. Keep detailed contracts, payment proofs, and document the work progress. If the contractor fails to deliver as agreed, you can claim compensation for damages and completion costs in consumer forums.",
+    "url": "https://www.consumercomplaints.in/home-renovation-c2057283",
+    "ipc_section": "CPA, 2019, Section 2(11)"
   },
   {
-    "title": "School Demanding Donations for Admission? Fight Illegal Practices!",
-    "description": "Demanding a 'donation' or capitation fee for school admission, beyond legitimate fees, is illegal and an unfair trade practice. Parents should never be coerced into paying such amounts. Keep records of any such demands or receipts. You have the right to admission based on merit and transparent fee structures. Report such schools to education authorities and consumer forums.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Education)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "False Solicitations (Lottery/Prize Scams): Identify and Avoid Fraud",
+    "description": "Many consumers receive unsolicited calls or messages promising lottery winnings or large prizes, only to be asked for advance payments. These are typically scams falling under cheating and fraud. Do not share personal or banking details. Report such attempts to cybercrime authorities and avoid engaging with them entirely.",
+    "url": "https://www.consumeradvice.in/articles/lottery-scam-how-to-protect-yourself/",
+    "ipc_section": "IPC, Section 420"
   },
   {
-    "title": "Online Food Delivery Delayed or Wrong Order? Seek Redressal!",
-    "description": "If your online food order is significantly delayed, arrives cold, or is incorrect, it constitutes a deficiency in service by the delivery platform or restaurant. Immediately contact customer support with your order details. Take photos of wrong/damaged orders. You have the right to a refund, re-delivery, or compensation for the inconvenience. Your expectation of timely and accurate food delivery is protected.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Online Food Delivery)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "ATM Transaction Failures: Your Rights to Reversal and Compensation",
+    "description": "If money is debited from your account but not dispensed by an ATM, it's a deficiency in banking service. Banks are mandated to reverse such transactions within a specific timeframe. If delays occur or compensation is denied, approach the Banking Ombudsman or consumer forum. Keep the transaction slip or message.",
+    "url": "https://www.rbi.org.in/scripts/FAQView.aspx?Id=106",
+    "ipc_section": "CPA, 2019, Section 2(11)"
   },
   {
-    "title": "Product Failed After Warranty, Due to Manufacturing Defect? Product Liability!",
-    "description": "Sometimes a product with a known manufacturing defect might fail just after its warranty expires. If the defect existed from the time of manufacture and made the product inherently unsafe or useless, you might still have a claim under product liability, even if the warranty period is over. This is because the defect wasn't due to wear and tear but a flaw from the start. Consult a legal expert.",
-    "source": "Consumer Protection Act, 2019, Chapter V (Product Liability)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/chapter5"
+    "title": "Builders Demanding Extra Payments: Fight Against Unjustified Charges",
+    "description": "Builders often demand additional 'hidden' charges not specified in the original agreement. This is an unfair trade practice. Homebuyers are protected against such demands under RERA and consumer laws. Insist on transparency and refer to your sale agreement. Don't pay unjustified amounts without challenging them legally.",
+    "url": "https://housing.com/news/rera-consumer-protection-act/",
+    "ipc_section": "RERA Act, 2016, Section 13; CPA, 2019, Section 2(47)"
   },
   {
-    "title": "Telecom Company Charging for Unused Data? Demand Fair Billing!",
-    "description": "If your telecom provider charges you for data or services you haven't used, or for services you opted out of, it's an unfair trade practice. Regularly check your call detail records and data usage statements. You have the right to accurate billing and transparency. Dispute any incorrect charges with your service provider. If unresolved, approach the telecom regulatory authority (TRAI) or consumer forum.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Telecom Billing)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
-  },
-  {
-    "title": "Rental Car Breakdown Due to Poor Maintenance? Claim Compensation!",
-    "description": "When renting a vehicle, you expect it to be in safe and good working condition. If a rental car breaks down due to the company's poor maintenance, causing delays, inconvenience, or additional expenses, it's a deficiency in service. Document the breakdown, any repair efforts, and additional costs. You have the right to compensation for the disruption and associated losses.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Rental Services)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
-  },
-  {
-    "title": "Photographer Delivered Substandard Photos? Demand Quality Service!",
-    "description": "Hiring a photographer for special events comes with expectations of quality and professionalism. If the delivered photos or videos are of very poor quality, significantly different from samples, or fail to capture key moments due to the photographer's negligence, it's a deficiency in service. Keep the contract and samples. You have the right to demand re-shooting (if possible), a partial refund, or compensation for the disappointment.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Professional Services)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
-  },
-  {
-    "title": "Shop Refused Carry Bag? They Cannot Force You to Buy!",
-    "description": "Many shops now charge for carry bags. While they can charge, they cannot force you to buy one or refuse to provide free alternatives (like paper bags if available) if you refuse to pay. If a shop insists on charging for a bag without offering alternatives or denying your purchase, it might be an unfair trade practice. Always question such charges and carry your own bag if possible.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Unfair Trade Practice - Carry Bags)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
-  },
-  {
-    "title": "Home Appliance Repairman Damaged Property? Seek Compensation!",
-    "description": "When a repair professional visits your home, they are expected to carry out their work without causing additional damage to your property. If a repairman damages your walls, floor, or other appliances during service, it's a deficiency in service. Take photos of the damage immediately. You have the right to demand compensation for the repairs needed to your property caused by their negligence.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Deficiency in Service - Home Repairs)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
-  },
-  {
-    "title": "Goods with Damaged Packaging Sold? Insist on Intact Products!",
-    "description": "If you purchase a product where the packaging is clearly damaged, leading to potential damage to the product itself or indicating tampering, you have the right to refuse it or demand a replacement. Sellers are responsible for ensuring goods are sold in proper condition. Always inspect packaging before accepting delivery, especially for online purchases. Your right to receive an undamaged product is fundamental.",
-    "source": "Consumer Protection Act, 2019, Chapter IV, Section 35 (Defect in Goods - Packaging)",
-    "url": "https://indianconsumerlaw.gov.in/act2019/section35"
+    "title": "Goods with Expired Dates: Don't Buy, Report Retailers Selling Old Stock",
+    "description": "Selling expired products is a serious health risk and a violation of consumer rights. It's an unfair trade practice and can fall under product liability for health hazards. Always check manufacturing and expiry dates. Report retailers selling expired goods to consumer authorities and food safety departments immediately.",
+    "url": "https://www.indiatoday.in/india/story/selling-expired-food-items-retailers-to-face-up-to-rs-5-lakh-penalty-or-prison-1698715-2020-07-09",
+    "ipc_section": "CPA, 2019, Section 2(47), Section 84; Food Safety and Standards Act, 2006"
   }
 ]

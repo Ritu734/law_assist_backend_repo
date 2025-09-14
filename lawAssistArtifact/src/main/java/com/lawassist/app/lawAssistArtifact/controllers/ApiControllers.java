@@ -4,8 +4,10 @@ import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.lawassist.app.lawAssistArtifact.aiService.GeminiService;
+import com.lawassist.app.lawAssistArtifact.aiService.OpenAiService;
 import com.lawassist.app.lawAssistArtifact.fileService.FileStorageService;
 import com.lawassist.app.lawAssistArtifact.models.Story;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.core.io.ClassPathResource;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -28,7 +30,7 @@ import java.util.Map;
 public class ApiControllers {
 
     @GetMapping("/feed")
-    public List<Story> getFeed() throws IOException {
+    public List<Story> getFeed() throws IOException, InterruptedException {
         Path filePath = Paths.get("women_rights.json");
         String jsonContent = Files.readString(filePath);
         if (jsonContent.isEmpty()) {
@@ -124,6 +126,15 @@ public class ApiControllers {
         });
     }
 
+    @GetMapping("/renting")
+    public List<Story> getRenting() throws IOException {
+        Path filePath = Paths.get("renting.json");
+        String cleanJson = Files.readString(filePath);
+        ObjectMapper objectMapper = new ObjectMapper();
+        return objectMapper.readValue(cleanJson, new TypeReference<List<Story>>() {
+        });
+    }
+
     @GetMapping("/criminal")
     public List<Story> getCriminal() throws IOException {
         Path filePath = Paths.get("criminal.json");
@@ -134,9 +145,9 @@ public class ApiControllers {
     }
 
     @PostMapping("/chat")
-    public HashMap<String, String> getAssist(@RequestBody Map<String, String> request)  {
+    public HashMap<String, String> getAssist(@RequestBody Map<String, String> request) throws InterruptedException {
         String prompt = request.get("prompt");
-        String promptResponse = new GeminiService().askGemini("Wear the hat of legal advisor in india and answer this" + prompt);
+        String promptResponse = new GeminiService().askGemini("Wear the hat of legal advisor in india and answer this" + prompt + "make you response conversational and human readable. Make it bit crisp and concise. Limit the words to be around 100-150. Answer only legal india related question, otherwise decline gracefully.");
         HashMap<String, String> response = new HashMap<>();
         response.put("response", promptResponse);
         return response;
@@ -146,12 +157,17 @@ public class ApiControllers {
     public HashMap<String, Boolean> updateAll() {
         try {
             updateDigital();
+            updateRenting();
+            Thread.sleep(2000);
             updateCivil();
             updateCriminal();
+            Thread.sleep(2000);
             updateConstitutional();
             updateConsumer();
+            Thread.sleep(2000);
             updateEmployment();
             updateFamily();
+            Thread.sleep(2000);
             updateTrending();
             updateWomen();
             String filename = "lastUpdateDate.txt";
@@ -165,7 +181,7 @@ public class ApiControllers {
             HashMap<String, Boolean> response = new HashMap<>();
             response.put("success", true);
             return response;
-        } catch (IOException e) {
+        } catch (IOException | InterruptedException e) {
             HashMap<String, Boolean> response = new HashMap<>();
             response.put("success", false);
             return response;
@@ -199,16 +215,20 @@ public class ApiControllers {
 
     }
 
-    private void updateCriminal() throws IOException {
+    void updateCriminal() throws IOException, InterruptedException {
         Path filePath = Paths.get("criminal.json");
-            String jsonResponse = new GeminiService().askGemini("give me 50 stories on criminal legal rights in india in below format:\n" +
-                    "Headline: Clear, catchy title\n" +
-                    "Summary (80–100 words): Write a simplified, human-readable version of the law or update. Avoid jargon.\n" +
-                    "Read More Link: Link to the official source + ipc section tags. For each, give me the output in a JSON object with the keys 'title', 'description', 'source' and 'url' pure valid json format without any leading trailing quotes or any redundant text before json start, don't indicate ```json");
+        String prompt = "Give me 50 stories on criminal legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+                "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story." +
+                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
+                "The news links must be real links pointing directly to content";
+            String jsonResponse = new GeminiService().askGemini(prompt);
+//        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
                         .replaceFirst("\\s*```$", "");
+
                 new FileStorageService().saveJsonToFile(cleanJson, "criminal.json");
             } catch (IOException e) {
                 e.printStackTrace();
@@ -217,12 +237,15 @@ public class ApiControllers {
             }
         }
 
-    private void updateDigital() throws IOException {
+    void updateDigital() throws IOException, InterruptedException {
         Path filePath = Paths.get("digital.json");
-            String jsonResponse = new GeminiService().askGemini("give me 50 stories on digital legal rights in india in below format:\n" +
-                    "Headline: Clear, catchy title\n" +
-                    "Summary (80–100 words): Write a simplified, human-readable version of the law or update. Avoid jargon.\n" +
-                    "Read More Link: Link to the official source. + ipc section tags. For each, give me the output in a JSON object with the keys 'title', 'description', 'source' and 'url' pure valid json format without any leading trailing quotes or any redundant text before json start, don't indicate ```json");
+        String prompt = "Give me 50 stories on digital legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+                "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
+                "BNC or IPC section tags: Provide the exact official IPC section." +
+                "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
+                "The news links must be real links pointing directly to content";
+            String jsonResponse = new GeminiService().askGemini(prompt);
+//        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
@@ -235,12 +258,36 @@ public class ApiControllers {
             }
     }
 
-    private void updateCivil() throws IOException {
+    void updateRenting() throws IOException, InterruptedException {
+        Path filePath = Paths.get("renting.json");
+        String prompt = "Give me 50 stories on renting legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+                "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
+                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
+                "The news link must be real links pointing directly to content";
+            String jsonResponse = new GeminiService().askGemini(prompt);
+//        String jsonResponse = openAiService.getChatCompletion(prompt);
+        try {
+            String cleanJson = jsonResponse
+                    .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
+                    .replaceFirst("\\s*```$", "");
+            new FileStorageService().saveJsonToFile(cleanJson, "renting.json");
+        } catch (IOException e) {
+            e.printStackTrace();
+            // Handle the exception, e.g., log an error or retry
+            throw new RuntimeException("Failed to read stories.json", e);
+        }
+    }
+
+    void updateCivil() throws IOException, InterruptedException {
         Path filePath = Paths.get("civil.json");
-            String jsonResponse = new GeminiService().askGemini("give me 50 stories on civil legal rights in india in below format:\n" +
-                    "Headline: Clear, catchy title\n" +
-                    "Summary (80–100 words): Write a simplified, human-readable version of the law or update. Avoid jargon.\n" +
-                    "Read More Link: Link to the official source + ipc section tags. For each, give me the output in a JSON object with the keys 'title', 'description', 'source' and 'url' pure valid json format without any leading trailing quotes or any redundant text before json start, don't indicate ```json");
+        String prompt = "Give me 50 stories on civil legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+                "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story." +
+                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
+                "The news link must be real links pointing directly to content";
+            String jsonResponse = new GeminiService().askGemini(prompt);
+//        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
@@ -253,12 +300,15 @@ public class ApiControllers {
             }
     }
 
-    private void updateWomen() throws IOException {
+    void updateWomen() throws IOException, InterruptedException {
         Path filePath = Paths.get("women_rights.json");
-            String jsonResponse = new GeminiService().askGemini("give me 50 stories on women's rights rights in india in below format:\n" +
-                    "Headline: Clear, catchy title\n" +
-                    "Summary (80–100 words): Write a simplified, human-readable version of the law or update. Avoid jargon.\n" +
-                    "Read More Link: Link to the official source + ipc section tags. For each, give me the output in a JSON object with the keys 'title', 'description', 'source' and 'url' pure valid json format without any leading trailing quotes or any redundant text before json start, don't indicate ```json");
+        String prompt = "Give me 50 stories on women legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+                "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
+                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
+                "The news link must be real links pointing directly to content";
+            String jsonResponse = new GeminiService().askGemini(prompt);
+//        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
@@ -271,12 +321,15 @@ public class ApiControllers {
             }
     }
 
-    private void updateTrending() throws IOException {
+    void updateTrending() throws IOException, InterruptedException {
         Path filePath = Paths.get("trending.json");
-            String jsonResponse = new GeminiService().askGemini("give me 50 stories on trending legal rights in india in below format:\n" +
-                    "Headline: Clear, catchy title\n" +
-                    "Summary (80–100 words): Write a simplified, human-readable version of the law or update. Avoid jargon.\n" +
-                    "Read More Link: Link to the official source. + ipc section tags. For each, give me the output in a JSON object with the keys 'title', 'description', 'source' and 'url' pure valid json format without any leading trailing quotes or any redundant text before json start, don't indicate ```json");
+        String prompt = "Give me 50 stories on trending legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+                "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
+                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
+                "The news link must be real links pointing directly to content";
+            String jsonResponse = new GeminiService().askGemini(prompt);
+//        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
@@ -289,12 +342,15 @@ public class ApiControllers {
             }
     }
 
-    private void updateConstitutional() throws IOException {
+    void updateConstitutional() throws IOException, InterruptedException {
         Path filePath = Paths.get("constitutional.json");
-            String jsonResponse = new GeminiService().askGemini("give me 50 stories on constitutional rights in india in below format:\n" +
-                    "Headline: Clear, catchy title\n" +
-                    "Summary (80–100 words): Write a simplified, human-readable version of the law or update. Avoid jargon.\n" +
-                    "Read More Link: Link to the official source + ipc section tags. For each, give me the output in a JSON object with the keys 'title', 'description', 'source' and 'url' pure valid json format without any leading trailing quotes or any redundant text before json start, don't indicate ```json");
+        String prompt = "Give me 50 stories on constitutional legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+                "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
+                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
+                "The news link must be real links pointing directly to content";
+            String jsonResponse = new GeminiService().askGemini(prompt);
+//        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
@@ -307,12 +363,15 @@ public class ApiControllers {
             }
     }
 
-    private void updateFamily() throws IOException {
+    void updateFamily() throws IOException, InterruptedException {
         Path filePath = Paths.get("family.json");
-            String jsonResponse = new GeminiService().askGemini("give me 50 stories on family legal rights in india in below format:\n" +
-                    "Headline: Clear, catchy title\n" +
-                    "Summary (80–100 words): Write a simplified, human-readable version of the law or update. Avoid jargon.\n" +
-                    "Read More Link: Link to the official source + ipc section tags. For each, give me the output in a JSON object with the keys 'title', 'description', 'source' and 'url' pure valid json format without any leading trailing quotes or any redundant text before json start, don't indicate ```json");
+        String prompt = "Give me 50 stories on family legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+                "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
+                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
+                "The news link must be real links pointing directly to content";
+            String jsonResponse = new GeminiService().askGemini(prompt);
+//        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
@@ -325,12 +384,15 @@ public class ApiControllers {
             }
     }
 
-    private void updateEmployment() throws IOException {
+    void updateEmployment() throws IOException, InterruptedException {
         Path filePath = Paths.get("employment.json");
-            String jsonResponse = new GeminiService().askGemini("give me 50 stories on employment legal rights in india in below format:\n" +
-                    "Headline: Clear, catchy title\n" +
-                    "Summary (80–100 words): Write a simplified, human-readable version of the law or update. Avoid jargon.\n" +
-                    "Read More Link: Link to the official source + ipc section tags. For each, give me the output in a JSON object with the keys 'title', 'description', 'source' and 'url' pure valid json format without any leading trailing quotes or any redundant text before json start, don't indicate ```json");
+        String prompt = "Give me 50 stories on employment legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+                "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
+                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
+                "The news link must be real links pointing directly to content";
+            String jsonResponse = new GeminiService().askGemini(prompt);
+//        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
@@ -343,12 +405,15 @@ public class ApiControllers {
             }
     }
 
-    private void updateConsumer() throws IOException {
+    void updateConsumer() throws IOException, InterruptedException {
         Path filePath = Paths.get("consumer.json");
-            String jsonResponse = new GeminiService().askGemini("give me 50 stories on consumer legal rights in india in below format:\n" +
-                    "Headline: Clear, catchy title\n" +
-                    "Summary (80–100 words): Write a simplified, human-readable version of the law or update. Avoid jargon.\n" +
-                    "Read More Link: Link to the official source + ipc section tags. For each, give me the output in a JSON object with the keys 'title', 'description', 'source' and 'url' pure valid json format without any leading trailing quotes or any redundant text before json start, don't indicate ```json");
+        String prompt = "Give me 50 stories on consumer legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+                "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
+                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
+                "The news link must be real links pointing directly to content";
+            String jsonResponse = new GeminiService().askGemini(prompt);
+//        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
@@ -360,4 +425,7 @@ public class ApiControllers {
                 throw new RuntimeException("Failed to read stories.json", e);
             }
         }
+
+    @Autowired
+    private OpenAiService openAiService;
     }

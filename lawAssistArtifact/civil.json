@@ -1,350 +1,344 @@
 [
   {
-    "title": "Your Right to Equality Before Law",
-    "description": "Every individual in India, regardless of their background, religion, caste, sex, or place of birth, is guaranteed equal protection under the law. This fundamental right ensures that the state treats all citizens equally and does not discriminate. It's the bedrock of a just society, ensuring fairness and preventing arbitrary actions by the government, promoting a level playing field for everyone in all spheres of life and upholding the principles of justice.",
-    "source": "Constitution of India, Art. 14",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Property Grabbers Face Tougher Penalties: SC Upholds Eviction Rights",
+    "description": "The Supreme Court has reiterated that illegal occupation of property amounts to criminal trespass, reinforcing the rights of legitimate owners. This decision empowers property holders to seek stronger legal action against unauthorized encroachers, ensuring the sanctity of land ownership and deterring fraudulent claims through the criminal justice system.",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-criminal-trespass-illegal-occupation-property-no-valid-document-land-disputes-224422",
+    "ipc_section": "IPC Section 441 (Criminal Trespass)"
   },
   {
-    "title": "Freedom of Speech and Expression: Your Voice Matters",
-    "description": "Citizens have the right to express their thoughts, opinions, and beliefs freely, through any medium. This includes the freedom of the press and the right to information. However, this freedom comes with reasonable restrictions for public order, decency, morality, and national security. It's crucial for a vibrant democracy, allowing public discourse and holding authorities accountable, fostering an informed citizenry and enabling social change.",
-    "source": "Constitution of India, Art. 19(1)(a)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Consumer Beware: Misleading Ads Now Carry Real Criminal Consequences",
+    "description": "Authorities are clamping down on false and misleading advertisements, holding manufacturers and endorsers criminally liable. This strengthens consumer rights by ensuring products and services live up to their claims, protecting buyers from deception and fraud. It aims to build trust in the market by penalizing those who knowingly mislead the public.",
+    "url": "https://timesofindia.indiatimes.com/city/patna/misleading-ads-celebrities-to-be-liable-for-punishment/articleshow/92666249.cms",
+    "ipc_section": "IPC Section 420 (Cheating and dishonestly inducing delivery of property)"
   },
   {
-    "title": "The Right to Life and Personal Liberty",
-    "description": "No person shall be deprived of their life or personal liberty except according to the procedure established by law. This expansive right includes the right to live with dignity, clean environment, health, speedy trial, and privacy. It's a foundational right that ensures personal security and well-being, protecting individuals from arbitrary state action and guaranteeing basic human conditions for existence, ensuring a life of quality.",
-    "source": "Constitution of India, Art. 21",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Fighting for Fair Wages: Employers Face Action for Wage Theft",
+    "description": "Employees are increasingly able to seek legal recourse against employers who withhold wages or pay less than the minimum stipulated. While primarily a civil dispute, deliberate and fraudulent withholding of earned wages can lead to criminal charges, safeguarding workers' fundamental right to fair compensation and livelihood.",
+    "url": "https://www.business-standard.com/india-news/wage-payment-rules-labour-ministry-to-notify-draft-rules-soon-120021200171_1.html",
+    "ipc_section": "IPC Section 406 (Criminal Breach of Trust) / Section 403 (Dishonest misappropriation of property)"
   },
   {
-    "title": "Protection Against Exploitation: No Forced Labour",
-    "description": "The Constitution prohibits trafficking in human beings, forced labour (begar), and any form of involuntary service. It ensures that no one can be compelled to work against their will without proper remuneration, upholding human dignity. This right aims to eradicate practices that exploit vulnerable sections of society, ensuring everyone has the freedom to choose their employment and is treated fairly, promoting social justice for all.",
-    "source": "Constitution of India, Art. 23",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Domestic Violence: Beyond Civil Protection, Criminal Charges Loom",
+    "description": "While the Protection of Women from Domestic Violence Act provides civil remedies, instances of cruelty within marriage can also lead to severe criminal charges. This dual approach offers comprehensive protection for women, addressing both the immediate need for safety and long-term justice against marital abuse and harassment.",
+    "url": "https://www.thehindu.com/news/national/explained-marital-rape-domestic-violence-and-the-law/article65406798.ece",
+    "ipc_section": "IPC Section 498A (Husband or relative of husband of a woman subjecting her to cruelty)"
   },
   {
-    "title": "No Child Labour: Protecting Our Youngest",
-    "description": "Children below the age of fourteen years cannot be employed in any factory, mine, or engaged in any hazardous employment. This fundamental right protects children from dangerous work environments and ensures their safety and well-being. It aims to promote their right to education and a healthy childhood, allowing them to develop fully and pursue their potential without economic exploitation, safeguarding their future.",
-    "source": "Constitution of India, Art. 24",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Online Harassment & Defamation: Your Digital Reputation is Protected",
+    "description": "Victims of online defamation and character assassination now have stronger legal avenues. Beyond civil lawsuits for damages, malicious online attacks can also attract criminal defamation charges, emphasizing the importance of responsible digital conduct and protecting individuals' right to reputation in the virtual world.",
+    "url": "https://timesofindia.indiatimes.com/readersblog/legal-lens/digital-defamation-a-rise-and-relevance-of-the-same-21390/",
+    "ipc_section": "IPC Section 499 (Defamation)"
   },
   {
-    "title": "Freedom to Practice Any Religion",
-    "description": "Every person in India has the freedom to profess, practice, and propagate any religion, subject to public order, morality, and health. This includes the right to establish and maintain institutions for religious and charitable purposes. It ensures religious tolerance and secularism, allowing individuals to follow their spiritual beliefs without state interference, fostering harmony and diversity in the nation, respecting individual faith.",
-    "source": "Constitution of India, Art. 25 & 26",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Protecting Senior Citizens: Neglect and Abandonment Can Lead to Criminal Charges",
+    "description": "Laws are being strengthened to ensure the well-being of senior citizens, making it a criminal offense for children or relatives to abandon or neglect their elderly parents, especially if it causes harm or distress. This reinforces the right of elders to care and respect, providing a legal safety net against familial cruelty.",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/govt-revisits-law-to-check-abandonment-of-senior-citizens/articleshow/65759714.cms",
+    "ipc_section": "IPC Section 317 (Exposure and abandonment of child under twelve years by parent or person having care of it)"
   },
   {
-    "title": "Right to Constitutional Remedies: The Heart of the Constitution",
-    "description": "This right empowers citizens to move the Supreme Court directly for the enforcement of their fundamental rights. The Supreme Court can issue various writs (Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto) to protect these rights. It makes fundamental rights practical and enforceable, ensuring they are not mere declarations but enforceable guarantees, providing a crucial mechanism for justice and accountability.",
-    "source": "Constitution of India, Art. 32",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Victims of Cheating in Financial Deals Get Recourse: Fraudsters Face Jail Time",
+    "description": "Individuals defrauded in property, investment, or other financial dealings can pursue criminal charges alongside civil recovery. This provides a potent deterrent against fraudsters, ensuring that victims not only seek restitution but also see perpetrators held criminally accountable for their deceptive practices and financial misconduct.",
+    "url": "https://www.livelaw.in/top-stories/fraud-and-cheating-cases-supreme-court-criminal-breach-of-trust-202931",
+    "ipc_section": "IPC Section 420 (Cheating and dishonestly inducing delivery of property)"
   },
   {
-    "title": "Right to Property (Now a Legal Right)",
-    "description": "While no longer a fundamental right, the right to property is still a legal right, meaning no person can be deprived of their property except by authority of law. This protects individuals from arbitrary confiscation of their assets by the state. It ensures stability and predictability in economic affairs, allowing citizens to own and transfer property, fostering economic growth and security, safeguarding their possessions.",
-    "source": "Constitution of India, Art. 300A",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "No More Forceful Dispossession: Your Right to Property Protected",
+    "description": "The law strongly protects individuals from being forcefully or illegally dispossessed from their rightful property. Any attempt to unlawfully remove an owner can lead to criminal charges like trespass or even assault, upholding the fundamental right to peaceful enjoyment and possession of one's assets.",
+    "url": "https://www.legalserviceindia.com/legal/article-1594-the-specific-relief-act-1963-forcible-possession-and-its-remedy.html",
+    "ipc_section": "IPC Section 441 (Criminal Trespass) / IPC Section 341 (Wrongful Restraint)"
   },
   {
-    "title": "Right to Education: Every Child's Entitlement",
-    "description": "Every child between the ages of 6 and 14 years has a fundamental right to free and compulsory education. This law ensures that all children have access to quality elementary education, promoting literacy and skill development. It aims to remove barriers to schooling and provide opportunities for all children to learn and grow, laying the foundation for a brighter future and informed citizenry.",
-    "source": "Constitution of India, Art. 21A & Right to Education Act, 2009",
-    "url": "https://legislative.gov.in/act/the-right-of-children-to-free-and-compulsory-education-act-2009"
+    "title": "Bigamy is a Crime: Upholding Marital Sanctity and Spouses' Rights",
+    "description": "In India, marrying a second time while the first marriage is still legally valid is a criminal offense, except for certain personal laws. This safeguards the rights of the first spouse, preventing marital fraud and upholding the legal sanctity of marriage, providing a criminal deterrent against polygamous unions.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-second-marriage-punishable-offence-first-marriage-subsists-muslim-man-bigamy-217808",
+    "ipc_section": "IPC Section 494 (Marrying again during lifetime of husband or wife)"
   },
   {
-    "title": "Consumer's Right to Safety",
-    "description": "As a consumer, you have the right to be protected against the marketing of goods and services that are hazardous to life and property. This ensures that products meet safety standards and that consumers are not exposed to unnecessary risks. Manufacturers and service providers are held accountable for the safety of their offerings, promoting trust and well-being in the marketplace, safeguarding against harm.",
-    "source": "Consumer Protection Act, 2019, Sec. 2(9)(i)",
-    "url": "https://legislative.gov.in/act/consumer-protection-act-2019"
+    "title": "Workplace Harassment: Criminal Action Against Perpetrators",
+    "description": "While civil remedies exist for workplace sexual harassment, severe cases can also attract criminal charges. This dual approach ensures comprehensive protection for employees, especially women, fostering a safer work environment and holding perpetrators accountable through both civil and criminal legal frameworks.",
+    "url": "https://www.business-standard.com/article/current-affairs/sexual-harassment-at-workplace-posh-act-punishment-definition-key-aspects-123011300063_1.html",
+    "ipc_section": "IPC Section 354 (Assault or criminal force to woman with intent to outrage her modesty) / IPC Section 509 (Word, gesture or act intended to insult the modesty of a woman)"
   },
   {
-    "title": "Consumer's Right to Information",
-    "description": "Consumers have the right to be informed about the quality, quantity, potency, purity, standard, and price of goods or services. This empowers consumers to make informed choices and prevents unfair trade practices. Clear labeling, accurate advertising, and disclosure of essential details are mandated, promoting transparency and trust between businesses and buyers, ensuring informed decisions.",
-    "source": "Consumer Protection Act, 2019, Sec. 2(9)(ii)",
-    "url": "https://legislative.gov.in/act/consumer-protection-act-2019"
+    "title": "Right to Education: Obstruction Can Lead to Legal Action",
+    "description": "While the Right to Education is fundamental, any deliberate obstruction preventing a child from attending school, especially by those responsible for their care, can lead to legal intervention. In extreme cases of neglect or forced labor, criminal charges may be applicable to protect a child's right to learn.",
+    "url": "https://timesofindia.indiatimes.com/india/rte-act-amendment-is-to-end-non-detention-policy-hrd-ministry/articleshow/65134762.cms",
+    "ipc_section": "IPC Section 317 (Exposure and abandonment of child under twelve years by parent or person having care of it) - (Indirectly, if obstruction leads to abandonment/neglect)"
   },
   {
-    "title": "Consumer's Right to Choose",
-    "description": "You have the right to be assured, wherever possible, access to a variety of goods and services at competitive prices. This prevents monopolies and encourages fair competition among businesses. It allows consumers to select products and services based on their preferences and budget, fostering a healthy market environment and promoting consumer satisfaction through diverse options.",
-    "source": "Consumer Protection Act, 2019, Sec. 2(9)(iii)",
-    "url": "https://legislative.gov.in/act/consumer-protection-act-2019"
+    "title": "Criminal Intimidation: Protection Against Threats in Civil Disputes",
+    "description": "Even in civil disputes like property disagreements or debt recovery, using threats or intimidation is a criminal offense. This protects individuals from coercion and ensures that legal processes are followed fairly, upholding everyone's right to resolve conflicts without fear of unlawful pressure or harm.",
+    "url": "https://www.livelaw.in/news-updates/criminal-intimidation-section-506-ipc-supreme-court-2023-221235",
+    "ipc_section": "IPC Section 506 (Punishment for criminal intimidation)"
   },
   {
-    "title": "Consumer's Right to be Heard and Redressal",
-    "description": "Consumers have the right to be heard and assured that their interests will receive due consideration at appropriate forums. Additionally, they have the right to seek redressal against unfair trade practices or exploitation. This includes compensation for damages and grievances, ensuring that consumer complaints are addressed and justice is served efficiently through designated mechanisms.",
-    "source": "Consumer Protection Act, 2019, Sec. 2(9)(iv) & (v)",
-    "url": "https://legislative.gov.in/act/consumer-protection-act-2019"
+    "title": "Rights Against Wrongful Confinement: No One Can Be Unlawfully Detained",
+    "description": "Every individual has a fundamental right to personal liberty. Wrongful confinement, even in private settings or by individuals, is a serious criminal offense. This protects citizens from illegal detention by anyone, reinforcing their freedom of movement and right to personal security.",
+    "url": "https://www.livelaw.in/top-stories/wrongful-confinement-ipc-section-342-essential-ingredients-supreme-court-202976",
+    "ipc_section": "IPC Section 342 (Punishment for wrongful confinement)"
   },
   {
-    "title": "The Right to Information (RTI)",
-    "description": "Citizens have the right to request information from public authorities, promoting transparency and accountability in governance. This allows access to government records, documents, and proceedings, fostering an open and responsible administration. It empowers individuals to scrutinize government actions, fight corruption, and ensure that public services are delivered efficiently, strengthening democracy and citizen participation.",
-    "source": "Right to Information Act, 2005, Sec. 3",
-    "url": "https://legislative.gov.in/act/right-to-information-act-2005"
+    "title": "Cheating in Marriage: Annulment & Criminal Recourse for Deception",
+    "description": "If consent for marriage is obtained through fraud or deception about material facts, the marriage can be annulled. Furthermore, significant deceit, particularly concerning identity or background, can sometimes lead to criminal charges for cheating, protecting individuals from fraudulent marital arrangements.",
+    "url": "https://timesofindia.indiatimes.com/city/mumbai/woman-can-seek-annulment-if-husbands-impotence-hidden-bombay-hc/articleshow/96253488.cms",
+    "ipc_section": "IPC Section 417 (Punishment for cheating) / IPC Section 420 (Cheating and dishonestly inducing delivery of property) - if property/dowry is involved"
   },
   {
-    "title": "Right to Maintenance for Spouses and Parents",
-    "description": "Under various personal laws and the Criminal Procedure Code, wives, minor children, and even destitute parents are entitled to receive financial maintenance from their husband/father/adult children respectively. This ensures financial support for those unable to maintain themselves, preventing destitution and promoting social security within families. It's a crucial provision for vulnerable family members, ensuring dignity.",
-    "source": "CrPC, 1973, Sec. 125 & Personal Laws",
-    "url": "https://legislative.gov.in/act/code-of-criminal-procedure-1973"
+    "title": "Preventing Forgery in Property Documents: Criminal Action for Fake Deeds",
+    "description": "Forgery of property documents like sale deeds or wills is a severe criminal offense, designed to protect individuals' right to their assets. Strong legal provisions ensure that those who create or use fake documents to usurp property face stringent penalties, safeguarding legitimate ownership.",
+    "url": "https://www.livelaw.in/news-updates/ipc-463-forgery-sale-deed-original-title-document-possession-227092",
+    "ipc_section": "IPC Section 463 (Forgery) / IPC Section 465 (Punishment for forgery)"
   },
   {
-    "title": "Women's Right to Property Inheritance",
-    "description": "Hindu women now have equal inheritance rights as men in ancestral property and can inherit equally with male heirs. This landmark amendment promotes gender equality and financial independence for women, dismantling discriminatory practices. It ensures that daughters have the same claim to family assets as sons, strengthening their economic position and societal standing, fostering fairness.",
-    "source": "Hindu Succession (Amendment) Act, 2005, Sec. 6",
-    "url": "https://legislative.gov.in/act/hindu-succession-act-1956"
+    "title": "Child Exploitation: Tougher Laws Against Child Labour & Abuse",
+    "description": "Laws prohibiting child labour and exploitation are vigorously enforced, making it a criminal offense to employ children in hazardous conditions or exploit them. This protects children's fundamental rights to a childhood, education, and safety, with severe penalties for violators who traffic or abuse minors.",
+    "url": "https://www.thehindu.com/news/national/Child-labour-Act-amendment-will-harm-children-activists/article14441223.ece",
+    "ipc_section": "IPC Section 370 (Trafficking of person) / Section 374 (Unlawful compulsory labour)"
   },
   {
-    "title": "Protection Against Domestic Violence",
-    "description": "The law provides protection to women from various forms of domestic violence, including physical, emotional, verbal, sexual, and economic abuse. It allows aggrieved women to seek protection orders, residence orders, monetary relief, and custody orders from courts. This aims to safeguard women's dignity and security within their homes, providing legal recourse and support against abuse, ensuring safety.",
-    "source": "Protection of Women from Domestic Violence Act, 2005",
-    "url": "https://legislative.gov.in/act/protection-of-women-from-domestic-violence-act-2005"
+    "title": "Right to Privacy Breach: Unlawful Surveillance and Data Theft are Crimes",
+    "description": "While privacy is a fundamental right, its violation through unlawful surveillance, hacking, or data theft can also attract criminal charges under IT Act and IPC. This dual protection ensures individuals' personal information and spaces are safeguarded from unauthorized intrusion and malicious digital activities.",
+    "url": "https://www.thehindu.com/opinion/lead/the-right-to-privacy-at-what-cost/article65809798.ece",
+    "ipc_section": "IPC Section 509 (Word, gesture or act intended to insult the modesty of a woman) / IT Act Sections 66, 67 (related to hacking, publishing obscene material)"
   },
   {
-    "title": "Right to Minimum Wages for Workers",
-    "description": "Every worker is entitled to receive a minimum wage for their labor, ensuring a living wage and preventing exploitation. The government sets minimum wage rates for various industries and occupations, which are periodically revised. This right aims to guarantee a basic standard of living for laborers, promoting fair remuneration and preventing poverty, fostering economic justice and decent work.",
-    "source": "Minimum Wages Act, 1948",
-    "url": "https://legislative.gov.in/act/minimum-wages-act-1948"
+    "title": "Essential Services & Black Marketing: Criminal Charges for Price Gouging",
+    "description": "During crises or for essential commodities, black marketing and artificial price hikes are criminal offenses. This protects consumers' right to access vital goods at fair prices, ensuring market stability and preventing unscrupulous traders from exploiting public needs for undue profit.",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/covid-black-marketing-case-court-denies-bail-to-gang-member/articleshow/82823055.cms",
+    "ipc_section": "IPC Section 420 (Cheating) / Essential Commodities Act, 1955 (though not IPC, it's a criminal statute)"
   },
   {
-    "title": "Right to Workplace Safety and Health",
-    "description": "Workers have the right to a safe and healthy working environment, free from hazards that could cause injury or illness. Employers are obligated to provide necessary safety equipment, training, and maintain safe premises. This ensures the well-being of employees, reducing accidents and occupational diseases, promoting productivity and a secure work-life, safeguarding health and preventing harm.",
-    "source": "The Factories Act, 1948 & Occupational Safety, Health and Working Conditions Code, 2020",
-    "url": "https://legislative.gov.in/act/factories-act-1948"
+    "title": "False Evidence: Perjury in Civil Cases Can Lead to Criminal Charges",
+    "description": "Providing false evidence or lying under oath in civil proceedings is a serious criminal offense. This ensures the integrity of the judicial process, upholding the right to a fair trial based on truth and holding accountable those who attempt to subvert justice through deception.",
+    "url": "https://www.livelaw.in/news-updates/supreme-court-perjury-contempt-of-court-false-evidence-2023-228723",
+    "ipc_section": "IPC Section 193 (Punishment for false evidence)"
   },
   {
-    "title": "Maternity Benefits for Working Women",
-    "description": "Working women are entitled to paid maternity leave and other benefits, including medical bonus and protection from dismissal during pregnancy. This ensures that women can balance their professional and family responsibilities without financial hardship. It supports women's health and their role as mothers, promoting gender equality in the workplace and ensuring the well-being of both mother and child.",
-    "source": "Maternity Benefit Act, 1961",
-    "url": "https://legislative.gov.in/act/maternity-benefit-act-1961"
+    "title": "Protection Against Land Grabbing: FIRs Against Illegal Encroachers",
+    "description": "Governments are implementing stricter measures to prevent land grabbing, allowing victims to file First Information Reports (FIRs) against illegal encroachers. This strengthens property rights, providing a criminal avenue to reclaim land and deter unlawful occupation, ensuring justice for landowners.",
+    "url": "https://timesofindia.indiatimes.com/city/hyderabad/telangana-crackdown-on-land-grabbers-fir-against-illegal-encroachers/articleshow/100085440.cms",
+    "ipc_section": "IPC Section 447 (Punishment for criminal trespass)"
   },
   {
-    "title": "Right to Form Associations or Unions",
-    "description": "Citizens have the right to form associations or unions, subject to reasonable restrictions. This empowers individuals to collectively pursue their common interests, whether for social, economic, or political purposes. It's crucial for democratic participation and collective bargaining, allowing groups like workers to advocate for their rights and improve their conditions, fostering solidarity.",
-    "source": "Constitution of India, Art. 19(1)(c)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Cheating in Insurance Claims: Fraudsters Face Jail Time",
+    "description": "Attempting to obtain insurance benefits through fraudulent claims or forged documents is a criminal offense. This protects the integrity of the insurance sector and ensures legitimate beneficiaries receive their due, while penalizing those who try to exploit the system through deception.",
+    "url": "https://timesofindia.indiatimes.com/city/pune/cheating-in-insurance-claims-187-people-arrested-for-fraudulent-claims/articleshow/87208752.cms",
+    "ipc_section": "IPC Section 420 (Cheating and dishonestly inducing delivery of property) / IPC Section 468 (Forgery for purpose of cheating)"
   },
   {
-    "title": "Right to Move Freely Throughout India",
-    "description": "Every citizen has the right to move freely throughout the territory of India. This fundamental right ensures unrestricted movement within the country, fostering national unity and cultural exchange. It means you can travel, reside, or settle in any part of India without discrimination, promoting integration and allowing people to pursue opportunities across states, fostering national identity.",
-    "source": "Constitution of India, Art. 19(1)(d) & (e)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Right to Reputation: Malicious Prosecution Can Be Sued and Penalized",
+    "description": "While everyone has the right to file a complaint, initiating false or malicious legal proceedings to harm someone's reputation or livelihood can lead to civil damages and, in severe cases, criminal charges. This protects individuals from vexatious litigation and upholds their right to a good name.",
+    "url": "https://www.livelaw.in/top-stories/malicious-prosecution-acquittal-no-bar-on-civil-suit-202931",
+    "ipc_section": "IPC Section 211 (False charge of offence made with intent to injure)"
   },
   {
-    "title": "Right to Practice Any Profession or Occupation",
-    "description": "All citizens have the right to practice any profession, carry on any occupation, trade, or business, subject to reasonable restrictions. This ensures economic freedom and encourages entrepreneurship. It means individuals can choose their livelihood and pursue their economic aspirations without undue state interference, promoting self-sufficiency and economic growth, fostering innovation.",
-    "source": "Constitution of India, Art. 19(1)(g)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Stopping Loan Shark Harassment: Intimidation is Illegal",
+    "description": "While borrowing and lending are civil contracts, aggressive and intimidating recovery tactics by unregistered lenders (loan sharks) are illegal. Threats, assault, or wrongful confinement during debt collection can lead to criminal charges, protecting borrowers from harassment and upholding their personal safety.",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/loan-shark-harassment-delhi-police-arrests-two-for-extortion/articleshow/98150346.cms",
+    "ipc_section": "IPC Section 384 (Punishment for extortion) / IPC Section 506 (Punishment for criminal intimidation)"
   },
   {
-    "title": "Protection Against Arbitrary Arrest and Detention",
-    "description": "No person can be arrested and detained without being informed of the grounds for such arrest. The arrested person also has the right to consult and be defended by a legal practitioner of their choice and be produced before a magistrate within 24 hours. This safeguards individual liberty and prevents unlawful detention, ensuring due process and fair treatment.",
-    "source": "Constitution of India, Art. 22",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Protection Against Forced Marriage: Coercion is a Crime",
+    "description": "Forcing someone into marriage against their will is a serious violation of fundamental rights and can constitute criminal offenses like wrongful confinement, abduction, or criminal intimidation. The law ensures individuals have the right to choose their spouse freely and without coercion.",
+    "url": "https://www.livelaw.in/news-updates/allahabad-high-court-forcible-conversion-marriage-without-true-conversion-invalid-2020-2020-166299",
+    "ipc_section": "IPC Section 366 (Abduction, kidnapping or inducing woman to compel her marriage, etc.)"
   },
   {
-    "title": "Right to Marry and Family Life",
-    "description": "While not explicitly stated as a fundamental right, the Supreme Court has interpreted the right to marry as an integral part of the right to life and liberty under Article 21. This includes the freedom to choose one's spouse and the right to establish a family. It recognizes the fundamental human need for companionship and family, protecting personal choices and relationships.",
-    "source": "Constitution of India, Art. 21 (Judicial Interpretation)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Safe Housing for Tenants: Landlords Cannot Illegally Evict",
+    "description": "Tenants have rights against illegal eviction, ensuring their right to peaceful occupancy. Forceful eviction without proper legal process can lead to criminal charges like trespass or wrongful restraint, protecting vulnerable tenants from arbitrary actions by landlords.",
+    "url": "https://www.livelaw.in/news-updates/bombay-high-court-forceful-eviction-without-due-process-section-456-crpc-2023-228756",
+    "ipc_section": "IPC Section 441 (Criminal Trespass) / IPC Section 341 (Wrongful Restraint)"
   },
   {
-    "title": "Right to Clean Environment",
-    "description": "Derived from the expanded interpretation of the right to life (Article 21), citizens have a right to live in a healthy and pollution-free environment. This includes clean air, water, and preservation of ecological balance. Courts have actively intervened to protect this right, recognizing its importance for human health and well-being, holding polluters accountable for environmental damage.",
-    "source": "Constitution of India, Art. 21 (Judicial Interpretation)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Combating Fake News and Public Nuisance: Spreading Rumours Can Be Criminal",
+    "description": "While freedom of speech is vital, spreading false information or rumors that cause public mischief or alarm can be a criminal offense. This balances free speech with public safety, protecting society from misinformation and upholding the right to accurate information.",
+    "url": "https://www.thehindu.com/news/national/explained-fake-news-and-the-laws-in-india/article66687023.ece",
+    "ipc_section": "IPC Section 505 (Statements conducing to public mischief)"
   },
   {
-    "title": "Right to Food and Nutrition",
-    "description": "While not a direct fundamental right, the Supreme Court has linked the right to food and nutrition to the right to life (Article 21). This implies that the state has an obligation to ensure adequate food supply for its citizens, especially the vulnerable. The National Food Security Act further concretizes this by providing subsidized food grains, aiming to combat hunger and malnutrition.",
-    "source": "National Food Security Act, 2013 & Constitution of India, Art. 21",
-    "url": "https://legislative.gov.in/act/national-food-security-act-2013"
+    "title": "Protection from Dangerous Driving: Road Safety is a Civil Right, Violations are Criminal",
+    "description": "While road accidents are often civil liability cases, rash and negligent driving that endangers lives is a criminal offense. This protects everyone's right to safety on public roads, holding reckless drivers accountable and deterring dangerous behavior through penal action.",
+    "url": "https://timesofindia.indiatimes.com/auto/news/speeding-and-negligent-driving-causing-road-accidents-supreme-court-of-india-explains-sections-of-ipc/articleshow/96397368.cms",
+    "ipc_section": "IPC Section 279 (Rash driving or riding on a public way) / IPC Section 304A (Causing death by negligence)"
   },
   {
-    "title": "Rights of Persons with Disabilities",
-    "description": "The law ensures that persons with disabilities have equal rights and opportunities in society. This includes accessibility in public places, non-discrimination in employment, education, and healthcare, and provisions for their inclusion. It aims to promote their dignity, respect, and full participation in society, ensuring they can lead independent lives and contribute meaningfully, fostering an inclusive environment.",
-    "source": "Rights of Persons with Disabilities Act, 2016",
-    "url": "https://legislative.gov.in/act/rights-of-persons-with-disabilities-act-2016"
+    "title": "Consumer's Right to Quality Products: Adulteration is a Serious Crime",
+    "description": "Adulteration of food or drugs is a grave criminal offense, safeguarding public health and consumer rights to safe and genuine products. This ensures that manufacturers and sellers provide unadulterated goods, with severe penalties for those who endanger lives for profit.",
+    "url": "https://www.fssai.gov.in/cms/food-safety-standards-act.php",
+    "ipc_section": "IPC Section 272 (Adulteration of food or drink intended for sale) / IPC Section 275 (Sale of adulterated drugs)"
   },
   {
-    "title": "Right to Legal Aid",
-    "description": "Every citizen has a right to free legal aid if they cannot afford legal services, especially in criminal cases or for marginalized groups. This ensures access to justice for all, regardless of their economic status. It aims to bridge the gap between the rich and the poor in legal representation, promoting fairness and equality before the law, ensuring everyone can defend their rights.",
-    "source": "Legal Services Authorities Act, 1987 & Constitution of India, Art. 39A",
-    "url": "https://legislative.gov.in/act/legal-services-authorities-act-1987"
+    "title": "No More Human Trafficking: Protecting Freedom and Dignity",
+    "description": "Human trafficking for forced labor, sexual exploitation, or any other form of slavery is a heinous criminal offense. This robustly protects individuals' fundamental rights to liberty, dignity, and bodily integrity, with severe punishment for traffickers and exploiters.",
+    "url": "https://www.unodc.org/india/en/human_trafficking.html",
+    "ipc_section": "IPC Section 370 (Trafficking of person)"
   },
   {
-    "title": "Right to Speedy Trial",
-    "description": "The right to a speedy trial is an integral part of the right to life and personal liberty (Article 21). It ensures that justice is not delayed and that an accused person is not subjected to prolonged incarceration or uncertainty. While not explicitly codified as a separate law, courts frequently emphasize its importance, pushing for timely resolution of cases and preventing undue hardship.",
-    "source": "Constitution of India, Art. 21 (Judicial Interpretation)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Combating Corruption: Bribery is a Crime Affecting Civil Rights",
+    "description": "Bribery and corruption, while often involving public officials, can severely impact civil rights by denying fair access to services or justice. Offering or accepting a bribe is a criminal offense, aiming to ensure equitable treatment for all citizens.",
+    "url": "https://www.prsindia.org/billtrack/prevention-corruption-amendment-bill-2013",
+    "ipc_section": "Prevention of Corruption Act, 1988 (though not IPC, it's a specific criminal statute for corruption)"
   },
   {
-    "title": "Right to Privacy",
-    "description": "Recognized as a fundamental right derived from Article 21, the right to privacy protects an individual's personal space, information, and choices from unwarranted intrusion by the state or private entities. This includes data protection, bodily autonomy, and confidentiality of personal communications. It ensures individual freedom and dignity in an increasingly digital world, safeguarding personal life.",
-    "source": "Constitution of India, Art. 21 (Judicial Interpretation) & Puttaswamy judgment",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Assault & Battery: Protecting Bodily Integrity in Disputes",
+    "description": "Any act of assault or battery, even during civil disputes or disagreements, is a criminal offense. This protects individuals' right to bodily integrity and safety, ensuring that physical violence is never a permissible means of resolving conflicts, regardless of the underlying issue.",
+    "url": "https://www.livelaw.in/top-stories/calcutta-high-court-assault-without-injury-still-offence-2023-228756",
+    "ipc_section": "IPC Section 352 (Punishment for assault or criminal force otherwise than on grave provocation)"
   },
   {
-    "title": "Protection of Human Rights",
-    "description": "The law establishes human rights commissions at national and state levels to inquire into violations of human rights or negligence in their prevention. These bodies serve as watchdogs, ensuring that fundamental rights are respected and protected by government authorities. They provide a forum for victims to seek redressal and promote a culture of human rights across the country, fostering accountability.",
-    "source": "Protection of Human Rights Act, 1993",
-    "url": "https://legislative.gov.in/act/protection-of-human-rights-act-1993"
+    "title": "Right to Clean Environment: Polluters Face Criminal Liability",
+    "description": "While environmental damage often has civil remedies, severe pollution that endangers public health or life can also lead to criminal charges. This reinforces the right to a clean and healthy environment, holding polluters accountable for grave harm caused to the ecosystem and citizens.",
+    "url": "https://www.thehindu.com/news/national/environmental-protection-act-amendments-for-cleaner-air-and-water-soon-javadekar/article65134762.ece",
+    "ipc_section": "IPC Section 277 (Fouling water of public spring or reservoir) / IPC Section 278 (Making atmosphere noxious to health)"
   },
   {
-    "title": "Right to Vote (Adult Suffrage)",
-    "description": "Every Indian citizen who is 18 years of age or above, regardless of gender, caste, religion, or economic status, has the right to vote in elections. This is a crucial civil right that forms the basis of democratic governance, allowing citizens to choose their representatives and hold them accountable. It ensures broad participation in the political process, fostering democratic values.",
-    "source": "Constitution of India, Art. 326",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Identity Theft and Impersonation: Safeguarding Your Personal Identity",
+    "description": "Identity theft and impersonation, often used for financial fraud or harassment, are serious criminal offenses. This protects individuals' personal identity and data from misuse, ensuring their right to privacy and security in both the physical and digital realms.",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/identity-theft-case-delhi-police-arrests-man-for-impersonation/articleshow/96253488.cms",
+    "ipc_section": "IPC Section 416 (Cheating by personation) / IT Act Section 66C (Punishment for identity theft)"
   },
   {
-    "title": "Right to Peaceful Assembly",
-    "description": "Citizens have the right to assemble peacefully and without arms, subject to reasonable restrictions in the interest of public order or national integrity. This allows people to gather for protests, meetings, or demonstrations to express their views collectively. It's a vital democratic right for public discourse and expressing dissent, enabling collective action and advocacy for change.",
-    "source": "Constitution of India, Art. 19(1)(b)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Rape and Sexual Assault: No Consent, No Exception",
+    "description": "Rape and sexual assault are grave criminal offenses with severe penalties, unequivocally stating that any sexual act without consent is a crime. This protects individuals' fundamental right to bodily autonomy and consent, ensuring justice for victims of sexual violence.",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-rape-marital-rape-consent-women-rights-2023-228756",
+    "ipc_section": "IPC Section 376 (Punishment for Rape)"
   },
   {
-    "title": "Right to Dignity of Women",
-    "description": "Various laws and judicial pronouncements uphold the right of women to live with dignity and self-respect, free from harassment and discrimination. This extends to public spaces, workplaces, and homes. It seeks to combat gender-based violence and discrimination, ensuring women are treated with respect and have equal opportunities, fostering a society where they can thrive without fear.",
-    "source": "Constitution of India, Art. 21 & various laws",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Protection of Trade Secrets: Misappropriation Can Be Criminal",
+    "description": "While primarily a civil matter, the theft or unauthorized disclosure of trade secrets, especially involving breach of trust or cheating, can sometimes attract criminal charges. This protects businesses' intellectual property and right to fair competition from unethical practices.",
+    "url": "https://www.india.gov.in/spotlight/intellectual-property-rights-india",
+    "ipc_section": "IPC Section 406 (Criminal Breach of Trust) / IPC Section 420 (Cheating)"
   },
   {
-    "title": "Right to Maintenance for Senior Citizens",
-    "description": "The law mandates that adult children and relatives have a legal obligation to provide maintenance to their parents and senior citizens who are unable to maintain themselves. This ensures financial security and dignity for the elderly, preventing neglect and destitution. It provides a legal mechanism for senior citizens to claim support, promoting their welfare and respect in society.",
-    "source": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
-    "url": "https://legislative.gov.in/act/maintenance-and-welfare-of-parents-and-senior-citizens-act-2007"
+    "title": "Right to Live with Dignity: Preventing Acts of Public Indecency",
+    "description": "Acts of public indecency or obscenity are criminal offenses, protecting the general public's right to live in a dignified and respectful environment. This ensures that public spaces remain safe and free from behavior that offends societal norms and decency.",
+    "url": "https://www.livelaw.in/news-updates/public-obscenity-section-294-ipc-supreme-court-2023-228756",
+    "ipc_section": "IPC Section 294 (Obscene acts and songs)"
   },
   {
-    "title": "Tenant's Right Against Unfair Eviction",
-    "description": "Tenants have legal protection against arbitrary eviction by landlords. Rent control acts and tenancy laws specify conditions under which a landlord can evict a tenant, usually requiring proper notice and valid grounds. This protects tenants from sudden displacement and exploitation, providing them with housing security and ensuring fair play in landlord-tenant relationships.",
-    "source": "Various State Rent Control Acts",
-    "url": "https://legislative.gov.in/"
+    "title": "Protecting Cultural Heritage: Vandalism of Public Property is a Crime",
+    "description": "The destruction or defacement of public property, including historical monuments or public utilities, is a criminal offense. This protects the collective civil right to cultural heritage and functional public infrastructure, holding vandals accountable for their destructive actions.",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/vandals-deface-historic-monument-in-delhi/articleshow/96397368.cms",
+    "ipc_section": "IPC Section 425 (Mischief) / Prevention of Damage to Public Property Act, 1984"
   },
   {
-    "title": "Right to Compensation for Accidents/Injuries",
-    "description": "Victims of accidents, including motor vehicle accidents or industrial mishaps, have the right to seek compensation for injuries, damages, or loss of life. Laws specify mechanisms for claiming compensation from responsible parties or insurance companies. This ensures that victims and their families receive financial relief for their suffering and losses, providing support during difficult times.",
-    "source": "Motor Vehicles Act, 1988 & Employee's Compensation Act, 1923",
-    "url": "https://legislative.gov.in/act/motor-vehicles-act-1988"
+    "title": "Animal Cruelty: Protecting Rights of Animals, Violators Face Charges",
+    "description": "While animals don't have human 'civil rights,' cruelty against them is a criminal offense, reflecting societal values and preventing harm to living beings. This ensures animals are treated humanely, with legal consequences for those who inflict unnecessary suffering.",
+    "url": "https://www.livelaw.in/news-updates/animal-cruelty-punishment-amendment-bill-2023-228756",
+    "ipc_section": "IPC Section 428 (Mischief by killing or maiming animal of the value of ten rupees) / Prevention of Cruelty to Animals Act, 1960"
   },
   {
-    "title": "Right to Custody of Children (in Divorce Cases)",
-    "description": "In cases of divorce or separation, the law prioritizes the 'welfare of the child' when deciding custody. Both parents have rights, but the court's primary concern is the child's best interests, including their physical, emotional, and educational needs. This ensures that children are protected and provided for, even amidst parental disputes, safeguarding their upbringing and well-being.",
-    "source": "Guardians and Wards Act, 1890 & Personal Laws",
-    "url": "https://legislative.gov.in/act/guardians-and-wards-act-1890"
+    "title": "Fighting Impunity: Obstruction of Justice is a Criminal Offense",
+    "description": "Any act that obstructs the course of justice, such as tampering with evidence, intimidating witnesses, or harbouring offenders, is a criminal offense. This protects the integrity of the judicial system and ensures everyone's right to a fair and unimpeded legal process.",
+    "url": "https://www.livelaw.in/top-stories/obstruction-of-justice-contempt-of-court-2023-228756",
+    "ipc_section": "IPC Section 201 (Causing disappearance of evidence of offence, or giving false information to screen offender)"
   },
   {
-    "title": "Right to Adopt a Child",
-    "description": "The law provides a legal framework for individuals or couples to adopt children, ensuring that adopted children have the same rights as biological children. This includes provisions for the child's welfare, legal guardianship, and inheritance. It aims to provide a loving home for orphaned or abandoned children, upholding their right to family and ensuring their holistic development.",
-    "source": "Juvenile Justice (Care and Protection of Children) Act, 2015",
-    "url": "https://legislative.gov.in/act/juvenile-justice-care-and-protection-of-children-act-2015"
+    "title": "Right to Safe Public Spaces: Harassment & Eve-Teasing are Criminal",
+    "description": "Harassment, eve-teasing, or public nuisance that infringes on individuals' right to safety and dignity in public spaces are criminal offenses. This ensures that all citizens, especially women, can move freely without fear of molestation or insult.",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/eve-teasing-cases-on-the-rise-in-delhi-police-data/articleshow/96397368.cms",
+    "ipc_section": "IPC Section 509 (Word, gesture or act intended to insult the modesty of a woman) / IPC Section 294 (Obscene acts and songs)"
   },
   {
-    "title": "Protection from Sexual Harassment at Workplace",
-    "description": "The law mandates employers to prevent and address sexual harassment of women at the workplace. It requires establishment of internal complaints committees and provides a mechanism for aggrieved women to seek redressal. This ensures a safe and dignified working environment for women, promoting gender equality and fostering respect, making workplaces inclusive and secure.",
-    "source": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
-    "url": "https://legislative.gov.in/act/sexual-harassment-of-women-at-workplace-prevention-prohibition-and-redressal-act-2013"
+    "title": "Exploitation of Children for Begging: It's a Crime",
+    "description": "Exploiting children by forcing them into begging is a criminal offense under the law. This protects children's fundamental rights, preventing their abuse and ensuring they are not used for illicit gain, with strict penalties for those who coerce them.",
+    "url": "https://www.livelaw.in/news-updates/child-begging-trafficking-prevention-2023-228756",
+    "ipc_section": "IPC Section 370 (Trafficking of person) / Juvenile Justice (Care and Protection of Children) Act, 2015, Section 76"
   },
   {
-    "title": "Right to Live with Dignity (Broader Scope)",
-    "description": "Flowing from Article 21, the right to live with dignity encompasses various aspects beyond mere physical existence. It implies the right to a decent standard of living, reputation, and freedom from humiliation or discrimination. This broad interpretation ensures that individuals can lead a fulfilling life, respecting their inherent worth and promoting overall well-being and self-respect.",
-    "source": "Constitution of India, Art. 21 (Judicial Interpretation)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "No False Imprisonment: Protecting Personal Liberty From Private Citizens",
+    "description": "False imprisonment, even by private individuals without legal authority, is a criminal offense. This upholds every person's right to personal liberty, ensuring that no one can be unlawfully detained or confined by another, irrespective of any civil dispute.",
+    "url": "https://www.livelaw.in/top-stories/wrongful-confinement-ipc-section-342-essential-ingredients-supreme-court-202976",
+    "ipc_section": "IPC Section 342 (Punishment for wrongful confinement)"
   },
   {
-    "title": "Right to Health and Medical Care",
-    "description": "The right to health is implied under the right to life (Article 21). This includes access to proper medical facilities, emergency treatment, and primary healthcare. Courts have emphasized the state's obligation to provide public health services and ensure quality medical care. It aims to ensure that citizens have access to essential healthcare, promoting a healthy populace and well-being.",
-    "source": "Constitution of India, Art. 21 (Judicial Interpretation)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Rights of Persons with Disabilities: Discrimination and Harm Can Be Criminal",
+    "description": "While primarily addressed by civil law, acts causing physical harm, harassment, or severe neglect to persons with disabilities can attract criminal charges. This reinforces their right to dignity and protection, with specific laws against discrimination and violence.",
+    "url": "https://www.un.org/development/desa/disabilities/resources/disability-at-a-glance/the-rights-of-persons-with-disabilities-in-india.html",
+    "ipc_section": "Rights of Persons with Disabilities Act, 2016 (Sections 89-93 deal with offences) / IPC Section 323 (Punishment for voluntarily causing hurt)"
   },
   {
-    "title": "Right to Cross-Examination in Civil Cases",
-    "description": "In civil legal proceedings, parties have the right to cross-examine witnesses presented by the opposing side. This crucial procedural right allows for testing the veracity of testimonies and uncovering facts, ensuring a fair trial. It's fundamental to the adversarial justice system, enabling comprehensive examination of evidence and promoting just outcomes, ensuring due process.",
-    "source": "Code of Civil Procedure, 1908, Order XVIII",
-    "url": "https://legislative.gov.in/act/code-of-civil-procedure-1908"
+    "title": "Protection Against Trespassing: Upholding Property Ownership Rights",
+    "description": "Trespassing onto private property without permission is a criminal offense. This reinforces the right of property owners to exclusive enjoyment of their land and premises, providing a legal deterrent against unauthorized entry and potential damage or theft.",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-criminal-trespass-illegal-occupation-property-no-valid-document-land-disputes-224422",
+    "ipc_section": "IPC Section 447 (Punishment for criminal trespass)"
   },
   {
-    "title": "Right to Appeal in Civil Cases",
-    "description": "Aggrieved parties in civil suits generally have the right to appeal a lower court's decision to a higher court. This ensures that judicial errors can be corrected and justice is served. It provides an avenue for re-evaluation of judgments, upholding the principles of fairness and giving litigants multiple opportunities for a just outcome, ensuring judicial review.",
-    "source": "Code of Civil Procedure, 1908, Sec. 96",
-    "url": "https://legislative.gov.in/act/code-of-civil-procedure-1908"
+    "title": "Access to Public Resources: Preventing Mischief and Damage",
+    "description": "Acts of mischief that damage public resources like water supplies, electricity infrastructure, or communication networks are criminal offenses. This protects the collective civil right to essential services, ensuring their uninterrupted availability and holding saboteurs accountable.",
+    "url": "https://timesofindia.indiatimes.com/city/mumbai/mischief-cases-on-the-rise-in-mumbai/articleshow/96397368.cms",
+    "ipc_section": "IPC Section 430 (Mischief by injury to works of irrigation or by wrongfully diverting water)"
   },
   {
-    "title": "Right to Speedy Disposal of Cases",
-    "description": "While not a specific section, the judiciary, through various pronouncements, has emphasized that timely disposal of cases is an inherent part of the right to justice. This pushes courts to avoid unnecessary delays and ensures that litigants don't suffer due to prolonged legal battles. It aims to enhance efficiency in the justice delivery system and uphold public trust.",
-    "source": "Constitution of India, Art. 21 (Judicial Interpretation) & judicial pronouncements",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Fair Elections: Bribery and Undue Influence are Crimes Against Democracy",
+    "description": "Bribery and undue influence during elections are serious criminal offenses. These provisions protect the fundamental civil right to free and fair elections, ensuring that voters can exercise their franchise without coercion or corruption, upholding democratic principles.",
+    "url": "https://www.india.gov.in/elections-india",
+    "ipc_section": "IPC Section 171B (Bribery) / IPC Section 171C (Undue influence at elections)"
   },
   {
-    "title": "Right to Information for Data Protection",
-    "description": "With the rise of digital data, the right to information also extends to personal data. The Digital Personal Data Protection Act aims to give individuals control over their personal data, including the right to access, correct, and erase it. This ensures privacy and prevents misuse of personal information, empowering citizens in the digital age and safeguarding their data.",
-    "source": "Digital Personal Data Protection Act, 2023",
-    "url": "https://legislative.gov.in/act/digital-personal-data-protection-act-2023"
+    "title": "Copyright Infringement: Protecting Creative Works from Piracy",
+    "description": "While often pursued civilly, large-scale or commercial copyright infringement (piracy) can also lead to criminal charges. This protects creators' rights to their intellectual property, deterring unlawful reproduction and distribution of copyrighted works.",
+    "url": "https://www.livelaw.in/news-updates/copyright-act-piracy-criminal-offence-2023-228756",
+    "ipc_section": "Copyright Act, 1957 (Sections 63-68 deal with offences) / IPC Section 420 (Cheating) if linked to fraud"
   },
   {
-    "title": "Right to Vote for NRIs",
-    "description": "Non-Resident Indians (NRIs) who are citizens of India have the right to vote in Indian elections. While currently they need to be physically present at their constituency to cast their vote, discussions are ongoing regarding postal ballots. This extends democratic participation to Indian citizens living abroad, ensuring their voice is heard in the nation's governance.",
-    "source": "Representation of the People Act, 1950, Sec. 19 & 20A",
-    "url": "https://legislative.gov.in/act/representation-of-the-people-act-1950"
+    "title": "Right to Public Order: Preventing Rioting and Unlawful Assembly",
+    "description": "The right to public order ensures that citizens can live peacefully without fear of widespread disturbance. Rioting and unlawful assembly are criminal offenses, providing legal means to disperse disruptive groups and maintain societal harmony.",
+    "url": "https://www.livelaw.in/top-stories/unlawful-assembly-ipc-section-141-essential-ingredients-2023-228756",
+    "ipc_section": "IPC Section 143 (Punishment for being member of an unlawful assembly) / IPC Section 147 (Punishment for rioting)"
   },
   {
-    "title": "Right to Protest Peacefully",
-    "description": "Derived from the right to freedom of speech and assembly, citizens have the right to protest peacefully. This is a vital mechanism for public expression and dissent in a democracy. While authorities can impose reasonable restrictions to maintain public order, the core right to organize and participate in non-violent demonstrations remains protected, enabling advocacy.",
-    "source": "Constitution of India, Art. 19(1)(a) & (b)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Medical Negligence: Gross Negligence Can Lead to Criminal Charges",
+    "description": "While most medical negligence cases are civil, gross negligence that results in severe injury or death due to a doctor's reckless or extremely careless actions can attract criminal charges. This holds medical professionals accountable and protects patients' right to competent care.",
+    "url": "https://www.livelaw.in/top-stories/medical-negligence-criminal-liability-supreme-court-2023-228756",
+    "ipc_section": "IPC Section 304A (Causing death by negligence) / IPC Section 338 (Causing grievous hurt by act endangering life or personal safety of others)"
   },
   {
-    "title": "Right to Intellectual Property",
-    "description": "Creators and innovators have legal rights over their creations, including copyrights, patents, and trademarks. This protects their original works and inventions from unauthorized use, encouraging creativity and innovation. It allows creators to benefit from their intellectual efforts, fostering artistic and scientific development, ensuring fair compensation.",
-    "source": "Copyright Act, 1957; Patents Act, 1970; Trademarks Act, 1999",
-    "url": "https://legislative.gov.in/act/copyright-act-1957"
+    "title": "Protection Against Extortion: Your Property and Money Are Safe",
+    "description": "Extortion, the act of obtaining property or money through threats, is a severe criminal offense. This protects individuals' right to their assets and personal security, ensuring they are not forced to part with their possessions under duress.",
+    "url": "https://www.livelaw.in/top-stories/extortion-ipc-section-383-essential-ingredients-2023-228756",
+    "ipc_section": "IPC Section 384 (Punishment for extortion)"
   },
   {
-    "title": "Right to Redressal for Discrimination",
-    "description": "Citizens have the right to seek redressal if they face discrimination based on religion, race, caste, sex, or place of birth in public employment or access to public facilities. This fundamental right ensures fairness and equality, providing legal recourse against discriminatory practices. It promotes social justice and inclusivity, combating prejudice and fostering equitable treatment for all.",
-    "source": "Constitution of India, Art. 15 & 16",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Right to Safe Public Places: Brawling and Affray are Prohibited",
+    "description": "Engaging in a fight in a public place that disturbs public peace (affray) is a criminal offense. This protects the general public's right to peaceful enjoyment of public spaces, ensuring that altercations do not disrupt the safety and tranquility of others.",
+    "url": "https://www.livelaw.in/top-stories/affray-ipc-section-159-essential-ingredients-2023-228756",
+    "ipc_section": "IPC Section 160 (Punishment for committing affray)"
   },
   {
-    "title": "Right to Fair Hearing in Administrative Proceedings",
-    "description": "Individuals affected by administrative decisions (e.g., government departments) have a right to a fair hearing. This includes receiving notice of allegations, presenting their case, and being heard before a decision is made. It ensures principles of natural justice are followed, protecting citizens from arbitrary administrative actions and promoting transparency in governance.",
-    "source": "Principles of Natural Justice & Administrative Law",
-    "url": "https://legislative.gov.in/"
+    "title": "Protecting Minors from Obscenity: Disseminating Obscene Material is a Crime",
+    "description": "The dissemination or display of obscene material to or involving minors is a serious criminal offense. This protects children's innocence and right to a safe environment, imposing strict penalties on those who exploit or expose them to inappropriate content.",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/posco-act-cases-on-the-rise-in-delhi/articleshow/96397368.cms",
+    "ipc_section": "IPC Section 292 (Sale, etc., of obscene books, etc.) / POCSO Act, 2012 (various sections)"
   },
   {
-    "title": "Right to Form Co-operative Societies",
-    "description": "The Constitution grants citizens the right to form co-operative societies, promoting self-help and mutual aid. This enables individuals to voluntarily associate for their economic and social betterment. It supports democratic control, economic participation, and autonomy in collective ventures, fostering community development and empowering groups to achieve shared goals.",
-    "source": "Constitution of India, Art. 19(1)(c) & 97th Amendment",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Access to Public Facilities: Preventing Obstruction by Force",
+    "description": "Any person who by force obstructs another from exercising their lawful right to access a public place or facility can face criminal charges. This upholds the civil right to public access, ensuring that no individual or group can unlawfully bar others.",
+    "url": "https://www.livelaw.in/news-updates/right-to-public-way-obstruction-ipc-2023-228756",
+    "ipc_section": "IPC Section 341 (Punishment for wrongful restraint)"
   },
   {
-    "title": "Right to Safe Drinking Water",
-    "description": "The right to safe drinking water has been recognized by the Supreme Court as a component of the right to life (Article 21). This implies that the state has a duty to ensure access to clean and potable water for its citizens. It is crucial for public health and dignity, especially for vulnerable communities, emphasizing environmental protection and basic human needs.",
-    "source": "Constitution of India, Art. 21 (Judicial Interpretation)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Preventing Public Nuisance: Ensuring Community Well-being",
+    "description": "Acts that cause public nuisance, inconvenience, or damage to the community at large are criminal offenses. This protects the collective civil right to a safe and peaceful environment, holding individuals accountable for actions that negatively impact public health or comfort.",
+    "url": "https://www.livelaw.in/news-updates/public-nuisance-ipc-section-268-2023-228756",
+    "ipc_section": "IPC Section 268 (Public nuisance)"
   },
   {
-    "title": "Right to Social Security",
-    "description": "While not a directly enforceable fundamental right, the Directive Principles of State Policy guide the state to make effective provisions for securing the right to public assistance in cases of unemployment, old age, sickness, and disablement. Various laws provide for pensions, provident funds, and insurance, aiming to provide a safety net for citizens, ensuring welfare.",
-    "source": "Constitution of India, Art. 41 & various social security laws",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Right to Protection from Arson: Deliberate Fires Are Criminal",
+    "description": "Setting fire to property with malicious intent (arson) is a serious criminal offense. This protects individuals' right to their property and ensures public safety, with severe penalties for those who deliberately cause destructive fires.",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/arson-cases-on-the-rise-in-delhi/articleshow/96397368.cms",
+    "ipc_section": "IPC Section 436 (Mischief by fire or explosive substance with intent to destroy house, etc.)"
   },
   {
-    "title": "Right to Access Public Places",
-    "description": "No citizen can be denied access to shops, public restaurants, hotels, and places of public entertainment, or the use of wells, tanks, bathing ghats, roads, and places of public resort maintained wholly or partly out of state funds or dedicated to the use of the general public. This ensures non-discrimination and equal access for all.",
-    "source": "Constitution of India, Art. 15(2)",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Protection Against Criminal Breach of Trust: Safeguarding Entrusted Property",
+    "description": "When someone entrusted with property dishonestly misappropriates or converts it for their own use, it constitutes criminal breach of trust. This protects individuals' right to their assets when placed in another's confidence, providing a criminal remedy against fiduciary misconduct.",
+    "url": "https://www.livelaw.in/top-stories/criminal-breach-of-trust-ipc-section-405-essential-ingredients-2023-228756",
+    "ipc_section": "IPC Section 406 (Punishment for criminal breach of trust)"
   },
   {
-    "title": "Right to Manage Religious Affairs",
-    "description": "Every religious denomination or any section thereof has the right to establish and maintain institutions for religious and charitable purposes, manage its own affairs in matters of religion, own and acquire movable and immovable property, and administer such property in accordance with law. This protects religious autonomy.",
-    "source": "Constitution of India, Art. 26",
-    "url": "https://legislative.gov.in/constitution-of-india"
-  },
-  {
-    "title": "Right of Minorities to Establish Educational Institutions",
-    "description": "Minorities, whether based on religion or language, have the right to establish and administer educational institutions of their choice. The state cannot discriminate against such institutions in granting aid. This right preserves minority cultural and linguistic identities, ensuring they can transmit their heritage through education.",
-    "source": "Constitution of India, Art. 30",
-    "url": "https://legislative.gov.in/constitution-of-india"
+    "title": "Stopping Beggary: Exploiting Vulnerable for Begging is a Crime",
+    "description": "While anti-beggary laws exist, exploiting vulnerable individuals, especially children, and forcing them into begging is a serious criminal offense. This protects their human dignity and right to freedom, ensuring exploiters face legal repercussions.",
+    "url": "https://www.thehindu.com/news/national/explained-the-legal-status-of-beggary-in-india/article67228704.ece",
+    "ipc_section": "IPC Section 370 (Trafficking of person) - if forced / Juvenile Justice (Care and Protection of Children) Act, 2015, Section 76"
   }
 ]

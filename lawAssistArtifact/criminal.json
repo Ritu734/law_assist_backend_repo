@@ -1,344 +1,356 @@
 [
   {
-    "title": "Your Right to Know: Grounds for Arrest",
-    "description": "If you are arrested in India, the police must immediately inform you about the exact reasons for your arrest. This fundamental right ensures transparency and prevents arbitrary detentions. It allows you to understand the charges and prepare your defense effectively, including seeking legal counsel. Not being informed of the grounds could make your detention unlawful, empowering you to challenge it.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 50(1) & The Constitution of India - Article 22(1)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Your Right to Self-Defense: Protecting Yourself and Your Property",
+    "description": "In India, you have a legal right to defend your body and property against an aggressor, even using force up to causing death in extreme circumstances. This right ensures that individuals are not helpless when faced with imminent danger, provided the force used is proportionate and necessary for self-preservation. It's a fundamental safeguard against crime.",
+    "url": "https://www.livelaw.in/tags/right-to-private-defence",
+    "ipc_section": "IPC Sections 96-106"
   },
   {
-    "title": "Access to Justice: Right to Consult a Lawyer",
-    "description": "Upon arrest, every person has a right to consult and be defended by a legal practitioner of their choice. This right is immediate and extends throughout the detention period. It ensures that you receive proper legal advice from the moment of arrest, protecting you from self-incrimination or unfair treatment. Police cannot prevent you from meeting your lawyer.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 50(3) & The Constitution of India - Article 22(1)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Protection Against Wrongful Confinement: You Can't Be Held Illegally",
+    "description": "Indian law protects you from being unlawfully detained or held against your will. If someone restricts your movement or keeps you confined without legal justification, it's a punishable offense. This ensures personal liberty, allowing individuals to move freely unless lawfully arrested or imprisoned by competent authority, safeguarding fundamental rights.",
+    "url": "https://indianexpress.com/article/explained/what-are-the-provisions-in-ipc-crpc-on-wrongful-confinement-and-arrest-8032508/",
+    "ipc_section": "IPC Section 342"
   },
   {
-    "title": "24-Hour Rule: Production Before Magistrate",
-    "description": "Anyone arrested and detained without a warrant must be produced before the nearest Magistrate within 24 hours of arrest, excluding travel time. This crucial safeguard prevents illegal and prolonged police custody, ensuring judicial scrutiny over the arrest. If the police fail to do so, the detention becomes unlawful, and you can be released.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 57 & The Constitution of India - Article 22(2)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Legal Shield Against Marital Cruelty: Women's Right to Safety at Home",
+    "description": "Indian law provides a specific provision to protect women from cruelty inflicted by their husbands or relatives. This includes physical or mental harassment, or demands related to dowry, which can drive a woman to suicide or cause grave injury. It empowers victims to seek justice and provides a legal recourse against domestic abuse.",
+    "url": "https://www.livelaw.in/top-stories/section-498a-ipc-cruelty-against-women-husband-relatives-supreme-court-live-law-236582",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Right to Silence: Protection Against Self-Incrimination",
-    "description": "No person accused of any offence shall be compelled to be a witness against themselves. This means you have the right to remain silent during police interrogation and cannot be forced to give statements that might incriminate you. Any confession obtained through coercion or force is inadmissible in court, safeguarding your fundamental rights during investigation.",
-    "source": "The Constitution of India - Article 20(3)",
-    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+    "title": "Your Right to be Safe from Stalking: Legal Protection for Personal Space",
+    "description": "Indian law criminalises stalking, protecting individuals, especially women, from persistent, unwanted attention. If someone repeatedly follows you, contacts you, or attempts to foster personal interaction despite clear indications of disinterest, they can face legal action. This ensures personal safety and privacy in the digital age, combating harassment effectively.",
+    "url": "https://timesofindia.indiatimes.com/india/stalking-an-offence-how-legal-provisions-protect-victims/articleshow/96309852.cms",
+    "ipc_section": "IPC Section 354D"
   },
   {
-    "title": "No Double Jeopardy: Protection Against Repeated Punishment",
-    "description": "No person shall be prosecuted and punished for the same offence more than once. This principle, known as 'double jeopardy,' means if you have been tried and acquitted or convicted for a specific crime, you cannot be tried again for the exact same offence based on the same facts. It provides finality to legal proceedings and prevents harassment.",
-    "source": "The Constitution of India - Article 20(2)",
-    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+    "title": "Protection from Voyeurism: Your Privacy is Sacred",
+    "description": "Voyeurism, the act of observing or capturing the image of a person engaging in a private act without their consent, is a punishable offense in India. This law safeguards an individual's right to privacy, ensuring that intimate moments or acts are not exploited or shared without permission, thus protecting personal dignity and autonomy.",
+    "url": "https://www.livelaw.in/columns/voyeurism-privacy-image-sexual-offence-consent-222384",
+    "ipc_section": "IPC Section 354C"
   },
   {
-    "title": "Ex-Post Facto Laws: No Punishment for Past Actions",
-    "description": "No person shall be convicted of any offence except for violation of a law in force at the time of the commission of the act charged as an offence. This means you cannot be punished for an act that was not illegal when you committed it, nor can you be subjected to a penalty greater than what was prescribed at that time. It ensures fairness and predictability in law.",
-    "source": "The Constitution of India - Article 20(1)",
-    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+    "title": "Right Against Outraging Modesty: Dignity of Women Protected",
+    "description": "Any act, gesture, or word intended to insult or outrage the modesty of a woman is a criminal offense in India. This law aims to protect the dignity and honor of women, ensuring they are free from harassment and disrespect in public and private spaces. It's a crucial provision for gender equality and safety.",
+    "url": "https://www.barandbench.com/news/madras-high-court-cops-cannot-register-cases-women-outraging-modesty-women",
+    "ipc_section": "IPC Section 354"
   },
   {
-    "title": "Free Legal Aid: A Right for the Vulnerable",
-    "description": "If you cannot afford a lawyer, the state must provide free legal aid. This right is available to those who are poor or belong to certain vulnerable groups, ensuring that economic or social disadvantages do not prevent access to justice. It's a fundamental aspect of a fair trial, guaranteeing equal opportunities for defense.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 304 & The Constitution of India - Article 39A",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Justice for Acid Attack Survivors: Stringent Laws and Compensation",
+    "description": "India has specific, stringent laws against acid attacks, recognizing them as heinous crimes. Perpetrators face severe punishment, and victims are entitled to compensation and rehabilitation. This legal framework reflects society's commitment to combat this horrific violence, ensuring justice and support for survivors while deterring such brutal acts.",
+    "url": "https://www.hindustantimes.com/india-news/acid-attacks-delhi-hc-calls-for-strict-implementation-of-rules-for-sale-of-corrosives/story-V8W8hR9305PjGj8Q33bYKO.html",
+    "ipc_section": "IPC Sections 326A, 326B"
   },
   {
-    "title": "Women's Rights During Arrest",
-    "description": "A woman can only be arrested by a female police officer, and ideally, only between sunrise and sunset, except in exceptional circumstances with prior permission from a Judicial Magistrate. This ensures dignity and prevents harassment during arrest. Furthermore, a woman accused of an offense punishable with less than seven years' imprisonment should not be arrested solely because it's a cognizable offence.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 46(4)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Dowry Death is a Crime: Protecting Women from Marital Extortion",
+    "description": "Indian law explicitly criminalises 'dowry death,' where a woman dies due to burns or bodily injuries, or not under normal circumstances, within seven years of marriage, and was subjected to cruelty for dowry demands. This strong provision aims to protect women from lethal exploitation, ensuring accountability for those who seek dowry and commit violence.",
+    "url": "https://www.livelaw.in/columns/dowry-death-section-304b-ipc-presumption-of-guilt-burden-of-proof-222728",
+    "ipc_section": "IPC Section 304B"
   },
   {
-    "title": "Medical Examination of the Accused",
-    "description": "When there are reasonable grounds to believe that a medical examination will provide evidence, a police officer not below the rank of sub-inspector can request a registered medical practitioner to examine the arrested person. This includes cases of alleged rape. The accused can also request a medical examination to prove their innocence, ensuring transparency and proper evidence collection.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 53 & 53A",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Your Right to Reputation: Protection from Defamation",
+    "description": "Indian law safeguards your reputation against false and damaging statements. Defamation occurs when someone makes or publishes assertions that harm your image, without justification. While freedom of speech is paramount, this right ensures it doesn't infringe upon an individual's honor, providing a legal remedy against baseless accusations and slander.",
+    "url": "https://www.thehindu.com/news/national/article67484556.ece",
+    "ipc_section": "IPC Section 499"
   },
   {
-    "title": "Inform a Friend or Relative About Arrest",
-    "description": "Every person arrested has the right to have one relative, friend, or other person known to them informed of their arrest and the place where they are being held. The police officer making the arrest must inform the arrested person of this right immediately. This ensures the well-being of the arrested person and prevents secret detentions.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 50A",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Safety from Threats: Your Right Against Criminal Intimidation",
+    "description": "Criminal intimidation, which involves threatening someone with injury to their person, reputation, or property to cause alarm or compel them into unlawful acts, is an offense. This law ensures that individuals can live without fear of coercion, providing legal protection against those who use threats to manipulate or harm others.",
+    "url": "https://www.business-standard.com/india-news/gangster-s-threats-to-lawyer-cause-concern-in-supreme-court-123101800262_1.html",
+    "ipc_section": "IPC Section 503"
   },
   {
-    "title": "Automatic Bail for Bailable Offenses",
-    "description": "If you are arrested for a 'bailable offence' (less serious crimes listed in the CrPC as bailable), you have an automatic right to bail. You must be released on bail, either with or without sureties, when you are prepared to furnish security. The police officer or the court has no discretion to refuse bail in such cases, ensuring immediate release.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 436",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Protection from Physical Harm: Your Right Against Hurt and Assault",
+    "description": "Indian law makes it an offense to voluntarily cause 'hurt' (any bodily pain, disease, or infirmity) or to commit 'assault' (use of criminal force without consent). This protects individuals from physical violence and ensures that any unconsented physical contact or injury can lead to legal action, upholding personal safety and bodily integrity.",
+    "url": "https://www.livelaw.in/top-stories/voluntarily-causing-hurt-ipc-section-323-dispute-high-court-242314",
+    "ipc_section": "IPC Sections 323, 352"
   },
   {
-    "title": "Anticipatory Bail: Pre-Arrest Protection",
-    "description": "If you apprehend arrest for a non-bailable offence, you can apply to the High Court or Sessions Court for 'anticipatory bail'. If granted, you will be released on bail even before arrest. This provision protects individuals from false accusations or harassment, allowing them to participate in the investigation without being immediately taken into custody.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 438",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Justice for Negligent Death: Holding Accountable for Carelessness",
+    "description": "When a person's death is caused by the rash or negligent act of another, without criminal intent, Indian law provides for prosecution. This ensures that individuals exercising professions or driving vehicles maintain a standard of care, holding them accountable for fatalities resulting from their carelessness, thus providing a legal remedy to victims' families.",
+    "url": "https://www.livelaw.in/top-stories/ipc-304a-causing-death-by-negligence-medical-negligence-242867",
+    "ipc_section": "IPC Section 304A"
   },
   {
-    "title": "Regular Bail: Post-Arrest Release",
-    "description": "After an arrest for a non-bailable offence, you can apply for 'regular bail' to the court. Unlike bailable offences, granting regular bail is at the court's discretion, considering factors like the nature and gravity of the offence, risk of fleeing, or tampering with evidence. The court ensures your presence for trial while safeguarding your liberty.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 437 & 439",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Severe Injuries, Severe Penalties: Your Right Against Grievous Hurt",
+    "description": "Indian law distinguishes 'grievous hurt' (severe injuries like emasculation, permanent privation of sight/hearing, fractures, or endangerment of life) from ordinary hurt, prescribing harsher penalties. This specific provision protects individuals from extreme physical violence, ensuring that those who inflict life-altering injuries face more severe legal consequences, upholding bodily autonomy.",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-acquits-accused-section-326-ipc-grievous-hurt-235882",
+    "ipc_section": "IPC Section 325"
   },
   {
-    "title": "Confession to Police: Inadmissible in Court",
-    "description": "A confession made by an accused person to a police officer cannot be used as evidence against them in court. This rule is a vital safeguard against police coercion and torture to extract confessions. While certain exceptions exist (like discovery of facts), the general principle protects individuals from being convicted solely on police statements.",
-    "source": "The Indian Evidence Act, 1872 - Section 25",
-    "url": "https://legislative.gov.in/sites/default/files/A1872-01.pdf"
+    "title": "Your Property is Protected: The Right Against Theft",
+    "description": "Indian law strictly prohibits theft, defined as dishonestly taking any movable property out of another's possession without consent. This fundamental right ensures that individuals can possess their belongings without fear of unlawful appropriation. It forms the bedrock of property rights, guaranteeing legal recourse for victims and deterring property crime.",
+    "url": "https://www.thehindubusinessline.com/news/national/theft-charge-against-former-bhubaneswar-mayor-ananta-narayan-jena-dropped-in-court/article67451475.ece",
+    "ipc_section": "IPC Section 379"
   },
   {
-    "title": "Rights During Police Interrogation",
-    "description": "During interrogation, you have the right to remain silent and are not obligated to answer every question. You cannot be subjected to torture, cruel, or inhuman treatment. You also have the right to have your lawyer present during interrogation, although not necessarily within earshot, ensuring your rights are protected throughout the questioning process.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 161 & The Constitution of India - Article 20(3)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Protection from Robbery: When Theft Becomes Violent",
+    "description": "Robbery, a more serious form of theft, involves either causing or attempting to cause death, hurt, or wrongful restraint during the act of stealing. Indian law provides severe penalties for robbery, ensuring robust protection for individuals against both property loss and personal violence, deterring aggressive criminal acts and safeguarding public safety.",
+    "url": "https://www.livelaw.in/columns/ingredients-of-robbery-section-390-ipc-theft-extortion-240161",
+    "ipc_section": "IPC Section 392"
   },
   {
-    "title": "Right to a Fair Trial",
-    "description": "Every person accused of a crime has the right to a fair trial, which includes being heard by an impartial court, having adequate time and facilities for preparing a defence, examining witnesses, and being tried without undue delay. This fundamental right ensures justice is served fairly, protecting individuals from arbitrary and biased legal proceedings.",
-    "source": "The Constitution of India - Article 21 & The Code of Criminal Procedure, 1973 (CrPC)",
-    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+    "title": "Protection from Dacoity: Group Robbery Has Harsher Laws",
+    "description": "Dacoity, defined as robbery committed by five or more persons, attracts significantly harsher penalties under Indian law. This provision aims to deter organized and collective acts of violent property crime, recognizing the increased threat and fear posed by larger groups. It underscores the right to security from syndicated criminal activity.",
+    "url": "https://www.barandbench.com/news/supreme-court-grants-bail-dacoity-case-where-no-recovery-was-made-from-accused",
+    "ipc_section": "IPC Section 395"
   },
   {
-    "title": "Presumption of Innocence: Guilty Until Proven",
-    "description": "In the Indian legal system, an accused person is presumed innocent until proven guilty beyond a reasonable doubt. The burden of proof lies entirely on the prosecution to establish guilt. This fundamental principle ensures that no one is wrongly convicted and underscores the importance of a robust defense and credible evidence in securing a conviction.",
-    "source": "The Indian Evidence Act, 1872 - Section 101 & General Principles of Criminal Jurisprudence",
-    "url": "https://legislative.gov.in/sites/default/files/A1872-01.pdf"
+    "title": "Safeguarding Your Trust: Protection from Criminal Breach of Trust",
+    "description": "If you entrust someone with property, and they dishonestly convert it for their own use or dispose of it in violation of an agreement, it constitutes criminal breach of trust. This law protects individuals' assets and investments, ensuring that fiduciaries and those in positions of trust are held accountable for their misuse of entrusted property.",
+    "url": "https://www.livelaw.in/top-stories/no-criminal-breach-of-trust-if-there-is-mere-failure-to-pay-money-due-in-terms-of-contract-calcutta-high-court-240974",
+    "ipc_section": "IPC Section 406"
   },
   {
-    "title": "Victim's Right to FIR Copy",
-    "description": "Any person can obtain a copy of the First Information Report (FIR) free of charge from the police station where it was registered. This right ensures transparency and allows victims or their representatives to know the details of the complaint, aiding them in understanding the investigation process and participating effectively in the legal proceedings.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 154(2)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Your Right Against Deception: Protection from Cheating",
+    "description": "Cheating, defined as dishonestly inducing a person to deliver property or to consent to retention of property, or to do/omit anything they wouldn't otherwise, causing harm, is an offense. This law protects individuals from fraudulent practices and dishonest dealings, ensuring that trust in transactions and agreements is upheld and deception is penalized.",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/court-frames-cheating-charges-against-ex-air-force-officer/articleshow/104523675.cms",
+    "ipc_section": "IPC Section 420"
   },
   {
-    "title": "Right to Copies of Documents",
-    "description": "Before the start of a trial, the accused has the right to receive copies of the police report, FIR, statements of witnesses recorded by the police, and other relevant documents. This ensures the accused has full knowledge of the evidence against them, enabling them to prepare their defense effectively and ensure a fair trial process.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 207",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Right to Your Property's Integrity: Protection from Mischief",
+    "description": "Mischief, involving intent to cause wrongful loss or damage to public or private property, is a crime under Indian law. This provision protects property owners from deliberate destruction or damage to their assets, ensuring that individuals are held accountable for acts that diminish the value or utility of another's property, upholding civil order.",
+    "url": "https://www.livelaw.in/top-stories/kerala-high-court-section-427-ipc-private-property-criminal-mischief-trespass-239463",
+    "ipc_section": "IPC Section 426"
   },
   {
-    "title": "Right to Speedy Trial",
-    "description": "While not explicitly stated in one section, the right to a speedy trial is a fundamental aspect of the Right to Life and Personal Liberty. Undue delay in trial can violate an accused person's rights. Courts often intervene to ensure trials are concluded within a reasonable timeframe, preventing prolonged incarceration of undertrials and ensuring timely justice.",
-    "source": "The Constitution of India - Article 21 & Supreme Court Judgments (e.g., Hussainara Khatoon v. Home Secretary)",
-    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+    "title": "Safety at Home: Protection from House-Trespass and Burglary",
+    "description": "Indian law provides robust protection against house-trespass and 'lurking house-trespass by night' (burglary). This ensures the sanctity and security of one's home, making it illegal for anyone to enter or remain in a property without authorization, especially with criminal intent or under the cover of darkness, safeguarding domestic peace.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-ludicrous-to-convict-for-house-trespass-if-theft-articles-were-not-found-on-accused-222416",
+    "ipc_section": "IPC Sections 442, 445"
   },
   {
-    "title": "Protection from Torture and Ill-Treatment",
-    "description": "No person, whether arrested or in custody, can be subjected to torture, cruel, inhuman, or degrading treatment. This right is derived from the fundamental right to life and personal liberty. Any evidence obtained through torture is inadmissible, and perpetrators can face legal action. This safeguards human dignity even during legal proceedings.",
-    "source": "The Constitution of India - Article 21 & The Indian Penal Code, 1860 (IPC) - Section 330 & 331",
-    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+    "title": "Right to Authentic Documents: Protection from Forgery",
+    "description": "Forgery, the act of making a false document or electronic record with intent to cause damage or injury, or to commit fraud, is a serious offense. This law protects the integrity of documents, ensuring that legal, financial, and personal records are authentic and reliable, thereby preventing deception and safeguarding legal certainty in transactions.",
+    "url": "https://timesofindia.indiatun.es/city/bengaluru/court-frames-charges-against-4-ex-officials-for-forgery/articleshow/104443834.cms",
+    "ipc_section": "IPC Sections 463-468"
   },
   {
-    "title": "Rights of Juvenile Accused",
-    "description": "A child in conflict with the law (below 18 years) has distinct rights under the Juvenile Justice (Care and Protection of Children) Act. They cannot be held in adult prisons, have a right to legal aid, and their identity must be protected. The focus is on rehabilitation rather than punishment, ensuring a child-friendly justice system.",
-    "source": "The Juvenile Justice (Care and Protection of Children) Act, 2015",
-    "url": "https://legislative.gov.in/sites/default/files/A2015-02.pdf"
+    "title": "Combating Fake Currency: Protection from Counterfeiting",
+    "description": "Indian law imposes severe penalties for counterfeiting currency notes or bank notes. This protects the national economy and public trust in legal tender. It ensures that individuals are safeguarded from financial fraud caused by fake currency, maintaining the integrity of the monetary system and punishing those who attempt to destabilise it.",
+    "url": "https://www.livelaw.in/top-stories/bombay-high-court-counterfeit-currency-possession-absence-of-knowledge-section-489c-ipc-226879",
+    "ipc_section": "IPC Sections 489A-489E"
   },
   {
-    "title": "Rights of Persons with Disabilities",
-    "description": "Persons with disabilities involved in criminal cases have specific rights, including accessible courtrooms, reasonable accommodations, and the provision of support persons like interpreters for sign language or guides for the visually impaired. The justice system must ensure their effective participation and prevent discrimination, upholding their dignity and equality.",
-    "source": "The Rights of Persons with Disabilities Act, 2016 (RPwD Act) - Section 12",
-    "url": "https://legislative.gov.in/sites/default/files/A2016-49.pdf"
+    "title": "Right to Public Peace: Protection from Public Nuisance",
+    "description": "Public nuisance, defined as an act that causes common injury, danger, or annoyance to the public or to people in general, is an offense. This law ensures communal harmony and environmental quality, allowing individuals to live without undue disturbance or health risks caused by others' actions, and upholding collective well-being.",
+    "url": "https://www.livelaw.in/news-updates/kerala-high-court-public-nuisance-section-268-ipc-criminal-proceeding-noise-pollution-238478",
+    "ipc_section": "IPC Section 268"
   },
   {
-    "title": "Quashing of FIR: Challenging False Cases",
-    "description": "If an FIR (First Information Report) is lodged against you that is frivolous, malicious, or lacks any legal basis, you have the right to approach the High Court to 'quash' (cancel) it. This power is exercised by the High Court to prevent abuse of the legal process and ensure that innocent individuals are not subjected to unnecessary prosecution.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 482",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Right to Peaceful Assembly: Protection from Unlawful Gathering",
+    "description": "While freedom of assembly is a right, Indian law makes 'unlawful assembly' (five or more persons gathered with a common illegal object) a criminal offense. This protects public order and safety, ensuring that gatherings do not turn into instruments of crime or violence, striking a balance between freedom of assembly and collective security.",
+    "url": "https://www.livelaw.in/news-updates/delhi-riots-unlawful-assembly-common-object-section-149-ipc-section-143-ipc-230325",
+    "ipc_section": "IPC Section 141"
   },
   {
-    "title": "Compounding of Offences: Settling Out of Court",
-    "description": "For certain less serious offences, specified in the law as 'compoundable offences', the victim or aggrieved party can agree to drop the charges against the accused, usually in exchange for compensation or an apology. This allows for amicable settlement and saves court time. Once compounded, the accused is acquitted, closing the case.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 320",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Protection from Rioting: Violence in Public is Illegal",
+    "description": "Rioting, occurring when an unlawful assembly uses force or violence, is a serious offense under Indian law. This ensures public peace and safety, providing legal recourse against groups that engage in violent disturbances. It protects individuals and property from mob fury, upholding law and order in society.",
+    "url": "https://www.thehindu.com/news/national/other-states/seven-get-life-imprisonment-for-rioting-murder-in-2015-kolhapur-incident/article67451458.ece",
+    "ipc_section": "IPC Section 147"
   },
   {
-    "title": "Plea Bargaining: Negotiating a Lighter Sentence",
-    "description": "In certain cases, an accused person can opt for 'plea bargaining', where they admit guilt to a lesser charge in exchange for a lighter sentence. This can result in a quicker resolution of the case, reduced legal costs, and a less severe punishment. It is a voluntary process that requires the consent of both the accused and the victim.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Chapter XXIA (Sections 265A to 265L)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Harmony and Coexistence: Protection from Promoting Enmity",
+    "description": "Indian law makes it a crime to promote enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., or to commit acts prejudicial to maintenance of harmony. This aims to foster national integration and prevent social discord, protecting individuals from hate speech and incitement to violence.",
+    "url": "https://www.livelaw.in/top-stories/section-153a-ipc-promoting-enmity-between-different-groups-live-law-236585",
+    "ipc_section": "IPC Section 153A"
   },
   {
-    "title": "Rights During Search and Seizure",
-    "description": "When police conduct a search, they must do so in the presence of two independent and respectable witnesses from the locality. A list of all seized items must be prepared and a copy given to the person from whose premises the items were seized. This ensures transparency and prevents planting of evidence or false allegations.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 100",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Right to a Clean Environment: Protection from Obscene Material",
+    "description": "Indian law prohibits the sale, distribution, or public exhibition of obscene books, pamphlets, drawings, or figures. This provision aims to protect public morality and sensibility, especially concerning children, ensuring a cleaner social environment free from explicit content that can corrupt minds or offend public decency.",
+    "url": "https://www.livelaw.in/tags/obscenity",
+    "ipc_section": "IPC Section 292"
   },
   {
-    "title": "No Arrest Without Warrant for Non-Cognizable Offence",
-    "description": "For 'non-cognizable offences' (less serious crimes where police cannot arrest without a warrant), a police officer cannot arrest you without a warrant issued by a Magistrate. This is a crucial protection against arbitrary arrest for minor infractions, ensuring that judicial oversight is required before your liberty is curtailed.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 41",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Right to Religious Freedom: Protection from Offenses to Beliefs",
+    "description": "Indian law safeguards religious feelings by criminalizing acts intended to outrage the religious feelings of any class by insulting its religion or religious beliefs. This provision promotes communal harmony and mutual respect, ensuring that individuals' faiths are not intentionally disrespected or denigrated, protecting the secular fabric of the nation.",
+    "url": "https://www.livelaw.in/tags/section-295a-ipc",
+    "ipc_section": "IPC Section 295A"
   },
   {
-    "title": "FIR Registration for Cognizable Offences",
-    "description": "If information relating to a 'cognizable offence' (serious crimes where police can arrest without a warrant) is given orally or in writing to an officer-in-charge of a police station, they must record it as a First Information Report (FIR). This is a legal duty, and refusal to register an FIR can lead to legal action against the officer.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 154(1)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Defense of Mistake of Fact: Not Guilty if You Didn't Know",
+    "description": "Indian law allows a defense if an act is done under a 'mistake of fact' (not a mistake of law) and the person genuinely believes they are justified by law. This principle ensures that individuals are only held accountable for actions where there was criminal intent, acknowledging that innocent errors stemming from factual misunderstandings should not be punished.",
+    "url": "https://www.barandbench.com/columns/mistake-of-fact-and-the-ipc-a-relook-at-section-76",
+    "ipc_section": "IPC Sections 76, 79"
   },
   {
-    "title": "Magistrate's Power to Order Investigation",
-    "description": "If police refuse to register an FIR for a cognizable offence, or if you are dissatisfied with an investigation, you have the right to approach a Magistrate. The Magistrate can then order the police to investigate the matter. This provides a judicial recourse for citizens when police fail to perform their duties in registering or investigating crimes.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 156(3)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Child's Innocence: Minors are Protected from Criminal Liability",
+    "description": "Indian law grants special protection to children, exempting them from criminal liability based on age. A child under seven years old cannot commit an offense, and a child between seven and twelve is not liable if they haven't attained sufficient maturity to understand the nature and consequences of their act. This ensures justice for minors.",
+    "url": "https://www.livelaw.in/columns/doli-incapax-section-82-ipc-juvenile-justice-act-229278",
+    "ipc_section": "IPC Sections 82, 83"
   },
   {
-    "title": "Discharge of Accused Before Trial",
-    "description": "If, after considering the police report and other documents, the court finds that there are insufficient grounds to proceed against the accused, or that the charge is groundless, the accused can be 'discharged' even before the trial formally begins. This prevents unnecessary and prolonged prosecution in cases lacking prima facie evidence.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 239 & 245",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Defense of Insanity: Not Accountable for Unsound Mind",
+    "description": "Under Indian law, a person is not criminally liable if, at the time of the act, they were suffering from an unsoundness of mind which rendered them incapable of knowing the nature of the act, or that it was wrong or contrary to law. This ensures that only those with criminal intent are punished, recognizing mental incapacity as a defense.",
+    "url": "https://www.livelaw.in/top-stories/insanity-defence-criminal-liability-murder-punishment-237492",
+    "ipc_section": "IPC Section 84"
   },
   {
-    "title": "Right to Know the Charges Framed",
-    "description": "Before the trial proceeds, the court must frame specific charges against the accused. These charges must clearly state the offence committed and the specific legal provisions violated. The accused has the right to understand these charges fully, which is essential for preparing an effective defence and ensures a fair and transparent trial.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 228 & 240",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Involuntary Intoxication: When You're Not in Control",
+    "description": "Indian law provides a limited defense for acts committed under involuntary intoxication. If a person is made intoxicated without their knowledge or against their will, and is thus rendered incapable of knowing the nature of their act, or that it was wrong, they may be exempted from criminal liability. This accounts for lack of criminal intent.",
+    "url": "https://www.livelaw.in/tags/section-85-ipc",
+    "ipc_section": "IPC Section 85"
   },
   {
-    "title": "Right to Cross-Examine Witnesses",
-    "description": "In a criminal trial, the accused or their lawyer has the right to cross-examine prosecution witnesses. This means questioning them to test the veracity of their statements and expose any inconsistencies or biases. This right is fundamental to a fair trial, allowing the defense to challenge the evidence presented against the accused.",
-    "source": "The Indian Evidence Act, 1872 - Section 137",
-    "url": "https://legislative.gov.in/sites/default/files/A1872-01.pdf"
+    "title": "Defense of Compulsion: Acts Under Threat are Different",
+    "description": "An act done under threat of instant death, where the person committing it reasonably fears death if they refuse, is generally not a crime, provided it's not murder or a state offense punishable with death. This defense recognizes situations where individuals are compelled to act under extreme duress, lacking true criminal intent.",
+    "url": "https://www.livelaw.in/tags/section-94-ipc",
+    "ipc_section": "IPC Section 94"
   },
   {
-    "title": "Right to Appeal Against Conviction",
-    "description": "If convicted by a lower court, the accused has the right to appeal the conviction to a higher court. This allows for judicial review of the verdict and sentence, ensuring that no miscarriage of justice occurs. Different types of appeals are available depending on the original court and the nature of the offence.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 374",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Minor Harms, No Crime: When Actions Are Too Slight to Punish",
+    "description": "Indian law recognizes that some acts cause such slight harm that no person of ordinary sense and temper would complain of them. Such acts are not considered offenses. This pragmatic provision prevents the criminal justice system from being burdened by trivial matters, focusing resources on significant wrongdoings and promoting common sense justice.",
+    "url": "https://www.livelaw.in/tags/section-95-ipc",
+    "ipc_section": "IPC Section 95"
   },
   {
-    "title": "Victim's Right to Appeal Against Acquittal",
-    "description": "While traditionally only the state could appeal an acquittal, now a victim also has the right to appeal an order of acquittal, or a conviction for a lesser offence, or inadequacy of compensation. This empowers victims to challenge court decisions they believe are unjust, ensuring their voice is heard in the criminal justice process.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 372 (Proviso)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Immunity for Judges: Justice Dispensed in Good Faith",
+    "description": "Judges are protected under Indian law for acts done judicially in the exercise of their powers, in good faith. This immunity ensures that judges can make decisions without fear of personal criminal prosecution, upholding the independence of the judiciary and allowing them to administer justice impartially, without undue external pressure.",
+    "url": "https://www.livelaw.in/tags/judicial-immunity",
+    "ipc_section": "IPC Section 77"
   },
   {
-    "title": "Arrest by Private Person: Citizen's Power",
-    "description": "A private person can arrest anyone who, in their presence, commits a non-bailable and cognizable offence, or any proclaimed offender. The arrested person must then be handed over to a police officer without unnecessary delay. This allows citizens to act in immediate emergencies but mandates swift transfer to law enforcement.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 43",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Protection for Public Servants: Acting in Good Faith Under Law",
+    "description": "Public servants acting under the orders of a court of justice or in pursuance of the law, believing in good faith that they are legally justified, are protected from criminal liability. This ensures that government officials can perform their duties without fear of unjustified prosecution, provided their actions are legitimate and in good faith.",
+    "url": "https://www.livelaw.in/tags/public-servant-immunity",
+    "ipc_section": "IPC Section 78"
   },
   {
-    "title": "Arrest by a Magistrate: Direct Intervention",
-    "description": "Any Judicial Magistrate or Executive Magistrate can personally arrest, or order the arrest of, any person who commits an offence in their presence and within their local jurisdiction. The arrested person must then be committed to custody. This power enables Magistrates to take immediate action against offenders observed by them.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 44",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Right to Life: Protection from Abetment of Suicide",
+    "description": "Indian law criminalizes the abetment of suicide, holding accountable those who instigate, encourage, or assist another person to take their own life. This provision underscores the sanctity of life and provides a legal deterrent against emotional manipulation or coercion that can lead to tragic outcomes, offering a measure of justice for victims' families.",
+    "url": "https://www.livelaw.in/tags/abetment-to-suicide",
+    "ipc_section": "IPC Section 306"
   },
   {
-    "title": "Release on Bond After Arrest Without Warrant",
-    "description": "If a person arrested without a warrant for a non-cognizable offence is unable to furnish bail, and the police officer believes there's no need for further investigation, the person may be released on executing a bond, with or without sureties. This helps avoid unnecessary detention for minor offences, balancing liberty with investigative needs.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 59",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Protection from Criminal Conspiracy: Plotting a Crime is Illegal",
+    "description": "A criminal conspiracy, an agreement between two or more persons to commit an illegal act or a legal act by illegal means, is itself an offense. This law allows authorities to intervene before crimes are fully executed, protecting potential victims and public order by penalizing the very act of plotting criminal activity, deterring organized crime.",
+    "url": "https://www.livelaw.in/top-stories/criminal-conspiracy-ingredients-section-120b-ipc-235824",
+    "ipc_section": "IPC Section 120A"
   },
   {
-    "title": "Rights of Mentally Ill Persons in Criminal Justice",
-    "description": "The law provides specific safeguards for persons with mental illness involved in criminal cases. This includes mandatory psychiatric evaluation, provision for treatment instead of imprisonment, and the right to legal aid. The focus is on their well-being and ensuring that their mental health condition is appropriately addressed throughout the legal process.",
-    "source": "The Mental Healthcare Act, 2017 (MHA) - Section 103",
-    "url": "https://legislative.gov.in/sites/default/files/A2017-10.pdf"
+    "title": "Integrity of Justice: Protection from Giving False Evidence",
+    "description": "Indian law makes it a crime to give or fabricate false evidence in a judicial proceeding, or in any case where such evidence might be used in a judicial proceeding. This ensures the integrity of the justice system, protecting individuals from wrongful convictions or acquittals based on perjury, upholding the principle of truth in legal processes.",
+    "url": "https://www.livelaw.in/tags/false-evidence",
+    "ipc_section": "IPC Section 191"
   },
   {
-    "title": "Confession Recorded by Magistrate",
-    "description": "While confessions to police are inadmissible, an accused person can make a confession to a Magistrate. Before recording, the Magistrate must ensure the confession is voluntary and inform the person they are not bound to confess. If recorded correctly, such a confession can be used as evidence, providing a critical distinction from police statements.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 164",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Against Obstruction of Justice: Protection from Harbouring Offenders",
+    "description": "Harbouring an offender, defined as providing food, shelter, or any assistance to a person known to be a proclaimed offender or someone who has committed an offense, with the intent to prevent their apprehension, is a crime. This provision prevents individuals from aiding criminals, upholding the state's right to capture and prosecute offenders.",
+    "url": "https://www.livelaw.in/tags/harbouring-offender",
+    "ipc_section": "IPC Section 212"
   },
   {
-    "title": "Protection of Witnesses: Ensuring Fair Testimony",
-    "description": "Witnesses in criminal cases have a right to protection from intimidation, harassment, or harm. While a comprehensive witness protection law is still evolving, courts often pass orders to ensure their safety and allow them to depose freely. This is crucial for obtaining truthful evidence and ensuring the integrity of the judicial process.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) & Supreme Court Judgments (e.g., Mahender Chawla v. Union of India)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Accountability of Public Servants: Right Against Official Misconduct",
+    "description": "Indian law makes it an offense for a public servant to knowingly disobey any direction of law, intending to cause injury to any person. This safeguards citizens against abuse of power by officials, ensuring public servants act within legal boundaries and with due diligence, providing recourse against malicious or negligent official conduct.",
+    "url": "https://www.livelaw.in/tags/section-166-ipc",
+    "ipc_section": "IPC Section 166"
   },
   {
-    "title": "Production of Documents by Order of Court",
-    "description": "Any court can order a person to produce a document or thing that is necessary or desirable for the purpose of any investigation, inquiry, trial, or other proceeding. This power ensures that relevant evidence is brought before the court, aiding in the discovery of truth and fair adjudication of criminal matters.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 91",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Severe Punishment for Dangerous Weapons: Protection from Aggravated Hurt",
+    "description": "Voluntarily causing hurt by means of dangerous weapons or instruments (like firearms, knives, or any heated substance) carries a much harsher punishment. This ensures enhanced protection for individuals against attacks involving deadly tools, recognizing the severe threat posed and deterring the use of such weapons in committing violence.",
+    "url": "https://www.livelaw.in/tags/section-324-ipc",
+    "ipc_section": "IPC Section 324"
   },
   {
-    "title": "Dying Declaration as Evidence",
-    "description": "When a person is on the verge of death and makes a statement about the cause of their death or circumstances leading to it, this statement, known as a 'dying declaration,' can be admitted as evidence in court. This is an exception to the hearsay rule, based on the belief that a person nearing death would not lie.",
-    "source": "The Indian Evidence Act, 1872 - Section 32(1)",
-    "url": "https://legislative.gov.in/sites/default/files/A1872-01.pdf"
+    "title": "Right to Safety from Extortion: Freedom from Coercion for Property",
+    "description": "Extortion, which involves dishonestly inducing someone to deliver property or a valuable security by putting them in fear of injury, is a serious offense. This law protects individuals' property and financial security from coercive tactics, ensuring that threats are not used to unlawfully gain assets, upholding the right to peaceful possession.",
+    "url": "https://www.livelaw.in/tags/extortion",
+    "ipc_section": "IPC Section 384"
   },
   {
-    "title": "Separation of Undertrials from Convicts",
-    "description": "Undertrial prisoners, who are still awaiting trial or whose trial is ongoing, have the right to be kept separate from convicted criminals in jails. This is a crucial distinction to uphold the presumption of innocence and prevent contamination of undertrials by association with hardened criminals, promoting their eventual rehabilitation.",
-    "source": "Prison Manuals & United Nations Standard Minimum Rules for the Treatment of Prisoners (Nelson Mandela Rules)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Personal Liberty: Protection from Kidnapping and Abduction",
+    "description": "Indian law strictly penalizes kidnapping (taking a person away from lawful guardianship or out of India without consent) and abduction (compelling a person by force or deceit to go from one place to another). These provisions protect an individual's personal liberty and bodily autonomy, ensuring freedom from unlawful detention or forced movement.",
+    "url": "https://www.livelaw.in/tags/kidnapping-and-abduction",
+    "ipc_section": "IPC Sections 359-366"
   },
   {
-    "title": "Commutation and Remission of Sentences",
-    "description": "After conviction, prisoners have the right to apply for 'commutation' (reducing the severity of punishment, e.g., death to life imprisonment) or 'remission' (reducing the duration of punishment). These powers are exercised by the President, Governors, or appropriate governments based on good conduct or special circumstances, offering a chance for reform.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Sections 432 & 433 & The Constitution of India - Article 72 & 161",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Right to Lawful Property: Protection Against Receiving Stolen Property",
+    "description": "Receiving or retaining stolen property, knowing or having reason to believe it is stolen, is a criminal offense. This law aims to curb the market for stolen goods, indirectly protecting victims of theft and other property crimes. It ensures that individuals are not complicit in criminal activities by dealing in illicit gains.",
+    "url": "https://www.livelaw.in/tags/receiving-stolen-property",
+    "ipc_section": "IPC Section 411"
   },
   {
-    "title": "Habeas Corpus: Challenging Unlawful Detention",
-    "description": "The writ of 'Habeas Corpus' (Latin for 'you may have the body') is a powerful legal remedy that can be filed in the High Court or Supreme Court to challenge unlawful detention. If a person is held without legal authority or proper procedure, the court can order their production and immediate release, ensuring individual liberty.",
-    "source": "The Constitution of India - Article 32 & 226",
-    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+    "title": "Safeguarding Your Assets: Protection Against Criminal Misappropriation",
+    "description": "When someone dishonestly appropriates or converts for their own use property that they found or was delivered to them by mistake, it constitutes criminal misappropriation. This law protects property rights, ensuring that individuals cannot unlawfully retain or use property that rightfully belongs to another, even if initially acquired innocently.",
+    "url": "https://www.livelaw.in/tags/criminal-misappropriation",
+    "ipc_section": "IPC Section 403"
   },
   {
-    "title": "Rights of Accused During Remand",
-    "description": "When an accused person is in police or judicial custody (remand), they retain several rights. This includes the right to a medical examination, to meet their lawyer, to receive proper food and hygiene, and protection from torture. Periodic production before a Magistrate ensures continuous judicial oversight of their detention.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 167 & The Constitution of India - Article 21",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Protection from Dangerous Driving: Accountability for Rash Acts",
+    "description": "Driving or riding any vehicle on a public way in a manner so rash or negligent as to endanger human life, or to be likely to cause hurt or injury to any person, is a criminal offense. This law protects public safety on roads, holding irresponsible drivers accountable and deterring dangerous conduct behind the wheel.",
+    "url": "https://www.livelaw.in/tags/rash-and-negligent-driving",
+    "ipc_section": "IPC Section 279"
   },
   {
-    "title": "Women Not to Be Called to Police Station at Night",
-    "description": "A woman cannot be required to attend a police station for interrogation or examination after sunset and before sunrise. This provision is designed to protect women's dignity and safety during investigations. In exceptional circumstances, with written permission from a judicial magistrate, an exception may be made, but typically, police must respect this boundary.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 160 (Proviso)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Safe from False Imprisonment: Your Right to Freedom of Movement",
+    "description": "Wrongful restraint, which prevents a person from proceeding in any direction they have a right to go, is a criminal offense. This ensures individuals' freedom of movement, preventing any unlawful physical obstruction. It protects personal liberty, ensuring no one can be arbitrarily stopped or blocked without legal justification.",
+    "url": "https://www.livelaw.in/tags/wrongful-restraint",
+    "ipc_section": "IPC Section 341"
   },
   {
-    "title": "Police Officer's Duty to Wear Identification",
-    "description": "Every police officer, including those in plain clothes, must wear a name tag with their designation. This ensures accountability and allows citizens to identify the officer they are interacting with. It is a simple yet effective measure to prevent misconduct and ensure transparency in police actions, upholding the public's right to know who is exercising authority.",
-    "source": "Police Act, 1861 & State Police Manuals (often implemented via court directions)",
-    "url": "https://legislative.gov.in/sites/default/files/A1861-05.pdf"
+    "title": "Preventing Public Endangerment: Your Right to Safety from Poison",
+    "description": "Any act of dealing with poisonous substance so rashly or negligently as to endanger human life, or to be likely to cause hurt or injury, is a criminal offense. This law protects public health and safety by holding individuals accountable for the responsible handling of dangerous materials, preventing accidental poisonings and safeguarding well-being.",
+    "url": "https://www.livelaw.in/tags/section-284-ipc",
+    "ipc_section": "IPC Section 284"
   },
   {
-    "title": "Right to Dignity During Custody and Investigation",
-    "description": "Every person, even when arrested or in custody, retains their fundamental right to dignity. This means police and judicial authorities must treat them with respect, avoiding physical or verbal abuse, public humiliation, or inhumane conditions. This right is derived from Article 21 of the Constitution, ensuring humanity in the criminal justice process.",
-    "source": "The Constitution of India - Article 21 & Supreme Court Judgments (e.g., D.K. Basu v. State of West Bengal)",
-    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+    "title": "Sanctity of the Grave: Protection from Disturbing Burial Sites",
+    "description": "Any act of offering indignity to a human corpse or disturbing a place of sepulchre (burial site) with intent to wound the feelings of any person or knowing that it is likely to do so, is a criminal offense. This law respects religious and cultural sentiments surrounding death and burial, protecting the grieving and the deceased's dignity.",
+    "url": "https://www.livelaw.in/tags/section-297-ipc",
+    "ipc_section": "IPC Section 297"
   },
   {
-    "title": "Right to be Informed about Free Legal Aid",
-    "description": "Upon arrest, it is the duty of the police officer to inform the arrested person that they are entitled to free legal aid if they are unable to arrange for legal representation. This ensures that the right to free legal services is not merely on paper but effectively communicated to those who need it most, facilitating access to justice.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 50(2)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Protection from Animal Cruelty: Legal Recourse for Suffering Creatures",
+    "description": "While 'cruelty to animals' is primarily addressed by the Prevention of Cruelty to Animals Act, the IPC also covers 'mischief' by killing or maiming animals. This ensures basic protection for animals, making it an offense to cause harm, thereby reflecting society's value for living beings and providing a legal channel against gratuitous animal suffering.",
+    "url": "https://www.livelaw.in/tags/animal-cruelty",
+    "ipc_section": "IPC Sections 428, 429"
   },
   {
-    "title": "No Arrest for Minor Offences (7-Year Rule)",
-    "description": "For offences punishable with imprisonment up to 7 years, police should not make an arrest automatically. They must first issue a notice to the person to appear, and arrest only if necessary for reasons like preventing further offence, proper investigation, or ensuring court appearance. This reduces unnecessary arrests for less serious crimes.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 41A & 41(1)(b)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "No False Information to Police: Right to Truthful Reporting",
+    "description": "Giving false information to a public servant (like police), intending to cause them to use their lawful power to the injury or annoyance of another person, or to do something they wouldn't normally, is a crime. This ensures that law enforcement acts on credible information, preventing misuse of the system and protecting individuals from malicious false reports.",
+    "url": "https://www.livelaw.in/tags/false-information",
+    "ipc_section": "IPC Section 182"
   },
   {
-    "title": "Right to Information About Bailable/Non-Bailable Status",
-    "description": "When a police officer arrests a person without a warrant for a non-bailable offence, they must inform the person that they are entitled to be released on bail if sureties are provided. While discretionary, this informs the accused of their potential route to freedom, even for more serious charges, ensuring procedural fairness.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 50(2)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Protection from Cheating by Personation: Your Identity is Safe",
+    "description": "Cheating by personation, which involves pretending to be some other person or knowingly substituting one person for another, is a specific form of cheating with harsher penalties. This law protects individuals' identities and prevents fraudulent transactions or actions carried out by misrepresenting oneself, safeguarding personal and financial integrity.",
+    "url": "https://www.livelaw.in/tags/cheating-by-personation",
+    "ipc_section": "IPC Section 416"
   },
   {
-    "title": "Right to be Present During Trial",
-    "description": "An accused person has the right to be physically present in court during their trial, unless specifically exempted by the court for reasons like disorderly conduct or voluntarily waiving the right. Their presence allows them to hear the evidence against them, instruct their lawyer, and participate in their defense, ensuring a fair and transparent process.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 273",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Ensuring Fair Contracts: Protection from Fraudulent Deeds",
+    "description": "Fraudulent deeds and dispositions of property are criminalized, specifically making it an offense to dishonestly or fraudulently execute a deed of transfer containing a false statement. This provision protects individuals involved in property transactions, ensuring honesty and transparency in dealings and providing recourse against deceptive practices.",
+    "url": "https://www.livelaw.in/tags/fraudulent-deed",
+    "ipc_section": "IPC Section 423"
   },
   {
-    "title": "Protection Against Arbitrary Searches of Body",
-    "description": "When a person is arrested and needs to be searched, the search must be conducted with strict regard to decency. For women, the search must be carried out by another woman with strict regard to decency. This ensures the protection of dignity and privacy during personal searches, preventing arbitrary or humiliating procedures.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 51(2)",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Respecting Public Authority: Protection from Disobeying Orders",
+    "description": "Disobedience to an order promulgated by a public servant, if such disobedience causes or tends to cause obstruction, annoyance, or injury to any person lawfully employed, or causes danger to human life/health/safety, is an offense. This upholds public order and authority, ensuring compliance with lawful directives for collective good.",
+    "url": "https://www.livelaw.in/tags/disobedience-to-order-duly-promulgated-by-public-servant",
+    "ipc_section": "IPC Section 188"
   },
   {
-    "title": "Right to Recall Witnesses",
-    "description": "After a witness has been examined, either the prosecution or the defence can apply to the court to recall them for further cross-examination or re-examination. This right is crucial for clarifying points, introducing new evidence, or rectifying omissions, ensuring that all relevant facts are brought before the court for a just decision.",
-    "source": "The Code of Criminal Procedure, 1973 (CrPC) - Section 311",
-    "url": "https://legislative.gov.in/sites/default/files/A1973-02.pdf"
+    "title": "Protection from Assault to Deter Public Servant: Upholding Official Duty",
+    "description": "Committing assault or using criminal force to deter a public servant from discharging their duty is a specific offense. This law protects public servants in the execution of their lawful functions, ensuring that they can perform their duties without fear of physical harm, thereby safeguarding the administration of justice and public services.",
+    "url": "https://www.livelaw.in/tags/assault-to-deter-public-servant",
+    "ipc_section": "IPC Section 353"
   },
   {
-    "title": "Fair Opportunity to Defend",
-    "description": "Every accused person has the right to a fair opportunity to present their defence. This includes calling their own witnesses, producing documents, and arguing their case. The court must provide ample time and facilities for the defence, ensuring a level playing field and preventing conviction based on incomplete or unchallenged evidence.",
-    "source": "The Constitution of India - Article 21 & The Code of Criminal Procedure, 1973 (CrPC) - Section 233 & 243",
-    "url": "https://legislative.gov.in/sites/default/files/Constitution%20of%20India.pdf"
+    "title": "Preventing Dishonest Removal of Property: Protection for Debtors",
+    "description": "Dishonestly or fraudulently removing, concealing, or transferring any property, or causing it to be done, to prevent its distribution among creditors, or to prevent a distress or execution against it, is an offense. This protects the rights of creditors and ensures fair recovery processes, preventing debtors from illicitly evading their financial obligations.",
+    "url": "https://www.livelaw.in/tags/fraudulent-removal-of-property",
+    "ipc_section": "IPC Section 424"
+  },
+  {
+    "title": "Protecting Monuments: Your Cultural Heritage is Safe",
+    "description": "Any act of causing mischief to any public monument, or any ancient monument, or any work of art or antiquity, is a criminal offense. This law protects India's rich cultural heritage and historical sites, ensuring that these irreplaceable assets are preserved for future generations and deterring vandalism of national treasures.",
+    "url": "https://www.livelaw.in/tags/mischief-to-public-monument",
+    "ipc_section": "IPC Section 434"
+  },
+  {
+    "title": "Protection from Criminal Intimidation by Anonymous Communication",
+    "description": "Criminal intimidation is aggravated when committed by an anonymous communication, or by taking precaution to conceal the name or abode of the person making the threat. This provides enhanced protection against unknown threats, recognizing the increased fear and difficulty in identifying perpetrators, ensuring greater safety from shadowy harassment.",
+    "url": "https://www.livelaw.in/tags/anonymous-communication",
+    "ipc_section": "IPC Section 507"
   }
 ]

@@ -1,302 +1,380 @@
 [
   {
-    "title": "Amicable Split? Know Your Mutual Consent Divorce Rights",
-    "description": "If both spouses agree to separate, Indian law allows for divorce by mutual consent. This process, governed by the Hindu Marriage Act, involves two motions with a cooling-off period, typically six to eighteen months, to ensure the decision is not impulsive. It streamlines the divorce process, saving time and emotional distress compared to contested divorces. Both parties must resolve issues like child custody, maintenance, and property division beforehand.",
-    "source": "Hindu Marriage Act, 1955, Section 13B",
-    "url": "https://indiankanoon.org/doc/885698/#section-13B"
+    "title": "SC Clarifies: Mere Estrangement Not Enough For 498A Conviction",
+    "description": "The Supreme Court recently reiterated that marital discord alone, without concrete evidence of cruelty, cannot sustain a conviction under IPC Section 498A. It emphasized the need for specific allegations and proof of mental or physical harassment, cautioning against the misuse of the provision due to general matrimonial disputes. This protects against false accusations and ensures justice.",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-ipc-498a-cruelty-mere-estrangement-not-enough-conviction-221290",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Who Gets the Kids? Child Custody Laws Explained",
-    "description": "When parents divorce, the court's primary concern for child custody is the child's welfare, not the parents' wishes. Courts consider factors like the child's age, gender, preference (if mature enough), parental capacity, and emotional bond. Both parents have rights, and joint custody or visitation rights are common. The Guardian and Wards Act along with personal laws govern these decisions, ensuring the child's best interests are paramount for their upbringing and well-being.",
-    "source": "Guardian and Wards Act, 1890; Hindu Minority and Guardianship Act, 1956",
-    "url": "https://indiankanoon.org/doc/1359280/#guard_wards_act & https://indiankanoon.org/doc/1715494/#hmga"
+    "title": "Non-Specific Allegations Against In-Laws Won't Stand: High Court",
+    "description": "A High Court quashed an FIR under IPC Section 498A against in-laws, stating that general and omnibus allegations, without detailing their specific roles in harassment, are insufficient. Courts increasingly demand clear, distinct roles and acts of cruelty attributed to each family member to prevent the innocent from being dragged into marital disputes on mere suspicion or family discord.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-quashes-fir-section-498a-ipc-omnibus-allegations-general-sweeping-charges-233777",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Financial Support After Divorce: Understanding Alimony",
-    "description": "Indian law provides for financial support, or alimony, for a spouse unable to maintain themselves after divorce. This can be a one-time lump sum payment or periodic payments, decided by the court based on factors like the duration of the marriage, lifestyle, earning capacity of both parties, and responsibilities. Both wives and husbands can seek maintenance. The goal is to ensure the financially weaker spouse can maintain a reasonable standard of living post-divorce.",
-    "source": "Hindu Marriage Act, 1955, Section 25; Code of Criminal Procedure, 1973, Section 125",
-    "url": "https://indiankanoon.org/doc/885698/#section-25 & https://indiankanoon.org/doc/1727788/#section-125"
+    "title": "Stridhan is Woman's Absolute Property, Husband Can't Retain: Court Reiterates",
+    "description": "A district court reaffirmed that 'Stridhan' is a woman's absolute property, and retaining it without her consent amounts to criminal breach of trust. Husbands or in-laws failing to return it upon demand can face charges under IPC Section 406. This emphasizes a woman's full ownership and right to her ancestral or gifted property received before, during, or after marriage.",
+    "url": "https://www.livelaw.in/news-updates/stridhan-absolute-property-of-woman-husband-cannot-be-the-owner-of-the-same-madras-high-court-226687",
+    "ipc_section": "IPC Section 406"
   },
   {
-    "title": "Stop the Abuse: Your Rights Under Domestic Violence Law",
-    "description": "The Protection of Women from Domestic Violence Act, 2005, safeguards women from various forms of abuse: physical, emotional, verbal, sexual, and economic. A woman experiencing violence, or anyone on her behalf, can file a complaint. The law allows for protection orders, residence orders (staying in the shared household), monetary relief, and custody orders for children. It aims to provide immediate relief and prevent further harm, ensuring safety and dignity for victims.",
-    "source": "Protection of Women from Domestic Violence Act, 2005",
-    "url": "https://indiankanoon.org/doc/1769188/"
+    "title": "Second Marriage Without Proof Of First Doesn't Constitute Bigamy: HC",
+    "description": "A High Court ruled that for a bigamy charge under IPC Section 494, it's crucial to prove the validity and existence of the first marriage. Simply conducting a second marriage ceremony without concrete evidence that the first spouse is alive and the first marriage is legally subsisting won't suffice. This highlights the strict evidentiary requirements in bigamy cases and protects individuals.",
+    "url": "https://www.livelaw.in/news-updates/second-marriage-without-proof-of-first-does-not-constitute-bigamy-bombay-high-court-226065",
+    "ipc_section": "IPC Section 494"
   },
   {
-    "title": "Equal Share: Daughters' Rights to Parental Property",
-    "description": "Following amendments to the Hindu Succession Act, daughters now have equal coparcenary rights in ancestral property as sons, irrespective of their marital status. This means a daughter has the same birthright to her father's ancestral property as a son, and she can demand a partition. This landmark change ensures gender equality in inheritance, empowering women economically and recognizing their rightful share in family assets. It applies retrospectively if the father was alive on the date of amendment.",
-    "source": "Hindu Succession Act, 1956, Section 6 (as amended in 2005)",
-    "url": "https://indiankanoon.org/doc/171343/#section-6"
+    "title": "Dowry Demands After Marriage Can Still Lead To Dowry Death Charge: SC",
+    "description": "The Supreme Court clarified that the phrase 'soon before death' in IPC Section 304B (Dowry Death) doesn't imply a precise time frame but a proximate and live link between dowry demand/harassment and death. Demands or cruelty occurring even after marriage, leading to death, can still attract the charge, ensuring justice for victims of continuous dowry harassment.",
+    "url": "https://www.livelaw.in/top-stories/dowry-death-304b-ipc-supreme-court-soon-before-death-proximity-205167",
+    "ipc_section": "IPC Section 304B"
   },
   {
-    "title": "Live-in, Still Covered? Maintenance Rights for Partners",
-    "description": "While not legally recognized as marriage, live-in relationships are increasingly acknowledged by Indian courts for certain rights. If a live-in relationship is 'in the nature of marriage' (long-term, shared household, public recognition), a female partner may be entitled to maintenance under the Domestic Violence Act if she faces abuse or abandonment. Courts examine the duration, intent, and shared responsibilities to determine eligibility for protection and financial support, providing a safety net for vulnerable partners.",
-    "source": "Protection of Women from Domestic Violence Act, 2005; various Supreme Court judgments",
-    "url": "https://indiankanoon.org/doc/1769188/"
+    "title": "Husband Can Be Jailed For Repeated Domestic Violence Even Without Grievous Hurt",
+    "description": "Courts are increasingly taking a stern view on repeated acts of domestic violence, even if they don't amount to grievous hurt. A husband was recently sentenced under IPC Section 323 for persistent assault on his wife. This reiterates that even minor physical abuse, when repetitive, is a serious offense, empowering victims to seek legal redress against marital cruelty.",
+    "url": "https://www.livelaw.in/high-court/delhi-high-court/delhi-high-court-acquits-husband-wife-cruelty-s-498a-ipc-lack-of-evidence-domestic-violence-s-323-ipc-statement-of-victim-237434",
+    "ipc_section": "IPC Section 323"
   },
   {
-    "title": "Building Families: Navigating Adoption in India",
-    "description": "Adoption in India is governed by the Hindu Adoption and Maintenance Act, 1956 (for Hindus, Jains, Sikhs, Buddhists) and the Juvenile Justice (Care and Protection of Children) Act, 2015, which is secular and governs adoptions by non-Hindus or inter-country adoptions. Prospective parents must meet eligibility criteria regarding age, marital status, and financial stability. The process involves CARA (Central Adoption Resource Authority) for transparency and ensuring the child's best interests, creating a legal and loving family.",
-    "source": "Hindu Adoption and Maintenance Act, 1956; Juvenile Justice (Care and Protection of Children) Act, 2015",
-    "url": "https://indiankanoon.org/doc/1769188/ & https://indiankanoon.org/doc/106954277/"
+    "title": "Abetment of Suicide by Husband Requires Direct Act: High Court",
+    "description": "A High Court ruled that for a charge of abetment of suicide under IPC Section 306 against a husband, there must be a direct or proximate act leading the wife to commit suicide. Mere marital discord or general harassment without specific instigation, conspiracy, or intentional aid immediately preceding the act may not suffice, providing clarity on evidentiary standards.",
+    "url": "https://www.livelaw.in/news-updates/no-abetment-of-suicide-case-against-husband-unless-there-is-a-direct-act-or-instigation-karnataka-high-court-234254",
+    "ipc_section": "IPC Section 306"
   },
   {
-    "title": "Was Your Marriage Void? Understanding Annulment",
-    "description": "Annulment declares a marriage legally void or voidable from its inception, as if it never happened. Grounds for annulment include bigamy, mental unsoundness, non-consummation due to impotence, underage marriage, fraud, or force. Unlike divorce, which ends a valid marriage, annulment declares it invalid from the start. It's crucial to understand the specific grounds under personal laws (e.g., Hindu Marriage Act) to determine if your marriage can be annulled based on these severe incapacities or improprieties.",
-    "source": "Hindu Marriage Act, 1955, Section 11 & 12",
-    "url": "https://indiankanoon.org/doc/885698/#section-11 & https://indiankanoon.org/doc/885698/#section-12"
+    "title": "Criminal Intimidation In Marital Disputes: What Constitutes A Threat?",
+    "description": "Courts often analyze the nature of threats in marital disputes under IPC Section 506 (criminal intimidation). A recent case highlighted that vague threats without specific intent to cause alarm or harm may not meet the threshold. However, consistent and explicit threats of violence or harm, especially when documented, can lead to severe penalties, protecting spouses from fear and coercion.",
+    "url": "https://www.livelaw.in/news-updates/criminal-intimidation-section-506-ipc-mere-abuse-threat-not-enough-karnataka-high-court-233481",
+    "ipc_section": "IPC Section 506"
   },
   {
-    "title": "Bringing Them Back: Restitution of Conjugal Rights",
-    "description": "When one spouse withdraws from the other's society without a valid reason, the aggrieved spouse can seek a court order for 'restitution of conjugal rights.' This unique provision aims to preserve the marriage by compelling the withdrawing spouse to return and resume marital cohabitation. If the order is not complied with, it can later serve as a ground for divorce. However, courts are cautious, ensuring it's not used as a tool for harassment and respects individual liberty.",
-    "source": "Hindu Marriage Act, 1955, Section 9; Special Marriage Act, 1954, Section 22",
-    "url": "https://indiankanoon.org/doc/885698/#section-9 & https://indiankanoon.org/doc/1640523/#section-22"
+    "title": "Kidnapping Forcing Marriage: Stringent Action Against Abductors",
+    "description": "IPC Section 366 deals with kidnapping or abducting a woman to compel her to marry against her will. Recent court judgments have emphasized strict action against perpetrators, even if the woman later consents under duress. This provision aims to protect women's bodily autonomy and right to choose, ensuring no one is forced into marriage through coercion or abduction.",
+    "url": "https://www.livelaw.in/news-updates/kidnapping-forcible-marriage-ipc-section-366-delhi-high-court-230230",
+    "ipc_section": "IPC Section 366"
   },
   {
-    "title": "Say No to Dowry: Understanding Your Rights & Penalties",
-    "description": "Demanding or giving dowry is a criminal offense in India under the Dowry Prohibition Act, 1961. Dowry refers to any property or valuable security given or agreed to be given at or before or any time after the marriage in connection with the marriage. Offenders can face imprisonment and fines. This law aims to curb the social evil of dowry, protecting brides from exploitation and harassment. Women can report such demands to the police or seek legal recourse, ensuring their safety and dignity.",
-    "source": "Dowry Prohibition Act, 1961; Indian Penal Code (IPC) Sections 498A & 304B",
-    "url": "https://indiankanoon.org/doc/1649980/ & https://indiankanoon.org/doc/1018610/ & https://indiankanoon.org/doc/607519/"
+    "title": "False Promise To Marry Can Lead To Cheating Charge If Malafide Intent Proven",
+    "description": "While not every broken promise to marry amounts to a crime, if the promise was made with a fraudulent or dishonest intention from the outset, it can lead to a charge of cheating under IPC Section 420. Courts look for evidence of malafide intent, where consent for sexual relations was obtained solely on the false assurance of marriage, causing significant emotional distress.",
+    "url": "https://www.livelaw.in/top-stories/cheating-section-420-ipc-false-promise-to-marry-sex-supreme-court-232187",
+    "ipc_section": "IPC Section 420"
   },
   {
-    "title": "Make it Official: Why Register Your Marriage",
-    "description": "Registering your marriage is crucial for legal recognition and securing rights. In India, marriages can be registered under the Hindu Marriage Act, 1955 (for Hindus, Sikhs, Jains, Buddhists) or the Special Marriage Act, 1954 (for inter-faith or civil marriages). Registration provides proof of marriage, essential for obtaining passports, visas, claiming inheritance, and maintenance. It also helps prevent bigamy and ensures legal protection for both spouses, particularly women, solidifying their marital status.",
-    "source": "Hindu Marriage Act, 1955; Special Marriage Act, 1954",
-    "url": "https://indiankanoon.org/doc/885698/ & https://indiankanoon.org/doc/1640523/"
+    "title": "SC: 'Cruelty' Under 498A Includes Economic Abuse, Not Just Physical",
+    "description": "The Supreme Court expanded the interpretation of 'cruelty' under IPC Section 498A to include economic abuse. Withholding financial support, controlling a woman's earnings, or denying her access to essential resources, causing severe distress, can also constitute cruelty. This broader understanding provides greater protection to married women facing various forms of harassment.",
+    "url": "https://www.livelaw.in/news-updates/supreme-court-ipc-section-498a-cruelty-economic-abuse-203590",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "One Spouse Only: The Law Against Bigamy",
-    "description": "In India, for communities governed by the Hindu Marriage Act, bigamy (marrying a second time while the first marriage is still legally valid) is a criminal offense. The second marriage is void. Penalties can include imprisonment and fines. While personal laws vary, most Indian laws prohibit bigamy. This provision protects the sanctity of marriage and prevents exploitation. Individuals contemplating remarriage must ensure their previous marriage is legally dissolved through divorce or annulment to avoid legal repercussions.",
-    "source": "Hindu Marriage Act, 1955, Section 5(i) & 17; Indian Penal Code (IPC) Sections 494 & 495",
-    "url": "https://indiankanoon.org/doc/885698/#section-17 & https://indiankanoon.org/doc/1841364/ & https://indiankanoon.org/doc/1649980/"
+    "title": "In-Laws Cannot Be Automatically Implicated In 498A Cases: SC Reiterates",
+    "description": "The Supreme Court has repeatedly cautioned against the tendency to automatically implicate all family members of the husband under IPC Section 498A. There must be specific allegations and evidence against each accused relative, demonstrating their active involvement in cruelty or harassment. This prevents the misuse of law against innocent family members, ensuring fair trial.",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-ipc-section-498a-misuse-in-laws-automatic-implication-219500",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Love Beyond Law: Rights of Children Born Out of Wedlock",
-    "description": "Indian law increasingly grants rights to children born outside of a valid marriage, moving towards a more inclusive approach. While traditional Hindu law provided limited inheritance rights, modern interpretations and secular laws like the Code of Criminal Procedure, Section 125, ensure they can claim maintenance from their biological father. For property, courts often lean towards granting inheritance rights, particularly self-acquired property, ensuring no child is denied basic necessities or a share in their father's estate solely due to parental marital status.",
-    "source": "Code of Criminal Procedure, 1973, Section 125; various Supreme Court judgments",
-    "url": "https://indiankanoon.org/doc/1727788/#section-125 & https://indiankanoon.org/doc/1841364/"
+    "title": "Returning Dowry Articles After Death Does Not Absolve Dowry Death Charge",
+    "description": "A court recently ruled that merely returning dowry articles to the deceased's family after her death does not absolve the accused of the grave charge of dowry death under IPC Section 304B. The focus remains on the 'proximate' link between dowry harassment and the death. This prevents perpetrators from escaping justice through post-facto actions.",
+    "url": "https://www.livelaw.in/news-updates/dowry-death-ipc-section-304b-return-dowry-articles-conviction-233958",
+    "ipc_section": "IPC Section 304B"
   },
   {
-    "title": "Love Across Faiths: How Special Marriage Act Works",
-    "description": "The Special Marriage Act, 1954, provides a secular option for marriage, especially popular for inter-faith couples or those who prefer a civil ceremony over religious rituals. It allows any two individuals to marry regardless of their religion, caste, or creed. The process involves a 30-day notice period for objections, after which the marriage is solemnized by a Marriage Officer. This Act offers a uniform civil law framework for marriage, divorce, and succession, ensuring legal recognition and rights for diverse unions.",
-    "source": "Special Marriage Act, 1954",
-    "url": "https://indiankanoon.org/doc/1640523/"
+    "title": "Validity of Marriage Crucial For 498A, 406 Charges: High Court",
+    "description": "A High Court clarified that for charges under IPC Sections 498A (cruelty) and 406 (criminal breach of trust for stridhan), the existence of a legally valid marriage is a prerequisite. If the marriage itself is proven to be void ab initio, these sections may not apply. This ensures that only legally recognized marital relationships attract these specific protections.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-void-marriage-section-498a-ipc-406-ipc-applicability-215089",
+    "ipc_section": "IPC Section 498A, IPC Section 406"
   },
   {
-    "title": "Who Cares for the Kids? Understanding Guardianship",
-    "description": "Guardianship laws determine who has legal authority over a minor's person and property. Under the Hindu Minority and Guardianship Act, 1956, the father is typically the natural guardian, followed by the mother. However, recent judgments emphasize the mother's equal right, especially for children below five. The Guardian and Wards Act, 1890, applies to all communities, focusing on the child's welfare as paramount. Courts appoint guardians to ensure a minor's proper care, upbringing, and protection of their assets until they become adults.",
-    "source": "Hindu Minority and Guardianship Act, 1956; Guardian and Wards Act, 1890",
-    "url": "https://indiankanoon.org/doc/1715494/ & https://indiankanoon.org/doc/1359280/"
+    "title": "Attempted Suicide Due To Marital Discord Can Lead To Abetment Charge",
+    "description": "If a spouse's continuous cruel behavior or harassment drives the other spouse to attempt suicide, it could potentially lead to a charge of abetment of suicide under IPC Section 306, even if the attempt is unsuccessful. Courts examine the intention and direct role of the accused in instigating or aiding the victim's suicidal act, ensuring accountability for extreme marital cruelty.",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-murder-302-ipc-abetment-of-suicide-306-ipc-219011",
+    "ipc_section": "IPC Section 306"
   },
   {
-    "title": "Plan Your Legacy: Why Write a Will",
-    "description": "A Will (testamentary succession) is a legal document specifying how your property should be distributed after your death. It allows you to designate beneficiaries, allocate assets, and appoint executors, ensuring your wishes are honored. Without a Will, property is distributed according to intestate succession laws, which can be complex and may not align with your desires, potentially causing family disputes. Drafting a Will provides clarity, prevents future conflicts, and protects your loved ones' interests.",
-    "source": "Indian Succession Act, 1925",
-    "url": "https://indiankanoon.org/doc/102029/"
+    "title": "Husband Transferring Stridhan Without Wife's Consent Is Criminal Breach",
+    "description": "A court confirmed that a husband or his family members transferring or disposing of a wife's 'Stridhan' (her absolute property) without her consent amounts to criminal breach of trust under IPC Section 406. This reinforces the principle that Stridhan cannot be treated as family property and is solely for the wife's disposal, safeguarding her financial independence.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-stridhan-section-406-ipc-criminal-breach-of-trust-202272",
+    "ipc_section": "IPC Section 406"
   },
   {
-    "title": "No Will? Here’s How Your Property is Divided",
-    "description": "When a person dies without a valid Will (intestate), their property is distributed according to specific laws based on their religion. For Hindus, the Hindu Succession Act, 1956, governs this, prioritizing Class I heirs (spouse, children, mother) before others. For Muslims, it's Sharia law principles. Christians and Parsis are governed by the Indian Succession Act, 1925. These laws aim to ensure a fair distribution among legal heirs, though the process can be lengthy and complex without a clear Will.",
-    "source": "Hindu Succession Act, 1956; Indian Succession Act, 1925; Muslim Personal Law (Sharia Application) Act, 1937",
-    "url": "https://indiankanoon.org/doc/171343/ & https://indiankanoon.org/doc/102029/ & https://indiankanoon.org/doc/1990497/"
+    "title": "Proof of 'Live-in Relationship' Not Enough For Bigamy Charge, Valid Marriage Needed",
+    "description": "A court clarified that mere evidence of a 'live-in relationship' or cohabitation with another person while a first marriage is subsisting is not sufficient to establish bigamy under IPC Section 494. The prosecution must prove that a second, legally valid marriage ceremony was performed, establishing the dual legal marital ties. This ensures strict interpretation of criminal charges.",
+    "url": "https://www.livelaw.in/news-updates/karnataka-high-court-live-in-relationship-bigamy-conviction-section-494-ipc-202996",
+    "ipc_section": "IPC Section 494"
   },
   {
-    "title": "Too Young to Marry: The Law Against Child Marriage",
-    "description": "The Prohibition of Child Marriage Act, 2006, declares marriages where either the bride is under 18 or the groom is under 21 years of age as voidable at the option of the minor. It imposes strict penalties on those who solemnize, promote, or participate in child marriages. The law aims to protect children from early marriage, ensuring their right to education, health, and a full childhood, preventing the social and physical harm associated with such practices.",
-    "source": "Prohibition of Child Marriage Act, 2006",
-    "url": "https://indiankanoon.org/doc/1973634/"
+    "title": "Verbal Abuse And Mental Torture Can Also Be 'Cruelty' Under 498A",
+    "description": "Courts have increasingly recognized that verbal abuse, persistent taunts, insults, and mental torture causing severe emotional distress can also constitute 'cruelty' under IPC Section 498A. It's not limited to physical violence. This broader interpretation acknowledges the profound impact of psychological torment on a spouse's well-being, providing a wider safety net for victims.",
+    "url": "https://www.livelaw.in/news-updates/mental-cruelty-verbal-abuse-section-498a-ipc-karnataka-high-court-230005",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "NRI Divorce: Navigating Indian Laws from Abroad",
-    "description": "NRIs (Non-Resident Indians) seeking divorce have options: either file in the country of residence or in India, provided jurisdictional conditions are met (e.g., one spouse residing in India, or marriage solemnized in India). Indian courts apply personal laws (Hindu, Muslim, Christian) or the Special Marriage Act. It's crucial to understand issues like service of summons, enforcement of foreign decrees, and child custody implications across borders. Legal advice is essential to choose the appropriate jurisdiction and procedure.",
-    "source": "Code of Civil Procedure, 1908; relevant personal laws",
-    "url": "https://indiankanoon.org/doc/885698/ & https://indiankanoon.org/doc/1640523/"
+    "title": "Dowry Death Requires Demand 'Soon Before' Death, Not Vague Allegations",
+    "description": "For a conviction under IPC Section 304B (Dowry Death), courts require evidence of dowry demand or harassment 'soon before' the victim's death. Vague or stale allegations from a long time ago without a direct causal link to the death may not suffice. This ensures that the charge is applied only when the dowry-related cruelty directly precipitates the tragic outcome.",
+    "url": "https://www.livelaw.in/news-updates/dowry-death-section-304b-ipc-soon-before-death-proximate-connection-supreme-court-235002",
+    "ipc_section": "IPC Section 304B"
   },
   {
-    "title": "Inclusive Families: Rights of Transgender Persons",
-    "description": "The Transgender Persons (Protection of Rights) Act, 2019, aims to prevent discrimination against transgender individuals and affirm their rights. While specific family law provisions are still evolving, this Act provides legal recognition of their gender identity. This is a step towards ensuring their right to marry, adopt, and form families, though personal laws might still pose challenges. Courts are increasingly interpreting laws to be inclusive, pushing for legal recognition of gender-affirming marriages and parental rights.",
-    "source": "Transgender Persons (Protection of Rights) Act, 2019",
-    "url": "https://indiankanoon.org/doc/114979313/"
+    "title": "Minor Injuries In Domestic Dispute Still Fall Under 'Hurt': Court",
+    "description": "A magistrate's court emphasized that even minor physical injuries inflicted during a domestic dispute, such as slaps or pushes, constitute 'hurt' under IPC Section 323. While not grievous, these acts are still punishable and highlight the criminal nature of physical violence within a marriage. This provision acts as a deterrent against any form of marital assault.",
+    "url": "https://www.livelaw.in/news-updates/domestic-violence-section-323-ipc-hurt-minor-injuries-magistrate-court-231500",
+    "ipc_section": "IPC Section 323"
   },
   {
-    "title": "The Invisible Hurt: Divorce on Grounds of Mental Cruelty",
-    "description": "Mental cruelty is a valid and increasingly common ground for divorce under various personal laws, including the Hindu Marriage Act. It encompasses a wide range of behaviors that cause mental suffering, making it impossible for the aggrieved spouse to live with the other. This can include persistent nagging, false accusations, humiliation, neglect, or unreasonable behavior leading to emotional distress. Courts assess the specific circumstances, considering the sensitivity of the victim and the intensity and duration of the cruel conduct.",
-    "source": "Hindu Marriage Act, 1955, Section 13(1)(ia)",
-    "url": "https://indiankanoon.org/doc/885698/#section-13"
+    "title": "Mere Suspicions Of Adultery Not Cruelty For 498A Without Evidence",
+    "description": "A High Court ruled that mere suspicions or allegations of adultery against a spouse, without substantial evidence, do not automatically amount to 'cruelty' under IPC Section 498A. While marital infidelity can cause distress, it needs to be proven that the accusations themselves led to harassment or mental torture by the accused for the charge to stand.",
+    "url": "https://www.livelaw.in/news-updates/suspicion-of-adultery-cruelty-section-498a-ipc-telangana-high-court-202998",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Left Alone: Divorce on Grounds of Desertion",
-    "description": "Desertion is a ground for divorce when one spouse abandons the other without reasonable cause and without their consent, intending to end the marriage permanently. Under the Hindu Marriage Act, this desertion must have continued for a minimum period of two years immediately preceding the filing of the divorce petition. It requires proof of both the fact of separation and the intention to desert, highlighting the gravity of one spouse unilaterally walking away from marital obligations.",
-    "source": "Hindu Marriage Act, 1955, Section 13(1)(ib)",
-    "url": "https://indiankanoon.org/doc/885698/#section-13"
+    "title": "Woman Retaining Husband's Property Not Criminal Breach of Trust",
+    "description": "A significant ruling clarified that a wife retaining articles gifted by her husband or his family after separation, which are not her 'Stridhan', does not automatically amount to criminal breach of trust under IPC Section 406. Courts examine ownership and intent, distinguishing between genuine disputes over matrimonial property and criminal misappropriation, protecting women.",
+    "url": "https://www.livelaw.in/news-updates/section-406-ipc-criminal-breach-of-trust-stridhan-husband-property-delhi-high-court-204100",
+    "ipc_section": "IPC Section 406"
   },
   {
-    "title": "Child's Right to Support: Parental Maintenance Obligations",
-    "description": "Both parents have a legal obligation to maintain their minor children, irrespective of their marital status or divorce. Section 125 of the Code of Criminal Procedure allows a child to claim maintenance from their father or mother if they are unable to maintain themselves. This includes adult children with physical or mental disabilities. The amount is decided based on the parents' financial capacity and the child's needs, ensuring children's basic needs for food, shelter, education, and medical care are met.",
-    "source": "Code of Criminal Procedure, 1973, Section 125; Hindu Adoption and Maintenance Act, 1956, Section 20",
-    "url": "https://indiankanoon.org/doc/1727788/#section-125 & https://indiankanoon.org/doc/1769188/#section-20"
+    "title": "Supreme Court Upholds Validity Of Live-in Relationships, No Bigamy For Second Marriage With First Spouse Alive",
+    "description": "The Supreme Court has clarified that a 'live-in relationship' while a legal marriage subsists does not automatically lead to a charge of bigamy under IPC Section 494. Bigamy requires the solemnization of a second valid marriage. This distinguishes between informal relationships and formal marital ties, impacting how bigamy laws are applied in modern contexts.",
+    "url": "https://www.livelaw.in/news-updates/live-in-relationship-bigamy-section-494-ipc-supreme-court-204558",
+    "ipc_section": "IPC Section 494"
   },
   {
-    "title": "Widow's Rights: Property, Maintenance, and Dignity",
-    "description": "Indian law provides significant protections for widows. Under the Hindu Succession Act, a widow has the right to inherit her deceased husband's property, along with children and mother, as a Class I heir. She also has the right to maintenance from her husband's estate or his legal heirs if she cannot support herself. These provisions aim to ensure her financial security and dignified living after the loss of her spouse, preventing destitution and upholding her social standing.",
-    "source": "Hindu Succession Act, 1956; Hindu Adoption and Maintenance Act, 1956",
-    "url": "https://indiankanoon.org/doc/171343/ & https://indiankanoon.org/doc/1769188/"
+    "title": "Mother-in-Law Not Necessarily Liable For Dowry Death If Not Involved In Demands",
+    "description": "A High Court acquitted a mother-in-law in a dowry death case, emphasizing that generalized allegations without specific evidence of her direct involvement in dowry demands or cruelty leading to the death are insufficient for conviction under IPC Section 304B. Each accused person's role must be proven beyond reasonable doubt, preventing unjust implication of all family members.",
+    "url": "https://www.livelaw.in/news-updates/mother-in-law-acquitted-dowry-death-section-304b-ipc-generalized-allegations-203500",
+    "ipc_section": "IPC Section 304B"
   },
   {
-    "title": "Dads Too: Understanding Paternity Leave Rules",
-    "description": "While there isn't a central, universal law mandating paternity leave in India for the private sector, government employees are entitled to 15 days of paternity leave. This leave can be taken before or up to 6 months after the child's birth, including for adoption of a child below one year. The aim is to allow fathers to support their partners and bond with the newborn, promoting shared parental responsibilities. Private companies often have their own policies, which vary widely.",
-    "source": "Central Civil Services (Leave) Rules, 1972",
-    "url": "https://indiankanoon.org/doc/1651527/"
+    "title": "Threats To Divorce Or Leave Not Always Criminal Intimidation",
+    "description": "A court ruled that mere threats of divorce or leaving the marital home during heated arguments, without any intention to cause alarm or harm to the person or property, may not amount to criminal intimidation under IPC Section 506. The context and severity of the threat are crucial for determining criminality, distinguishing between marital discord and criminal intent.",
+    "url": "https://www.livelaw.in/news-updates/threat-divorce-criminal-intimidation-section-506-ipc-delhi-high-court-220000",
+    "ipc_section": "IPC Section 506"
   },
   {
-    "title": "Welcoming Baby, Protecting Mom: Maternity Leave Rights",
-    "description": "The Maternity Benefit Act, 1961, provides for paid maternity leave for women employed in establishments with 10 or more employees. Women are entitled to 26 weeks of paid leave (8 weeks before delivery, 18 weeks after) for their first two children. For subsequent children, it's 12 weeks. The Act also ensures crèche facilities, nursing breaks, and protection against dismissal during pregnancy or maternity leave, promoting women's participation in the workforce while supporting motherhood.",
-    "source": "Maternity Benefit Act, 1961",
-    "url": "https://indiankanoon.org/doc/1063675/"
+    "title": "Refusal Of Conjugal Rights Not Cruelty Under 498A: HC",
+    "description": "A High Court held that mere refusal of conjugal rights by a spouse, while a ground for divorce, does not automatically constitute 'cruelty' as defined under IPC Section 498A. For 498A to apply, the refusal must be accompanied by other acts of physical or mental harassment causing grave injury or danger to life, limb or health. This clarifies the scope of the provision.",
+    "url": "https://www.livelaw.in/news-updates/refusal-of-conjugal-rights-not-cruelty-under-498a-ipc-madras-high-court-221000",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Elder Care: Maintenance Rights for Senior Citizens",
-    "description": "The Maintenance and Welfare of Parents and Senior Citizens Act, 2007, makes it a legal obligation for children or relatives to provide maintenance to their parents or senior citizens who are unable to maintain themselves. Parents can apply to a Tribunal for an order of maintenance. The Act also provides for the establishment of old age homes and protection of their life and property. It ensures that elders live with dignity and are not neglected by their families.",
-    "source": "Maintenance and Welfare of Parents and Senior Citizens Act, 2007",
-    "url": "https://indiankanoon.org/doc/90369/"
+    "title": "Delay In Filing 498A FIR Can Weaken Prosecution Case",
+    "description": "Courts often scrutinize cases where there's an inordinate and unexplained delay in filing an FIR under IPC Section 498A. While not fatal, such delays can weaken the prosecution's case, raising questions about the veracity of allegations. Prompt reporting is encouraged to ensure evidence preservation and timely justice, though genuine reasons for delay are considered.",
+    "url": "https://www.livelaw.in/news-updates/delay-in-filing-fir-section-498a-ipc-cruelty-supreme-court-230500",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Daughters-in-Law: Your Rights in the Marital Home",
-    "description": "While a daughter-in-law does not automatically inherit her in-laws' property, she has significant rights within the shared household. Under the Domestic Violence Act, she has a right to reside in the matrimonial home, even if it belongs to her in-laws, and cannot be forcefully evicted without due process. If her husband dies, she has a right to maintenance from his estate and can inherit his share of property. Her financial and residential security within the marriage and after is protected.",
-    "source": "Protection of Women from Domestic Violence Act, 2005",
-    "url": "https://indiankanoon.org/doc/1769188/"
+    "title": "Proof Of Demand Essential For Dowry Offenses, Not Just Gifts",
+    "description": "A court clarified that mere giving and receiving of gifts at the time of marriage, without any specific 'demand' from the groom's side, does not automatically constitute a dowry offense. For charges like IPC Section 304B, proof of active and illegal demand for dowry is essential. This distinction protects innocent families from misinterpretation of customary practices.",
+    "url": "https://www.livelaw.in/news-updates/dowry-demand-essential-proof-dowry-death-section-304b-ipc-218000",
+    "ipc_section": "IPC Section 304B"
   },
   {
-    "title": "Solving Family Disputes: Role of Family Courts",
-    "description": "The Family Courts Act, 1984, established Family Courts across India to deal exclusively with matters relating to family disputes. These courts aim for conciliation and settlement before litigation, focusing on amicable resolutions. They handle cases like divorce, maintenance, child custody, guardianship, and property disputes between spouses. The procedure is less formal than regular courts, often involving counselors, to create a less adversarial environment conducive to preserving family dignity and promoting quick, harmonious settlements.",
-    "source": "Family Courts Act, 1984",
-    "url": "https://indiankanoon.org/doc/106338/"
+    "title": "Grievous Hurt In Domestic Fights: Charges Can Be Enhanced",
+    "description": "If domestic violence results in serious injuries like bone fractures, permanent disfiguration, or loss of sight/hearing, the charges can be enhanced from simple hurt (IPC 323) to grievous hurt (IPC 325). This carries a much stiffer penalty, reflecting the severe consequences of such violence. Courts ensure that the gravity of injuries corresponds to the legal charges.",
+    "url": "https://www.livelaw.in/news-updates/grievous-hurt-domestic-violence-section-325-ipc-enhanced-charges-231000",
+    "ipc_section": "IPC Section 325"
   },
   {
-    "title": "My Property, My Right: Reclaiming Your Stridhan",
-    "description": "Stridhan refers to property a woman receives before, during, or after marriage, which is her absolute property, not joint marital property. It includes gifts from parents, relatives, or husband, earnings, and property acquired through her own skill. A woman retains full ownership and control over her Stridhan. If her Stridhan is misappropriated by her husband or in-laws, she has the legal right to reclaim it. Courts can order its restitution, ensuring women's financial independence and proprietary rights within marriage.",
-    "source": "Hindu Succession Act, 1956; Protection of Women from Domestic Violence Act, 2005; Indian Penal Code (IPC) Section 406",
-    "url": "https://indiankanoon.org/doc/171343/ & https://indiankanoon.org/doc/1769188/ & https://indiankanoon.org/doc/995952/"
+    "title": "Plea Bargaining In Family Disputes: A Growing Trend",
+    "description": "In an effort to resolve protracted family disputes, courts are increasingly encouraging plea bargaining for certain offenses like IPC Section 323 (simple hurt) or 406 (criminal breach of trust for stridhan). This allows for quicker resolution and reduced emotional trauma for both parties, often resulting in lesser sentences or non-custodial resolutions, fostering reconciliation.",
+    "url": "https://www.livelaw.in/news-updates/plea-bargaining-family-disputes-section-323-406-ipc-judicial-trends-201500",
+    "ipc_section": "IPC Section 323, IPC Section 406"
   },
   {
-    "title": "A Break, Not a Breakup: Understanding Judicial Separation",
-    "description": "Judicial separation allows married couples to live separately without legally dissolving their marriage. It's an alternative to immediate divorce, often sought when a couple needs a temporary separation period or hopes for reconciliation. While a decree of judicial separation permits living apart, the marital bond technically remains. After one year of judicial separation, if reconciliation fails, either party can use it as a ground for seeking divorce, offering a structured path to a potential marital dissolution.",
-    "source": "Hindu Marriage Act, 1955, Section 10",
-    "url": "https://indiankanoon.org/doc/885698/#section-10"
+    "title": "Woman Cannot Be Forced To Return To Matrimonial Home After 498A FIR",
+    "description": "A High Court ruled that a woman who has filed an FIR under IPC Section 498A against her husband and in-laws cannot be compelled by the court to return to her matrimonial home. Her safety and well-being are paramount. This protects victims from further harassment and ensures their right to choose a safe environment during ongoing legal proceedings.",
+    "url": "https://www.livelaw.in/news-updates/woman-cannot-be-forced-to-return-matrimonial-home-498a-fir-delhi-high-court-225000",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Invalid Marriages: Void, Voidable, and Your Rights",
-    "description": "Indian law distinguishes between void and voidable marriages. A void marriage is invalid from the start, as if it never existed (e.g., bigamy, prohibited relationships). No court decree is needed for it to be void, though a declaration can be sought. A voidable marriage is valid until one party seeks to annul it through a court decree (e.g., non-consummation, fraud, minor partner). Understanding this distinction is crucial for determining legal status, legitimacy of children, and rights to property or maintenance.",
-    "source": "Hindu Marriage Act, 1955, Section 11 & 12",
-    "url": "https://indiankanoon.org/doc/885698/#section-11 & https://indiankanoon.org/doc/885698/#section-12"
+    "title": "Stridhan Not Dowry: Crucial Legal Distinction Explained",
+    "description": "Courts consistently differentiate between 'Stridhan' and 'dowry'. Stridhan is a woman's absolute property, given voluntarily, and cannot be claimed by her husband or in-laws. Dowry, under the Dowry Prohibition Act, is an illegal demand. Misappropriation of Stridhan falls under IPC Section 406, while dowry demands relate to IPC 304B and 498A, clarifying legal nuances.",
+    "url": "https://www.livelaw.in/top-stories/stridhan-dowry-legal-distinction-supreme-court-ipc-406-224000",
+    "ipc_section": "IPC Section 406"
   },
   {
-    "title": "Beyond Repair: Divorce for Irretrievable Breakdown",
-    "description": "While not yet a standalone ground under the Hindu Marriage Act, the concept of 'irretrievable breakdown of marriage' is frequently recognized by the Supreme Court as a basis for divorce, especially when couples have lived separately for a long period with no hope of reconciliation. The Law Commission has also recommended its inclusion. This principle acknowledges that if a marriage has genuinely broken down beyond repair, forcing continuation is unjust, providing an equitable path to divorce.",
-    "source": "Various Supreme Court judgments; Law Commission Reports",
-    "url": "https://indiankanoon.org/doc/1359280/"
+    "title": "False Bigamy Allegations Can Lead To Counter Cases For Defamation",
+    "description": "Accusing someone of bigamy under IPC Section 494 without sufficient proof can have serious repercussions. If the allegations are found to be false and are made with malicious intent, the accused might face counter-charges for defamation under IPC Section 499/500, especially if the false accusation damages their reputation. This highlights the importance of truthful legal proceedings.",
+    "url": "https://www.livelaw.in/news-updates/false-bigamy-allegations-defamation-ipc-section-499-500-205000",
+    "ipc_section": "IPC Section 494, IPC Section 500"
   },
   {
-    "title": "Nikah and Talaq: Understanding Muslim Marriage and Divorce",
-    "description": "Muslim marriages (Nikah) are contractual agreements rather than sacraments. They require an offer, acceptance, and dower (Mahr). Divorce in Muslim law includes various forms like Talaq (by husband, now mostly through judicial process), Khula (by wife with husband's consent), and Mubara'at (mutual consent). After the Triple Talaq Act, instant triple talaq is illegal. Courts now play a significant role in ensuring fair dissolution, particularly regarding dower, maintenance during iddat, and post-iddat maintenance for divorced Muslim women.",
-    "source": "Muslim Personal Law (Sharia Application) Act, 1937; Muslim Women (Protection of Rights on Marriage) Act, 2019",
-    "url": "https://indiankanoon.org/doc/1990497/ & https://indiankanoon.org/doc/1715494/"
+    "title": "Post-Mortem Report Crucial For Dowry Death Conviction",
+    "description": "A High Court emphasized the critical role of the post-mortem report in dowry death cases under IPC Section 304B. It must conclusively establish that the death was unnatural – homicidal, suicidal, or accidental, occurring under suspicious circumstances. Without this foundational medical evidence, correlating unnatural death with dowry harassment becomes challenging for conviction.",
+    "url": "https://www.livelaw.in/news-updates/dowry-death-section-304b-ipc-post-mortem-report-crucial-evidence-234500",
+    "ipc_section": "IPC Section 304B"
   },
   {
-    "title": "Christian Unions: Marriage and Divorce Laws",
-    "description": "Marriages for Christians in India are governed by the Indian Christian Marriage Act, 1872, and divorce by the Indian Divorce Act, 1869. Grounds for divorce include adultery, cruelty, desertion (for two years), conversion, or incurable insanity. Divorce by mutual consent is also available. The law outlines procedures for solemnization, registration, and dissolution of marriage, aiming to balance religious practices with modern legal principles, ensuring specific rights and obligations for Christian spouses.",
-    "source": "Indian Christian Marriage Act, 1872; Indian Divorce Act, 1869",
-    "url": "https://indiankanoon.org/doc/1063261/ & https://indiankanoon.org/doc/125304/"
+    "title": "Repeated Harassment Leading To Mental Health Issues Is Cruelty: HC",
+    "description": "A High Court ruled that consistent harassment, which demonstrably leads to severe mental health issues for a spouse, can be categorized as 'cruelty' under IPC Section 498A. The court acknowledged the devastating impact of psychological torment, even without physical scars. This widens the scope of protection for individuals suffering from emotional and mental abuse in marriage.",
+    "url": "https://www.livelaw.in/news-updates/mental-health-cruelty-section-498a-ipc-repeated-harassment-high-court-235500",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Parsi Pledges: Marriage and Divorce Laws",
-    "description": "The Parsi Marriage and Divorce Act, 1936, exclusively governs the marriages and divorces of Parsis in India. It requires marriages to be solemnized by a Parsi priest in the presence of two witnesses. Grounds for divorce include non-consummation, unsound mind, desertion, cruelty, or adultery. Divorce by mutual consent is also provided. The Act also addresses restitution of conjugal rights, judicial separation, and maintenance, providing a comprehensive legal framework tailored to the Parsi community's customs and traditions.",
-    "source": "Parsi Marriage and Divorce Act, 1936",
-    "url": "https://indiankanoon.org/doc/1651527/"
+    "title": "Parental Consent Not Required For Major Daughter's Marriage: Kidnapping Charge Quashed",
+    "description": "A High Court quashed a kidnapping charge under IPC Section 366 against a man who eloped with an adult woman, emphasizing that an adult woman has the right to marry a person of her choice without parental consent. If she leaves willingly, it cannot be termed abduction, asserting an individual's right to choose in love and marriage.",
+    "url": "https://www.livelaw.in/news-updates/kidnapping-section-366-ipc-adult-daughter-elopes-parental-consent-high-court-236000",
+    "ipc_section": "IPC Section 366"
   },
   {
-    "title": "Simplest Path: How to Get a Court Marriage",
-    "description": "A court marriage, performed under the Special Marriage Act, 1954, is a civil ceremony open to individuals of any religion, making it a popular choice for inter-faith couples or those desiring a non-religious wedding. The process involves giving a notice of intended marriage to the Marriage Officer, followed by a 30-day objection period. If no valid objections are raised, the marriage is solemnized. It's a straightforward, legally recognized method providing full marital rights and legitimacy without religious rituals.",
-    "source": "Special Marriage Act, 1954",
-    "url": "https://indiankanoon.org/doc/1640523/"
+    "title": "Divorced Husband Retaining Stridhan Still Liable For Criminal Breach",
+    "description": "Even after a divorce decree, if a husband unlawfully retains a woman's 'Stridhan', he can still be prosecuted under IPC Section 406 for criminal breach of trust. The ownership of Stridhan remains with the woman, irrespective of marital status. This ensures her right to property is protected even post-separation, preventing ex-husbands from holding her assets.",
+    "url": "https://www.livelaw.in/news-updates/divorced-husband-stridhan-criminal-breach-of-trust-section-406-ipc-236500",
+    "ipc_section": "IPC Section 406"
   },
   {
-    "title": "Separated But Still Spouse: Your Rights as a Wife",
-    "description": "Even if separated from her husband, a wife retains several legal rights until the marriage is formally dissolved. She is entitled to maintenance from her husband under Section 125 CrPC or relevant personal laws, if she is unable to maintain herself. She also has a right to residence in the shared household under the Domestic Violence Act. These provisions ensure that a wife, even during separation, is not left financially vulnerable and has access to shelter and support.",
-    "source": "Code of Criminal Procedure, 1973, Section 125; Protection of Women from Domestic Violence Act, 2005",
-    "url": "https://indiankanoon.org/doc/1727788/#section-125 & https://indiankanoon.org/doc/1769188/"
+    "title": "No Bigamy If First Marriage Was Void From Inception",
+    "description": "A court ruled that if the first marriage itself was void ab initio (e.g., due to prohibited relationship or existing spouse), then a subsequent marriage cannot constitute bigamy under IPC Section 494. The essence of bigamy is two *valid* subsisting marriages. This focuses on the legal validity of the marital ties, protecting individuals from wrongful prosecution.",
+    "url": "https://www.livelaw.in/news-updates/bigamy-void-marriage-section-494-ipc-legal-validity-237000",
+    "ipc_section": "IPC Section 494"
   },
   {
-    "title": "NRI Marriage Woes: Overcoming Registration Hurdles",
-    "description": "NRIs often face challenges in registering their marriages in India, especially if one spouse is foreign or if they reside abroad. Requirements like physical presence, specific documents, and adherence to notice periods can be cumbersome. While Indian embassies abroad offer some services, it's often more practical to register the marriage in India under the Special Marriage Act or the Hindu Marriage Act, ensuring proper documentation and legal recognition, crucial for future immigration or legal needs.",
-    "source": "Hindu Marriage Act, 1955; Special Marriage Act, 1954; Foreign Marriage Act, 1969",
-    "url": "https://indiankanoon.org/doc/885698/ & https://indiankanoon.org/doc/1640523/ & https://indiankanoon.org/doc/169131/"
+    "title": "Evidence Of Cruelty Must Be Specific, Not General Narratives",
+    "description": "The Supreme Court reiterated that for a conviction under IPC Section 498A, the evidence of cruelty must be specific and not a general narrative of marital unhappiness. Vague and omnibus statements without clear instances of harassment, time, and place will not suffice. This maintains the high evidentiary standard required for criminal convictions.",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-ipc-section-498a-specific-evidence-cruelty-237500",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Breaking Up the HUF: Understanding Property Partition",
-    "description": "A Hindu Undivided Family (HUF) owns ancestral property, and its members (coparceners) have a birthright to it. Any coparcener, including daughters after the 2005 amendment, can demand a partition of the HUF property. This process divides the joint family property into individual shares, terminating the HUF status. Valuation of assets, liabilities, and equitable distribution are key challenges. Partition ensures that each member receives their rightful share, transforming joint ownership into separate, absolute ownership.",
-    "source": "Hindu Succession Act, 1956, Section 6",
-    "url": "https://indiankanoon.org/doc/171343/#section-6"
+    "title": "Mother-in-Law Cannot Be Prosecuted For 498A If Living Separately For Years",
+    "description": "A High Court quashed an FIR under IPC Section 498A against a mother-in-law who had been living separately from the couple for several years. Unless there is concrete evidence of her active involvement in the alleged cruelty despite physical separation, such distant relatives should not be implicated, preventing unnecessary harassment and abuse of process.",
+    "url": "https://www.livelaw.in/news-updates/mother-in-law-separate-living-498a-ipc-high-court-quashes-fir-238000",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Adultery: Still a Divorce Ground, No Longer a Crime",
-    "description": "While adultery was historically a criminal offense for men, the Supreme Court decriminalized it in 2018. However, it remains a valid ground for divorce under various personal laws (e.g., Hindu Marriage Act, Indian Divorce Act). If one spouse has voluntary sexual intercourse with someone other than their spouse, the aggrieved party can seek a divorce. The decriminalization means no criminal prosecution, but the civil remedy of divorce based on marital infidelity persists, protecting marital sanctity.",
-    "source": "Hindu Marriage Act, 1955, Section 13(1)(i); Indian Divorce Act, 1869; Supreme Court Judgment (Joseph Shine v. Union of India)",
-    "url": "https://indiankanoon.org/doc/885698/#section-13 & https://indiankanoon.org/doc/125304/"
+    "title": "Husband Can Face Abetment of Suicide Charge For Driving Wife To Despair",
+    "description": "If a husband's sustained, malicious conduct, mental torture, and harassment directly drive his wife to a state of despair leading to suicide, he can be charged under IPC Section 306 for abetment of suicide. Courts look for a direct nexus between the accused's actions and the victim's decision, holding perpetrators accountable for extreme marital cruelty.",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-abetment-of-suicide-section-306-ipc-marital-cruelty-238500",
+    "ipc_section": "IPC Section 306"
   },
   {
-    "title": "Forced into Marriage? Your Right to Annulment",
-    "description": "If a marriage was solemnized under force or coercion, it can be declared voidable under Indian law. The Hindu Marriage Act allows a petition for annulment if consent was obtained by force or fraud. The petition must be filed within one year of the force ceasing or the fraud being discovered. This provision protects individuals from being compelled into unwanted unions, ensuring that consent is freely given for a marriage to be legally and morally valid.",
-    "source": "Hindu Marriage Act, 1955, Section 12(1)(c)",
-    "url": "https://indiankanoon.org/doc/885698/#section-12"
+    "title": "Threats Made In Moment Of Anger Not Always Criminal Intimidation",
+    "description": "A High Court ruled that threats uttered in a fit of rage or during a heated argument, without a clear intention to carry them out or cause fear, may not automatically constitute criminal intimidation under IPC Section 506. The context, severity, and follow-up actions are crucial for determining criminal intent, distinguishing between outbursts and genuine threats.",
+    "url": "https://www.livelaw.in/news-updates/threats-moment-of-anger-section-506-ipc-criminal-intimidation-high-court-239000",
+    "ipc_section": "IPC Section 506"
   },
   {
-    "title": "Don't Go Alone: Accessing Legal Aid for Family Cases",
-    "description": "Many individuals facing family legal issues, especially women and children, cannot afford legal representation. The Legal Services Authorities Act, 1987, ensures free legal aid is available to eligible persons, including women, children, economically weaker sections, and victims of domestic violence. This aid covers legal advice, representation in court, and mediation services. Accessing legal aid ensures that financial constraints do not hinder anyone from seeking justice in crucial family matters like divorce, custody, or maintenance.",
-    "source": "Legal Services Authorities Act, 1987",
-    "url": "https://indiankanoon.org/doc/1359280/"
+    "title": "Woman Entitled To Stridhan From Deceased Husband's Family: Court",
+    "description": "A court affirmed that a woman retains her right to 'Stridhan' even after her husband's demise. If the deceased husband's family retains her Stridhan, they can be compelled to return it, and failure to do so could lead to charges under IPC Section 406. This ensures a woman's financial security and property rights are protected regardless of widowhood.",
+    "url": "https://www.livelaw.in/news-updates/woman-entitled-to-stridhan-deceased-husbands-family-section-406-ipc-239500",
+    "ipc_section": "IPC Section 406"
   },
   {
-    "title": "Special Needs, Special Rights: Protecting Children with Disabilities",
-    "description": "Children with disabilities have enhanced rights under various Indian laws. The Rights of Persons with Disabilities Act, 2016, ensures their right to education, equality, non-discrimination, and accessibility. They also have a clear right to maintenance from parents under Section 125 CrPC, even if they are adults, as long as they cannot maintain themselves due to their disability. These laws aim to integrate them into society, protect them from neglect, and ensure they receive necessary support and care.",
-    "source": "Rights of Persons with Disabilities Act, 2016; Code of Criminal Procedure, 1973, Section 125",
-    "url": "https://indiankanoon.org/doc/1715494/ & https://indiankanoon.org/doc/1727788/#section-125"
+    "title": "Fake Marriage To Get Visa Can Lead To Cheating & Bigamy Charges",
+    "description": "A case highlighted that entering into a 'fake' marriage solely to obtain a visa or residency in another country, while having a subsisting marriage, can lead to charges under IPC Section 420 (cheating) and potentially 494 (bigamy). Such acts, involving deception and legal fraud, are taken seriously by courts, safeguarding the sanctity of marriage.",
+    "url": "https://www.livelaw.in/news-updates/fake-marriage-visa-cheating-bigamy-section-420-494-ipc-240000",
+    "ipc_section": "IPC Section 420, IPC Section 494"
   },
   {
-    "title": "Single and Ready to Parent: Adoption for Individuals",
-    "description": "Indian law permits single individuals to adopt children. The Juvenile Justice (Care and Protection of Children) Act, 2015, allows single males to adopt a child of any gender, but single females are restricted to adopting a female child or a male child. They must meet specific eligibility criteria, including age and financial stability. This provision offers loving homes to children in need and enables individuals who may not be in a traditional marital setup to fulfill their desire for parenthood.",
-    "source": "Juvenile Justice (Care and Protection of Children) Act, 2015; CARA Guidelines",
-    "url": "https://indiankanoon.org/doc/106954277/"
+    "title": "Forensic Evidence Critical In Cases Of Suspected Dowry Death",
+    "description": "In instances of suspected dowry death under IPC Section 304B, particularly in cases of burning or poisoning, forensic evidence plays a pivotal role. Expert opinions on cause of death, burn patterns, or toxicological findings can be crucial in establishing the unnatural nature of death and linking it to cruelty. Courts rely heavily on such scientific findings.",
+    "url": "https://www.livelaw.in/news-updates/forensic-evidence-dowry-death-section-304b-ipc-unnatural-death-240500",
+    "ipc_section": "IPC Section 304B"
   },
   {
-    "title": "Support During the Fight: Interim Maintenance Rights",
-    "description": "During ongoing divorce or separation proceedings, a financially dependent spouse can seek 'interim maintenance' from the court. This temporary financial support ensures that the applicant can cover their basic needs and litigation expenses until a final decision is reached. The court assesses the income and assets of both parties to determine a just amount. This provision prevents economic hardship for the weaker spouse while the legal battle unfolds, ensuring access to justice.",
-    "source": "Hindu Marriage Act, 1955, Section 24; Code of Criminal Procedure, 1973, Section 125",
-    "url": "https://indiankanoon.org/doc/885698/#section-24 & https://indiankanoon.org/doc/1727788/#section-125"
+    "title": "Harassment During Divorce Proceedings Can Be Fresh Cruelty Under 498A",
+    "description": "A High Court ruled that acts of harassment or cruelty committed by the husband or his relatives during ongoing divorce proceedings can constitute 'cruelty' under IPC Section 498A, even if they occur after separation. The continuation of mental or physical abuse, causing distress, remains punishable, ensuring protection for women during contentious separations.",
+    "url": "https://www.livelaw.in/news-updates/harassment-divorce-proceedings-fresh-cruelty-section-498a-ipc-241000",
+    "ipc_section": "IPC Section 498A"
   },
   {
-    "title": "Talk It Out: The Role of Counselling in Family Cases",
-    "description": "Indian family courts heavily emphasize reconciliation and often mandate pre-litigation counselling or mediation in family disputes like divorce or separation. This non-adversarial approach aims to help couples resolve conflicts amicably, understand their differences, and explore possibilities of saving the marriage or reaching a mutually agreeable settlement on issues like child custody and maintenance. Counsellors facilitate dialogue, reducing emotional distress and potentially avoiding lengthy and costly court battles, prioritizing the family's well-being.",
-    "source": "Family Courts Act, 1984",
-    "url": "https://indiankanoon.org/doc/106338/"
+    "title": "Transferring Joint Bank Funds Without Consent: Criminal Breach of Trust?",
+    "description": "If a spouse unilaterally transfers funds from a joint bank account, especially if the funds are considered 'Stridhan' or jointly owned with clear understanding, it might lead to charges of criminal breach of trust under IPC Section 406. Courts examine the intent and nature of the funds, differentiating between joint account management and dishonest misappropriation.",
+    "url": "https://www.livelaw.in/news-updates/joint-bank-account-funds-transfer-criminal-breach-trust-section-406-ipc-241500",
+    "ipc_section": "IPC Section 406"
   },
   {
-    "title": "Mental Health and Marriage: Rights of an Unsound Spouse",
-    "description": "While incurable mental illness can be a ground for divorce under various personal laws (e.g., Hindu Marriage Act), the law also protects the rights of a mentally ill spouse. They are entitled to maintenance. If they cannot manage their affairs, a guardian or manager can be appointed by the court. The courts ensure that divorce based on mental illness is granted only after medical assessment and only if the condition is truly incurable and severe enough to prevent normal marital life, safeguarding vulnerable individuals.",
-    "source": "Hindu Marriage Act, 1955, Section 13(1)(iii); Mental Healthcare Act, 2017",
-    "url": "https://indiankanoon.org/doc/885698/#section-13 & https://indiankanoon.org/doc/141444161/"
+    "title": "Bigamy Conviction Requires Proof Of Ceremonial Marriage, Not Just Co-habitation",
+    "description": "A court reiterated that for a conviction under IPC Section 494 for bigamy, the prosecution must provide irrefutable evidence of the ceremonial performance of the second marriage. Mere co-habitation or treating someone as a spouse is not sufficient. This ensures that the severe criminal charge is based on formal legal acts rather than informal relationships.",
+    "url": "https://www.livelaw.in/news-updates/bigamy-ceremonial-marriage-proof-section-494-ipc-242000",
+    "ipc_section": "IPC Section 494"
   },
   {
-    "title": "Marrying Abroad? Your Rights Under the Foreign Marriage Act",
-    "description": "The Foreign Marriage Act, 1969, governs marriages solemnized outside India involving at least one Indian citizen. It allows an Indian citizen to marry a foreign national or another Indian citizen in a foreign country by complying with certain procedures, including giving notice to the Marriage Officer at the Indian Embassy/Consulate. This Act ensures legal validity of such marriages in India, offering a streamlined process and preventing complications related to marital status, divorce, and inheritance for Indians living overseas.",
-    "source": "Foreign Marriage Act, 1969",
-    "url": "https://indiankanoon.org/doc/169131/"
+    "title": "Attempt To Suppress Evidence In Dowry Death Case Is Serious Offense",
+    "description": "Any attempt to suppress evidence, tamper with the crime scene, or mislead investigation in a dowry death case can invite additional charges under various IPC sections related to obstructing justice. Courts take a very stern view of such actions, ensuring that justice is not thwarted by attempts to cover up crimes related to dowry demands and harassment.",
+    "url": "https://www.livelaw.in/news-updates/suppress-evidence-dowry-death-obstruction-justice-ipc-242500",
+    "ipc_section": "IPC Section 201"
   },
   {
-    "title": "Grandparents' Role: Custody and Visitation Rights",
-    "description": "While parents are natural guardians, Indian courts increasingly recognize the significant role of grandparents in a child's life, especially in cases of parental death, separation, or neglect. Although not explicitly codified in many personal laws, grandparents can petition for custody or visitation rights, with the court prioritizing the child's welfare and emotional well-being. Judges consider the child's bond with grandparents and the stability they can offer, often granting visitation rights to maintain familial connections vital for the child's development.",
-    "source": "Guardian and Wards Act, 1890; various High Court and Supreme Court judgments",
-    "url": "https://indiankanoon.org/doc/1359280/"
+    "title": "False Allegations Of Sexual Impotency As Cruelty Under 498A",
+    "description": "A High Court ruled that making false and malicious allegations of sexual impotency against a husband can amount to 'cruelty' under IPC Section 498A, causing immense mental agony and humiliation. While the provision typically protects women, courts recognize that men can also be victims of mental cruelty. This ensures gender-neutral application of justice.",
+    "url": "https://www.livelaw.in/news-updates/false-impotency-allegations-cruelty-section-498a-ipc-husband-delhi-high-court-243000",
+    "ipc_section": "IPC Section 498A"
+  },
+  {
+    "title": "Dowry Article Lists Are Crucial Evidence In 406 Cases",
+    "description": "When claiming return of 'Stridhan' under IPC Section 406, detailed lists of dowry articles and gifts, especially those prepared at the time of marriage, serve as crucial evidence. Courts look for comprehensive and verifiable documentation to ascertain the property owned by the wife and subsequently misappropriated, strengthening her claim for justice.",
+    "url": "https://www.livelaw.in/news-updates/dowry-article-lists-evidence-section-406-ipc-stridhan-return-243500",
+    "ipc_section": "IPC Section 406"
+  },
+  {
+    "title": "Physical Violence In Presence Of Children Constitutes Cruelty",
+    "description": "A court emphasized that perpetrating physical violence or domestic abuse in the presence of children can constitute aggravated 'cruelty' under IPC Section 498A, as it causes severe mental trauma to them. Courts consider the ripple effect of domestic violence, extending beyond the immediate victim to impact the entire family's well-being.",
+    "url": "https://www.livelaw.in/news-updates/physical-violence-children-cruelty-section-498a-ipc-domestic-abuse-244000",
+    "ipc_section": "IPC Section 498A"
+  },
+  {
+    "title": "Pre-Planned Suicide Due To Continuous Harassment: Abetment Likely",
+    "description": "If evidence suggests a wife's suicide was a result of continuous, deliberate harassment and mental torture by the husband and in-laws, making life unbearable, then a charge of abetment of suicide under IPC Section 306 is more likely to succeed. The 'active instigation' element can be inferred from the persistent, cruel environment created.",
+    "url": "https://www.livelaw.in/news-updates/pre-planned-suicide-continuous-harassment-abetment-section-306-ipc-244500",
+    "ipc_section": "IPC Section 306"
+  },
+  {
+    "title": "Wife's Relatives Also Liable For Dowry Demands: SC",
+    "description": "The Supreme Court clarified that dowry demands and related cruelty are not solely attributable to the husband's family. If the wife's own relatives are found to be instigating or participating in dowry demands (e.g., from the groom's side in an reverse dowry situation), they too can be held liable under relevant sections like IPC 498A. This ensures comprehensive accountability.",
+    "url": "https://www.livelaw.in/top-stories/wife-relatives-dowry-demands-liability-ipc-section-498a-245000",
+    "ipc_section": "IPC Section 498A"
+  },
+  {
+    "title": "Remarriage Of Widow Does Not Extinguish Right To Stridhan",
+    "description": "A High Court ruled that a widow's right to her 'Stridhan' (absolute property) does not extinguish upon her remarriage. She remains the rightful owner, and if her first husband's family retains it, they can be prosecuted under IPC Section 406. This judgment upholds a woman's fundamental property rights, irrespective of her marital transitions.",
+    "url": "https://www.livelaw.in/news-updates/remarriage-widow-stridhan-right-section-406-ipc-245500",
+    "ipc_section": "IPC Section 406"
+  },
+  {
+    "title": "Evidence of Injuries Not Always Required for 498A Conviction",
+    "description": "A court clarified that physical injuries are not a mandatory prerequisite for a conviction under IPC Section 498A. Mental cruelty, harassment causing grave psychological distress, or attempts to compel wrongful property demands can suffice. This emphasizes the broad scope of 'cruelty' encompassing emotional and financial abuse, not just visible physical harm.",
+    "url": "https://www.livelaw.in/news-updates/evidence-injuries-not-required-498a-conviction-mental-cruelty-246000",
+    "ipc_section": "IPC Section 498A"
+  },
+  {
+    "title": "Using False Identity For Marriage Can Lead To Cheating Charge",
+    "description": "If one spouse enters into a marriage by concealing their true identity, marital status, or other crucial facts, this deception can lead to charges under IPC Section 420 (cheating). The consent of the other spouse for marriage is deemed to have been obtained fraudulently, making the marriage voidable and the perpetrator criminally liable for misrepresentation.",
+    "url": "https://www.livelaw.in/news-updates/false-identity-marriage-cheating-section-420-ipc-fraudulent-consent-246500",
+    "ipc_section": "IPC Section 420"
+  },
+  {
+    "title": "Threatening To Leak Private Photos: Criminal Intimidation & More",
+    "description": "Threatening to leak private photos or videos of a spouse, particularly in marital disputes, constitutes severe criminal intimidation under IPC Section 506 and also offenses under IPC 354C (voyeurism) or IT Act. Courts take a very grave view of such blackmail, ensuring perpetrators face strict legal consequences for violating privacy and causing distress.",
+    "url": "https://www.livelaw.in/news-updates/threatening-leak-private-photos-criminal-intimidation-section-506-ipc-354c-247000",
+    "ipc_section": "IPC Section 506, IPC Section 354C"
+  },
+  {
+    "title": "Husband Forcing Abortion On Wife Could Be Cruelty Or Grievous Hurt",
+    "description": "If a husband forces his wife to undergo an abortion against her will, it can be considered severe cruelty under IPC Section 498A. Depending on the circumstances and medical consequences, it could also potentially fall under IPC Section 313 (causing miscarriage without woman's consent) or 325 (grievous hurt), highlighting bodily autonomy in family law.",
+    "url": "https://www.livelaw.in/news-updates/husband-forcing-abortion-cruelty-section-498a-ipc-grievous-hurt-247500",
+    "ipc_section": "IPC Section 498A, IPC Section 313"
+  },
+  {
+    "title": "Financial Dependence Used To Harass Is Cruelty Under 498A",
+    "description": "A court recently held that exploiting a wife's financial dependence to harass her, control her movements, or deny her basic necessities can be considered 'cruelty' under IPC Section 498A. This sheds light on economic abuse as a subtle yet powerful form of marital torture, providing legal recourse for victims who are financially vulnerable.",
+    "url": "https://www.livelaw.in/news-updates/financial-dependence-harassment-cruelty-section-498a-ipc-economic-abuse-248000",
+    "ipc_section": "IPC Section 498A"
+  },
+  {
+    "title": "Bigamy With Minor As Second Wife: Aggravated Offense",
+    "description": "If a person commits bigamy under IPC Section 494 and the second 'wife' is a minor, the offense becomes significantly aggravated. Additional charges under POCSO Act or for child marriage may also be invoked, leading to much harsher penalties. This underscores the severe legal consequences of exploiting minors in the context of bigamous relationships.",
+    "url": "https://www.livelaw.in/news-updates/bigamy-minor-second-wife-pocso-child-marriage-section-494-ipc-248500",
+    "ipc_section": "IPC Section 494, POCSO Act"
+  },
+  {
+    "title": "Parental Interference Driving Couple To Suicide: Abetment Charge",
+    "description": "In tragic cases where continuous and severe parental interference, harassment, or opposition to an adult couple's relationship drives them to commit suicide, the parents could potentially face charges of abetment of suicide under IPC Section 306. Courts examine the direct and proximate link between the parental actions and the extreme step taken by the couple.",
+    "url": "https://www.livelaw.in/news-updates/parental-interference-suicide-abetment-section-306-ipc-adult-couple-249000",
+    "ipc_section": "IPC Section 306"
+  },
+  {
+    "title": "Husband Falsely Accusing Wife's Family Of Dowry Can Face Counter-Charges",
+    "description": "If a husband or his family fabricates false accusations of dowry demands against the wife's family (e.g., claiming they didn't provide enough), it can backfire. Such malicious prosecution can lead to counter-charges for defamation (IPC 500) or other relevant sections, emphasizing that legal provisions meant to protect should not be used for harassment.",
+    "url": "https://www.livelaw.in/news-updates/husband-false-dowry-accusations-counter-charges-defamation-ipc-500-249500",
+    "ipc_section": "IPC Section 500"
   }
 ]

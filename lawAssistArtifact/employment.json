@@ -1,350 +1,302 @@
 [
   {
-    "title": "Fair Pay: Your Right to Minimum Wage",
-    "description": "Every worker in India is guaranteed a minimum wage for their labor. Employers cannot pay less than the rates set by the government, which vary by state and type of work, ensuring a basic standard of living. This law protects workers from exploitation and ensures a baseline income. If your employer pays below the minimum wage, you have the right to claim the difference, potentially with additional penalties for the employer, upholding the principle of equitable remuneration for work done.",
-    "source": "The Minimum Wages Act, 1948 (Section 3, 4, 12)",
-    "url": "https://labour.gov.in/sites/default/files/TheMinimumWagesAct1948.pdf"
+    "title": "Underpaid? Know Your Right to Fair Minimum Wages",
+    "description": "Every employee in India is legally entitled to a minimum wage, which varies by state and industry. If your employer pays less than the mandated amount, you have the right to claim the difference. This ensures fair living standards and prevents exploitation.",
+    "url": "https://www.livelaw.in/labour-law/minimum-wages-code-on-wages-supreme-court-235738",
+    "ipc_section": "The Code on Wages, 2019, Section 9"
   },
   {
-    "title": "Get Paid On Time: Know Your Wage Payment Rights",
-    "description": "Your employer must pay your wages on time. For establishments with less than 1000 employees, wages must be disbursed before the 7th day of the next month. For larger establishments, the deadline is the 10th. Delaying payments or making arbitrary deductions is strictly illegal. If your employer fails to pay you within the stipulated time, you can file a complaint to recover your dues, and potentially claim compensation, ensuring timely access to your earned income.",
-    "source": "The Payment of Wages Act, 1936 (Section 5, 15)",
-    "url": "https://labour.gov.in/sites/default/files/ThePaymentofWagesAct1936.pdf"
+    "title": "Working Extra? Demand Your Due Overtime Compensation",
+    "description": "If you work beyond your standard working hours, your employer must pay you overtime, typically at twice the ordinary rate of wages. Maintaining accurate records of your extra hours is crucial to claiming your rightful compensation and preventing wage theft.",
+    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1179068/overtime-under-indian-labour-laws",
+    "ipc_section": "The Code on Wages, 2019, Section 14"
   },
   {
-    "title": "Beyond Working Hours: Your Right to Overtime Pay",
-    "description": "If your employer requires you to work beyond the standard working hours, typically 8 or 9 hours a day or 48 hours a week, you are legally entitled to overtime pay. This is usually calculated at twice your ordinary rate of wages. Employers cannot compel you to work excessive overtime, ensuring fair compensation for extra effort. This right discourages overwork and promotes a healthier work-life balance for all employees.",
-    "source": "The Factories Act, 1948 (Section 59) / State Shops and Establishments Acts",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Delayed Salary? Know Your Right to Timely Wage Payment",
+    "description": "Employers are legally obligated to pay wages on time, usually before the 7th or 10th day of the succeeding month, depending on the establishment's size. Persistent delays in salary payment can lead to legal action against the employer and compensation claims for employees.",
+    "url": "https://www.business-standard.com/india-news/delay-in-payment-of-wages-could-attract-imprisonment-for-employers-120021901458_1.html",
+    "ipc_section": "The Code on Wages, 2019, Section 15"
   },
   {
-    "title": "Secure Your Future: Understanding Your PF Rights",
-    "description": "If you work in an establishment with 20 or more employees, your employer must contribute to your Employees' Provident Fund (EPF). Both you and your employer contribute a percentage of your salary (currently 12%) to this fund, which acts as a crucial retirement saving. This fund provides a lump sum payment upon retirement, resignation, or other specified events, ensuring significant financial security for workers and their families in the long term.",
-    "source": "The Employees' Provident Funds and Miscellaneous Provisions Act, 1952 (Section 6)",
-    "url": "https://www.epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/EPFAct1952.pdf"
+    "title": "Unfair Deductions? Understand Your Wage Protection Rights",
+    "description": "Your employer cannot make arbitrary deductions from your salary. Only specific deductions like provident fund, income tax, or authorized advances are permissible. If unlawful deductions occur, you have the right to challenge them and recover the withheld amounts.",
+    "url": "https://taxguru.in/corporate-law/deduction-wages-section-7-payment-wages-act-1936.html",
+    "ipc_section": "The Code on Wages, 2019, Section 18"
   },
   {
-    "title": "Healthcare & Support: Your ESI Benefits Explained",
-    "description": "Employees earning up to a certain wage limit (currently Rs. 21,000 per month) in covered establishments are entitled to comprehensive ESI benefits. This scheme provides medical care for employees and their families, along with cash benefits during sickness, maternity, or injury sustained during employment. Both employer and employee contribute to this social security scheme, ensuring access to essential healthcare and financial support during times of need, safeguarding worker well-being.",
-    "source": "The Employees' State Insurance Act, 1948 (Section 46)",
-    "url": "https://www.esic.nic.in/attachments/act/ESI_Act_1948_as_amended_upto_2016.pdf"
+    "title": "Equal Work, Equal Pay: Fight Gender Wage Discrimination",
+    "description": "Indian law prohibits discrimination in wages based on gender. If men and women perform the same work or work of a similar nature, they must receive equal remuneration. Report any disparity to ensure fair pay practices and promote workplace equality.",
+    "url": "https://www.barandbench.com/columns/equal-remuneration-for-equal-work-the-code-on-wages",
+    "ipc_section": "The Code on Wages, 2019, Section 4"
   },
   {
-    "title": "Loyalty Bonus: Your Right to Gratuity",
-    "description": "Gratuity is a lump sum payment made by an employer to an employee as a token of appreciation for long and meritorious service. You are generally eligible for gratuity if you have completed at least five years of continuous service with an organization. The amount is calculated based on your last drawn salary and total years of service. It's a crucial post-employment benefit, providing significant financial relief and recognition upon leaving service.",
-    "source": "The Payment of Gratuity Act, 1972 (Section 4)",
-    "url": "https://labour.gov.in/sites/default/files/ThePaymentofGratuityAct1972.pdf"
+    "title": "Expecting? Know Your Maternity Leave & Benefits",
+    "description": "Pregnant employees are entitled to 26 weeks of paid maternity leave, along with other benefits like medical bonus and protection against dismissal. These provisions ensure financial security and health for mothers and newborns, promoting women's participation in the workforce.",
+    "url": "https://www.india.gov.in/spotlight/maternity-benefit-amendment-act-2017",
+    "ipc_section": "The Maternity Benefit Act, 1961, Section 5"
   },
   {
-    "title": "Support for New Mothers: Understanding Maternity Leave",
-    "description": "Pregnant women employees are entitled to paid maternity leave. Currently, this leave is 26 weeks, with up to 8 weeks allowed before the expected delivery date and the remainder post-delivery. Employers cannot dismiss or change the terms of employment for a woman on maternity leave. This right supports women's health, childcare, and prevents discrimination due to pregnancy, promoting gender equality and ensuring smooth reintegration into the workforce.",
-    "source": "The Maternity Benefit Act, 1961 (Section 5)",
-    "url": "https://labour.gov.in/sites/default/files/MaternityBenefitAct1961_0.pdf"
+    "title": "Harassment at Work? Speak Up & Seek Justice Under POSH",
+    "description": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, protects women from sexual harassment. Every organization must have an Internal Complaints Committee (ICC) to address complaints confidentially. Reporting ensures a safe and respectful work environment for all.",
+    "url": "https://wcd.nic.in/act/sexual-harassment-women-workplace-prevention-prohibition-and-redressal-act-2013",
+    "ipc_section": "POSH Act, 2013, Section 3"
   },
   {
-    "title": "Safe Workplace: Your Right Against Sexual Harassment",
-    "description": "Every employee has the right to a workplace free from sexual harassment. The law mandates employers to establish an Internal Complaints Committee (ICC) to address such complaints. Any unwelcome physical, verbal, or non-verbal conduct of a sexual nature is prohibited. If you experience harassment, you can approach the ICC, which must investigate promptly and confidentially. This ensures a safe, dignified, and inclusive environment for all, protecting employees from distress and exploitation.",
-    "source": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013 (Section 3, 4)",
-    "url": "https://wcd.nic.in/sites/default/files/Sexual%20Harassment%20at%20Workplace%20Bill_0.pdf"
+    "title": "Secure Your Future: Understand Your PF Rights",
+    "description": "Your employer is legally required to contribute to your Employees' Provident Fund (EPF) account, matching your contribution. This fund provides a crucial social security net for retirement. Ensure regular contributions are made and track your EPF balance.",
+    "url": "https://www.epfindia.gov.in/site_en/epf_schemes.php",
+    "ipc_section": "The Employees' Provident Funds and Miscellaneous Provisions Act, 1952, Section 6"
   },
   {
-    "title": "Fair Pay for Equal Work: Gender Equality in Wages",
-    "description": "The law strictly prohibits discrimination in wages or recruitment based on gender. Employers must pay equal remuneration to men and women workers for the same work or work of a similar nature. This means if you perform the same duties and responsibilities as a colleague of the opposite gender, you should receive the same pay. This right aims to eliminate gender-based pay gaps, promote fairness, and ensure equal opportunities for all workers.",
-    "source": "The Equal Remuneration Act, 1976 (Section 4)",
-    "url": "https://labour.gov.in/sites/default/files/EqualRemunerationAct1976.pdf"
+    "title": "Healthcare at Hand: Your ESI Benefits Explained",
+    "description": "Employees earning below a certain wage limit are covered under the Employees' State Insurance (ESI) scheme, providing medical benefits for themselves and their families. This includes medical treatment, sickness benefits, and maternity benefits, ensuring comprehensive healthcare support.",
+    "url": "https://www.esic.gov.in/benefits",
+    "ipc_section": "The Employees' State Insurance Act, 1948, Section 38"
   },
   {
-    "title": "Layoffs & Your Rights: Understanding Retrenchment",
-    "description": "If your employer decides to downsize or close a part of the business, leading to your termination (retrenchment), there are specific rules. You are entitled to a notice period or pay in lieu thereof, and compensation based on your years of service. Employers must also generally follow the 'last in, first out' (LIFO) principle in certain cases. This ensures that employees are not dismissed arbitrarily and receive some financial cushion during job loss.",
-    "source": "The Industrial Disputes Act, 1947 (Section 25F)",
-    "url": "https://labour.gov.in/sites/default/files/IndustrialDisputesAct1947.pdf"
+    "title": "Leaving Your Job? Don't Forget Your Gratuity Rights",
+    "description": "Upon completing five years of continuous service, employees are entitled to gratuity payment upon resignation, retirement, or termination. This lump sum is a token of appreciation for long service. Ensure you receive your due gratuity as per law.",
+    "url": "https://www.indiatvnews.com/business/news/gratuity-rules-calculation-eligibility-income-tax-on-gratuity-salary-576632",
+    "ipc_section": "The Payment of Gratuity Act, 1972, Section 4"
   },
   {
-    "title": "Unite and Bargain: Your Right to Form a Union",
-    "description": "Workers have the fundamental right to form and join trade unions of their choice. These unions act as collective voices to negotiate with employers on matters like wages, working conditions, and grievances. Employers cannot discriminate against or dismiss employees for legitimate union activities. This right empowers workers to protect their interests, ensure fair treatment, and achieve better conditions through collective bargaining and solidarity, safeguarding their collective well-being.",
-    "source": "The Trade Unions Act, 1926 (Section 8)",
-    "url": "https://labour.gov.in/sites/default/files/TheTradeUnionsAct1926.pdf"
+    "title": "Annual Bonus: Know Your Right to Profit Sharing",
+    "description": "Certain establishments are legally obligated to pay an annual bonus to employees earning below a specified wage limit. This bonus is linked to the profits or productivity of the organization. Understand your eligibility and claim your rightful share.",
+    "url": "https://www.business-standard.com/finance/news/what-are-the-rules-for-paying-bonus-to-employees-119100700147_1.html",
+    "ipc_section": "The Payment of Bonus Act, 1965, Section 8"
   },
   {
-    "title": "No Child's Play: The Ban on Child Labour",
-    "description": "The law strictly prohibits the employment of children below 14 years of age in any occupation or process. Adolescents (14-18 years) can only work in non-hazardous occupations, excluding those specified as hazardous. This ensures children receive education and a safe upbringing, free from exploitation and harmful work. Anyone employing a child in violation of this law faces severe penalties, safeguarding the future generation and upholding their right to childhood.",
-    "source": "The Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 (Section 3)",
-    "url": "https://labour.gov.in/sites/default/files/ChildLabourAct1986.pdf"
+    "title": "Job Termination? Demand Your Notice Period or Pay in Lieu",
+    "description": "Employers must provide a stipulated notice period before terminating an employee, or pay wages in lieu thereof. This allows employees time to seek new employment. Unfair termination without notice or due process can be legally challenged.",
+    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1324886/all-about-notice-period",
+    "ipc_section": "The Industrial Relations Code, 2020, Section 67"
   },
   {
-    "title": "Workplace Safety: Your Right to a Safe Environment",
-    "description": "Employers in factories are legally obligated to provide a safe and healthy working environment. This includes proper ventilation, lighting, sanitation, and essential protective equipment. Machinery must be guarded, and adequate first-aid facilities must be available for all workers. Workers have the right to refuse work that poses immediate and serious danger. This ensures that employees are protected from accidents and occupational diseases, prioritizing their health and safety.",
-    "source": "The Factories Act, 1948 (Sections 11-41)",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Retrenched? Know Your Compensation Rights",
+    "description": "If your employer downsizes and retrenches you, you are legally entitled to compensation. This includes notice pay and a specified amount for each year of service. Ensure proper calculation and timely payment of your retrenchment benefits.",
+    "url": "https://www.lexology.com/library/detail.aspx?g=5d4872ec-5573-4f05-8740-d9d30084f72f",
+    "ipc_section": "The Industrial Relations Code, 2020, Section 70"
   },
   {
-    "title": "Time Off: Your Right to Earned Leave",
-    "description": "Every employee is entitled to annual leave with wages after a certain period of continuous service, typically 240 days in a year for factory workers. The number of leave days accrued varies, but it's usually one day for every 20 days of work. This paid leave allows employees to rest, recuperate, and attend to personal matters without loss of pay, promoting overall well-being and productivity. It's a fundamental right for worker rejuvenation.",
-    "source": "The Factories Act, 1948 (Section 79) / State Shops and Establishments Acts",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Layoff Without Pay? Understand Your Compensation Claims",
+    "description": "In case of a temporary layoff due to operational reasons, workers are entitled to compensation for the period of layoff. Employers cannot simply deny wages during such periods. Know your rights to secure your income during temporary unemployment.",
+    "url": "https://indiankanoon.org/doc/87869614/",
+    "ipc_section": "The Industrial Relations Code, 2020, Section 69"
   },
   {
-    "title": "Fair Dismissal: Your Right to Notice Period",
-    "description": "Unless dismissed for gross misconduct, employees are generally entitled to a notice period before their employment is terminated. The length of the notice period can be specified in the employment contract or by law (e.g., one month for industrial workers). If the employer wishes to terminate immediately, they must pay salary in lieu of the notice period. This provides crucial time for the employee to seek new employment, ensuring a smoother transition.",
-    "source": "Industrial Employment (Standing Orders) Act, 1946 (Schedule I, Clause 13) / Industrial Disputes Act, 1947",
-    "url": "https://labour.gov.in/sites/default/files/IndustrialEmploymentStandingOrdersAct1946.pdf"
+    "title": "Victim of Unfair Practices? Employees Have Rights Too!",
+    "description": "Employers cannot engage in unfair labour practices like dismissing employees for union activities, coercing them, or making false promises. If you face such actions, you can raise a dispute and seek redressal through labour authorities and courts.",
+    "url": "https://www.livelaw.in/tags/unfair-labour-practice",
+    "ipc_section": "The Industrial Relations Code, 2020, Section 2(zl) & Fifth Schedule"
   },
   {
-    "title": "Due Process: Your Rights in Disciplinary Actions",
-    "description": "Before an employer can dismiss or take serious disciplinary action against an employee for misconduct, a fair inquiry must be conducted. The employee has the right to be informed of the charges, present their defense, and be heard. This process ensures natural justice and prevents arbitrary dismissals. Without a proper inquiry, the dismissal can be challenged as unfair and illegal, protecting employees from unjust punitive measures.",
-    "source": "Industrial Employment (Standing Orders) Act, 1946 (Schedule I, Clause 14) / Principles of Natural Justice",
-    "url": "https://labour.gov.in/sites/default/files/IndustrialEmploymentStandingOrdersAct1946.pdf"
+    "title": "Strength in Unity: Your Right to Form Trade Unions",
+    "description": "Employees have a fundamental right to form and join trade unions to collectively bargain for better working conditions and wages. Employers cannot obstruct this right or discriminate against union members, fostering a democratic workplace.",
+    "url": "https://labour.gov.in/labour-laws-regulations/labour-laws-and-acts/trade-unions-act-1926",
+    "ipc_section": "The Trade Unions Act, 1926, Section 4"
   },
   {
-    "title": "Contract Workers' Rights: Fair Treatment and Pay",
-    "description": "Contract laborers, though employed by a contractor, are entitled to certain protections. If they perform the same or similar work as regular employees of the principal employer, they should receive the same wages and working conditions. The principal employer is also responsible for ensuring compliance with labor laws if the contractor fails to do so. This prevents exploitation of contract workers and ensures equity in remuneration and benefits.",
-    "source": "The Contract Labour (Regulation and Abolition) Act, 1970 (Section 21)",
-    "url": "https://labour.gov.in/sites/default/files/ContractLabourAct1970.pdf"
+    "title": "No Child's Play: End Child Labour, Know the Law",
+    "description": "The law strictly prohibits the employment of children below 14 years in any occupation and adolescents (14-18 years) in hazardous occupations. Report any instances of child labour to authorities to protect children's right to education and a safe childhood.",
+    "url": "https://www.india.gov.in/child-and-adolescent-labour-prohibition-and-regulation-act-1986",
+    "ipc_section": "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986, Section 3"
   },
   {
-    "title": "Freedom from Debt: Ban on Bonded Labour",
-    "description": "Bonded labor, where a person is forced to work to repay a debt, is absolutely prohibited and illegal in India. No person can be compelled to provide labor or service by reason of any debt. Any agreement for bonded labor is void, and those practicing it face severe legal penalties. This law upholds human dignity and freedom, ensuring no one is exploited in such a manner, a cornerstone of fundamental human rights.",
-    "source": "The Bonded Labour System (Abolition) Act, 1976 (Section 4)",
-    "url": "https://labour.gov.in/sites/default/files/BondedLabourSystemAct1976.pdf"
+    "title": "Safety First: Your Right to a Hazard-Free Workplace",
+    "description": "Employers are legally bound to provide a safe and healthy working environment, including proper machinery, protective equipment, and safety training. If your workplace is unsafe, you have the right to report hazards and demand corrective action.",
+    "url": "https://oshindia.com/blogs/news/osh-india-the-occupational-safety-health-and-working-conditions-code-2020",
+    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 14"
   },
   {
-    "title": "Workplace Equality: No Room for Discrimination",
-    "description": "While specific laws address gender discrimination, the spirit of Indian labor law and constitutional principles generally prohibit discrimination in employment based on religion, race, caste, sex, descent, place of birth, residence, or any of them. Employers should provide equal opportunities to all individuals. Though specific comprehensive anti-discrimination employment law is evolving, these principles uphold fairness and justice, ensuring all workers are treated equally and given a fair chance.",
-    "source": "Constitution of India (Article 14, 15, 16) / Various Labour Acts",
-    "url": "https://www.india.gov.in/my-government/constitution-india/constitution-india-full"
+    "title": "No Endless Shifts: Know Your Maximum Working Hours",
+    "description": "Laws limit the maximum daily and weekly working hours for employees, typically 9 hours a day and 48 hours a week. Employers cannot force you to work excessively long hours without your consent and without paying due overtime.",
+    "url": "https://www.lexology.com/library/detail.aspx?g=e6e8c8ac-f19e-4a69-906d-e97576a382e7",
+    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 25"
   },
   {
-    "title": "Voice Your Concerns: Your Right to Grievance Redressal",
-    "description": "Employees have the right to raise grievances or complaints related to their employment. Many establishments are required to have a formal grievance redressal mechanism or committee in place. This ensures that employee concerns, whether about working conditions, wages, or unfair treatment, are heard and addressed promptly and fairly. Knowing this mechanism helps resolve issues internally and avoid larger disputes, fostering a harmonious and productive work environment for everyone.",
-    "source": "The Industrial Disputes Act, 1947 (Section 9C)",
-    "url": "https://labour.gov.in/sites/default/files/IndustrialDisputesAct1947.pdf"
+    "title": "Need a Break? Claim Your Annual Leave with Wages",
+    "description": "Employees are entitled to a certain number of paid annual leave days after a specified period of service. This allows for rest and rejuvenation without loss of pay. Ensure your leave balance is accurately maintained and utilized.",
+    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1098480/leave-laws-in-india-an-overview",
+    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 30"
   },
   {
-    "title": "Remote Work Rights: Emerging Policies for WFH",
-    "description": "While not a standalone act, the government is framing policies and guidelines for work-from-home arrangements, especially after the pandemic. These guidelines aim to clarify working hours, overtime, leave, and ensure employer responsibility for providing necessary equipment and maintaining employee well-being in remote setups. Though still evolving, these are crucial for protecting rights in the changing work landscape, ensuring that remote work doesn't compromise employee welfare or legal entitlements.",
-    "source": "Draft Model Standing Orders for Services Sector, 2020 (Clause 39, Schedule I, Draft Model Standing Orders)",
-    "url": "https://labour.gov.in/sites/default/files/draft_model_standing_orders_for_service_sector.pdf"
+    "title": "Your Right to Rest: Weekly Holiday Entitlement",
+    "description": "Every employee is entitled to at least one day of weekly rest, usually Sunday, without any deduction in wages. This ensures workers get adequate time off to recover and maintain well-being, crucial for productivity and health.",
+    "url": "https://www.indiacode.nic.in/handle/123456789/2202?sam_handle=123456789/1362",
+    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 26"
   },
   {
-    "title": "Speak Up: Your Right as a Whistleblower",
-    "description": "Employees who report corruption, abuse of power, or other wrongdoings within their organization are protected under the Whistleblowers Protection Act. This law aims to safeguard individuals from victimisation or retaliation for disclosing information in the public interest. It encourages transparency and accountability by ensuring that those who expose misconduct are not penalized for their courageous actions, fostering a culture of integrity and ethical conduct within organizations.",
-    "source": "The Whistleblowers Protection Act, 2014 (Section 3, 6)",
-    "url": "https://legislative.gov.in/sites/default/files/A2014-17.pdf"
+    "title": "Contract Workers' Rights: Equal Pay, Equal Respect",
+    "description": "Contract labourers performing similar work as regular employees are entitled to similar wages and benefits. The principal employer and contractor are jointly responsible for ensuring their welfare. Fight against exploitation and demand fair treatment.",
+    "url": "https://www.livelaw.in/news-updates/contract-labour-regulation-and-abolition-act-1970-prohibits-contract-labour-in-perennial-jobs-madras-high-court-238479",
+    "ipc_section": "The Contract Labour (Regulation & Abolition) Act, 1970, Section 21"
   },
   {
-    "title": "Share the Success: Your Right to Annual Bonus",
-    "description": "Employees earning up to a certain salary limit (currently Rs. 21,000 per month) in establishments with 20 or more persons are eligible for an annual bonus. This is typically linked to the profits of the company and ranges from 8.33% to 20% of the salary or wage earned by the employee in the accounting year. This encourages productivity, allows employees to share in the company's prosperity, and serves as an additional incentive for their hard work.",
-    "source": "The Payment of Bonus Act, 1965 (Section 10)",
-    "url": "https://labour.gov.in/sites/default/files/ThePaymentofBonusAct1965.pdf"
-  },
-  {
-    "title": "Press Freedom, Fair Pay: Rights of Working Journalists",
-    "description": "Working journalists, and other newspaper employees, have specific legal protections regarding their wages, working conditions, and termination. Acts ensure fair wages, reasonable hours of work, and appropriate leave entitlements, and also provide for gratuity and retrenchment benefits. These provisions acknowledge the unique nature of their profession and aim to safeguard their employment stability and financial well-being, recognizing their vital role in society and ensuring their fair treatment.",
-    "source": "The Working Journalists and Other Newspaper Employees (Conditions of Service) and Miscellaneous Provisions Act, 1955 (Section 5, 11A)",
-    "url": "https://legislative.gov.in/sites/default/files/A1955-45.pdf"
-  },
-  {
-    "title": "Learn and Earn: Rights of Apprentices",
-    "description": "Apprentices are individuals undergoing structured training in an industry or establishment. They are entitled to a stipend, regulated working hours, and proper training under qualified supervision. Employers must ensure their safety and welfare during the apprenticeship period. While not regular employees, apprentices have clear rights ensuring they receive fair treatment and a valuable learning experience without exploitation, preparing them effectively for future employment opportunities and skill development.",
-    "source": "The Apprentices Act, 1961 (Section 13, 16)",
-    "url": "https://labour.gov.in/sites/default/files/TheApprenticesAct1961.pdf"
-  },
-  {
-    "title": "Migrant Worker Safeguards: Protecting Those Who Travel for Work",
-    "description": "Inter-state migrant workmen, recruited in one state for employment in another, are protected under specific laws. Employers and contractors must provide them with a displacement allowance, journey allowance, and suitable living conditions. They are also entitled to minimum wages, timely payment, and other benefits like ESI/PF. This law aims to prevent exploitation of vulnerable migrant workers, ensuring they receive dignified working conditions and fair treatment, wherever they are employed across states.",
-    "source": "The Inter-State Migrant Workmen (Regulation of Employment and Conditions of Service) Act, 1979 (Section 13)",
-    "url": "https://labour.gov.in/sites/default/files/InterStateMigrantWorkmenAct1979.pdf"
-  },
-  {
-    "title": "No Forced Labour: Your Right to Choose Work",
-    "description": "The Constitution of India explicitly prohibits forced labour. No person can be compelled to work against their will, whether for free or for inadequate remuneration. This includes practices like 'begar' (involuntary work without payment) and other forms of forced service. This fundamental right ensures that individuals have the freedom to choose their occupation and are not subjected to exploitative conditions, upholding human dignity and personal liberty.",
-    "source": "Constitution of India (Article 23) / The Bonded Labour System (Abolition) Act, 1976",
-    "url": "https://www.india.gov.in/my-government/constitution-india/constitution-india-full"
+    "title": "Workplace Woes? Utilize Grievance Redressal Mechanisms",
+    "description": "Many establishments are legally required to set up internal grievance redressal committees or officers to address employee complaints. Utilize these channels to resolve disputes amicably and efficiently before escalating to external authorities.",
+    "url": "https://www.business-standard.com/article/companies/labour-code-mandates-grievance-redressal-mechanism-in-firms-with-20-workers-120092201389_1.html",
+    "ipc_section": "The Industrial Relations Code, 2020, Section 43"
   },
   {
     "title": "Know Your Rules: Importance of Standing Orders",
-    "description": "Industrial establishments with 100 or more workmen (in some states, 50 or more) are required to frame 'Standing Orders' that define the terms and conditions of employment, such as working hours, holidays, wage payment, leaves, disciplinary procedures, and termination. These certified rules ensure clarity and transparency, preventing arbitrary decisions by employers and providing workers with clear guidelines regarding their employment. This fosters a stable and predictable work environment for all.",
-    "source": "The Industrial Employment (Standing Orders) Act, 1946 (Section 3)",
-    "url": "https://labour.gov.in/sites/default/files/IndustrialEmploymentStandingOrdersAct1946.pdf"
+    "description": "Industrial establishments must clearly define terms and conditions of employment, known as Standing Orders. These cover aspects like working hours, holidays, disciplinary actions, and termination. Employees have a right to be informed of these rules.",
+    "url": "https://www.lexology.com/library/detail.aspx?g=76c483a9-e853-48b4-90a8-02404e902e4d",
+    "ipc_section": "The Industrial Employment (Standing Orders) Act, 1946, Section 3"
   },
   {
-    "title": "Rest Day Mandatory: Your Right to Weekly Off",
-    "description": "Every employee is entitled to at least one full day of rest in a week, usually Sunday, with full pay. Employers cannot compel employees to work seven days a week continuously. If an employee is required to work on their designated weekly off, they must be compensated with a substitute holiday with wages within a specified period or receive overtime pay. This ensures necessary rest and rejuvenation for workers.",
-    "source": "The Factories Act, 1948 (Section 52) / State Shops and Establishments Acts",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Dismissed Unfairly? Demand Due Process & Inquiry",
+    "description": "An employee cannot be dismissed for misconduct without a fair and transparent domestic inquiry, adhering to principles of natural justice. You have the right to present your case, challenge allegations, and receive a reasoned decision.",
+    "url": "https://www.livelaw.in/top-stories/dismissal-from-service-without-departmental-enquiry-is-illegal-supreme-court-232599",
+    "ipc_section": "The Industrial Relations Code, 2020, Model Standing Orders"
   },
   {
-    "title": "Participate in Safety: Your Voice in Workplace Health",
-    "description": "Factories employing a certain number of workers (e.g., 250 or more) are required to constitute a Safety Committee with representatives from both management and workers. This committee identifies hazards, promotes safety measures, and investigates accidents. Workers have the right to participate in these committees, ensuring their concerns about workplace safety are heard and addressed, contributing to a safer and healthier environment for everyone involved in the production process.",
-    "source": "The Factories Act, 1948 (Section 41-G)",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Inclusive Workplaces: Rights of Persons with Disabilities",
+    "description": "The law mandates equal opportunities for persons with disabilities in employment, including non-discrimination, reasonable accommodation, and reservation in government jobs. Employers must ensure an accessible and supportive environment.",
+    "url": "https://disabilityaffairs.gov.in/content/page/the-rights-of-persons-with-disabilities-act-2016.php",
+    "ipc_section": "Rights of Persons with Disabilities Act, 2016, Section 20"
   },
   {
-    "title": "Youth Protection: Higher Age for Dangerous Jobs",
-    "description": "While employment of children under 14 is prohibited, adolescents between 14 and 18 years are specifically prohibited from working in any hazardous occupations or processes. These include certain types of mining, chemical industries, or other dangerous activities. This provision protects young people from severe health risks and ensures their safety, preventing long-term physical or mental harm during their formative years and safeguarding their developmental well-being.",
-    "source": "The Child and Adolescent Labour (Prohibition and Regulation) Act, 1986 (Section 3A)",
-    "url": "https://labour.gov.in/sites/default/files/ChildLabourAct1986.pdf"
+    "title": "Work Injury? Claim Your Employee Compensation",
+    "description": "If you suffer an injury or occupational disease during the course of employment, you are entitled to compensation from your employer, irrespective of fault. This provides financial support during recovery and for long-term impacts.",
+    "url": "https://labour.gov.in/labour-laws-regulations/labour-laws-and-acts/employees-compensation-act-1923",
+    "ipc_section": "The Employees' Compensation Act, 1923, Section 3"
   },
   {
-    "title": "No Unfair Cuts: Your Right to Full Wages",
-    "description": "Employers cannot make unauthorized deductions from your wages. Deductions are only permitted for specific reasons allowed by law, such as provident fund contributions, ESI, income tax, or authorized advances. If your employer makes an illegal or excessive deduction, you have the right to file a complaint to recover the amount, often with a penalty for the employer. This protects your hard-earned income and prevents financial exploitation by employers.",
-    "source": "The Payment of Wages Act, 1936 (Section 7, 15)",
-    "url": "https://labour.gov.in/sites/default/files/ThePaymentofWagesAct1936.pdf"
+    "title": "Apprenticeship Rights: Fair Stipend & Training",
+    "description": "Apprentices are entitled to a minimum stipend, proper training as per the apprenticeship contract, and a safe working environment. They cannot be treated as cheap labour. Know your rights as an apprentice to ensure proper skill development.",
+    "url": "https://www.apprenticeshipindia.gov.in/apprentices",
+    "ipc_section": "The Apprentices Act, 1961, Section 7"
   },
   {
-    "title": "Support for Women: Creche and Welfare Facilities",
-    "description": "Factories employing a certain number of women workers (e.g., 30 or more) are required to provide creche facilities for their children. Other essential welfare amenities like separate washrooms, adequate lighting, and resting rooms are also mandated. These provisions acknowledge the unique needs of women in the workforce, ensuring a supportive environment that facilitates their participation and well-being, promoting gender-inclusive workplaces and supporting working mothers effectively.",
-    "source": "The Factories Act, 1948 (Section 48) / The Maternity Benefit Act, 1961",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Accessing Your PF: Understand Withdrawal Rules",
+    "description": "You can withdraw your Provident Fund (PF) balance under specific conditions, such as retirement, unemployment, or certain emergencies. Understand the rules and procedures to access your savings when needed for financial stability.",
+    "url": "https://www.epfindia.gov.in/site_en/FAQ_PF_Withdrawal.php",
+    "ipc_section": "EPF Scheme, 1952, Para 68B"
   },
   {
-    "title": "End Unfairness: Protection Against Unfair Labour Practices",
-    "description": "Certain actions by employers or workmen are deemed 'unfair labour practices' and are strictly prohibited by law. These include victimizing employees for union activities, dismissing workers for participation in legal strikes, or requiring workers to sign loyalty bonds. If you face such practices, you can raise a dispute with the industrial tribunal or labor court, ensuring fair treatment and protecting workers' rights from manipulation or coercion.",
-    "source": "The Industrial Disputes Act, 1947 (Fifth Schedule)",
-    "url": "https://labour.gov.in/sites/default/files/IndustrialDisputesAct1947.pdf"
+    "title": "ESI for Family: Extended Medical Benefits",
+    "description": "The Employees' State Insurance (ESI) scheme often extends medical benefits not just to the insured employee but also to their dependents, including spouse and children. This provides a crucial health safety net for the entire family.",
+    "url": "https://www.esic.gov.in/faq/benefits.aspx",
+    "ipc_section": "The Employees' State Insurance Act, 1948, Section 56"
   },
   {
-    "title": "Back to Work: Right to Reinstatement",
-    "description": "If a worker's dismissal or termination is found to be unjustified or illegal by a labour court or tribunal, the court can order their reinstatement. This means the employee must be given their job back, often with full back wages and continuity of service. This powerful remedy ensures that employers cannot arbitrarily dismiss employees without just cause, providing significant job security and upholding principles of fair employment practices.",
-    "source": "The Industrial Disputes Act, 1947 (Section 11A)",
-    "url": "https://labour.gov.in/sites/default/files/IndustrialDisputesAct1947.pdf"
+    "title": "Can Gratuity Be Forfeited? Know the Conditions",
+    "description": "While gratuity is generally a right, it can be forfeited only under very specific and limited circumstances, such as termination for grave misconduct involving moral turpitude or causing damage to employer's property. Understand these exceptions.",
+    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1301904/forfeiture-of-gratuity",
+    "ipc_section": "The Payment of Gratuity Act, 1972, Section 4(6)"
   },
   {
-    "title": "Immediate Care: Your Right to First Aid at Work",
-    "description": "Every workplace, especially factories and large establishments, must provide adequate and readily accessible first-aid facilities. This includes a well-stocked first-aid box, and in larger workplaces, a designated first-aid room with trained personnel. This ensures immediate medical attention in case of injuries or health emergencies, minimizing harm and potentially saving lives. It's a fundamental aspect of workplace safety, prioritizing employee well-being in all circumstances.",
-    "source": "The Factories Act, 1948 (Section 45)",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Strikes & Lockouts: Know the Legal Notice Rules",
+    "description": "Both workers contemplating a strike and employers planning a lockout must provide prior notice to the appropriate authorities. This ensures industrial peace and allows for conciliation efforts to resolve disputes before work stoppages.",
+    "url": "https://www.lexology.com/library/detail.aspx?g=31034f59-cf2c-4731-97b4-3a71b427b34b",
+    "ipc_section": "The Industrial Relations Code, 2020, Section 62"
   },
   {
-    "title": "No Contractual Exploitation: Ban on Core Activity Contractors",
-    "description": "The law generally prohibits the employment of contract labour in core activities of an establishment if the work is perennial, essential, and usually done by regular employees. The aim is to prevent employers from circumventing regular employment benefits and social security by using contract workers for permanent roles. If prohibited, the contract workers might become deemed regular employees, ensuring they receive the same rights as permanent staff and preventing exploitation.",
-    "source": "The Contract Labour (Regulation and Abolition) Act, 1970 (Section 10)",
-    "url": "https://labour.gov.in/sites/default/files/ContractLabourAct1970.pdf"
+    "title": "Illegal Work Stoppages: Rights & Repercussions",
+    "description": "Strikes or lockouts without proper notice or in violation of existing agreements are deemed illegal. Workers participating in illegal strikes may face disciplinary action, and employers conducting illegal lockouts can face penalties. Understand the legal framework.",
+    "url": "https://www.livelaw.in/news-updates/illegal-strike-employees-dismissal-industrial-disputes-act-1947-217277",
+    "ipc_section": "The Industrial Relations Code, 2020, Section 64"
   },
   {
-    "title": "Inclusive Workplace: Rights of Persons with Disabilities",
-    "description": "The law mandates equal opportunities for persons with disabilities in employment. It requires employers to provide reasonable accommodation, prevent discrimination, and reserve a certain percentage of jobs for disabled individuals in government establishments. This aims to integrate people with disabilities into the workforce, ensuring their dignity, self-reliance, and right to work without prejudice. It promotes diversity and inclusion, making workplaces accessible and equitable for everyone.",
-    "source": "The Rights of Persons with Disabilities Act, 2016 (Section 20, 34)",
-    "url": "https://disabilityaffairs.gov.in/content/upload/uploadfiles/files/Rights%20of%20Persons%20with%20Disabilities%20Act,%202016.pdf"
+    "title": "Fixed-Term Employment: Equal Benefits for Equal Work",
+    "description": "Fixed-term employees are entitled to the same wages, allowances, and statutory benefits as permanent employees doing similar work. This prevents discrimination against contract workers and ensures equitable treatment in the workplace.",
+    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1220496/fixed-term-employment-in-india-the-new-labour-codes",
+    "ipc_section": "The Industrial Relations Code, 2020, Section 2(o) Explanation"
   },
   {
-    "title": "Shop & Office Rights: State-Specific Employee Protections",
-    "description": "For employees in shops, commercial establishments, restaurants, and other non-factory workplaces, state-specific Shops and Establishments Acts govern their working conditions. These acts cover crucial aspects like working hours, holidays, annual leave, overtime pay, timely payment of wages, and basic health and safety standards. It's crucial for both employers and employees to understand the specific rules applicable in their state to ensure compliance and protection of rights.",
-    "source": "Example: The Maharashtra Shops and Establishments (Regulation of Employment and Conditions of Service) Act, 2017",
-    "url": "https://mahalabour.gov.in/pdf/Maharashtra%20Shops%20and%20Establishments%20%28Regulation%20of%20Employment%20and%20Conditions%20of%20Service%29%20Act,%202017.pdf"
+    "title": "Migrant Workers' Rights: Ensuring Safe & Fair Employment",
+    "description": "Inter-state migrant workers are entitled to benefits like journey allowance, suitable living conditions, and social security. Employers are responsible for their registration and welfare, preventing exploitation and ensuring decent work conditions.",
+    "url": "https://labour.gov.in/whatsnew/inter-state-migrant-workmen-regulation-employment-and-conditions-service-act-1979",
+    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 57"
   },
   {
-    "title": "Strike Rules: When is a Strike Legal?",
-    "description": "While workers have the right to strike, certain conditions apply, especially in public utility services. In such services, workers cannot go on strike without giving a notice of at least six weeks, and not within fourteen days of giving such notice, or after the expiry of the date specified in the notice. This ensures that essential services are not disrupted without prior warning, balancing workers' rights with public interest and safety.",
-    "source": "The Industrial Disputes Act, 1947 (Section 22)",
-    "url": "https://labour.gov.in/sites/default/files/IndustrialDisputesAct1947.pdf"
+    "title": "Freedom from Forced Labour: A Fundamental Right",
+    "description": "The Indian Constitution prohibits forced labour in any form, including bonded labour and begar. No person can be compelled to work against their will or without adequate remuneration. Report any instance of forced labour to ensure human dignity and liberty.",
+    "url": "https://labour.gov.in/labour-laws-regulations/labour-laws-and-acts/bonded-labour-system-abolition-act-1976",
+    "ipc_section": "Bonded Labour System (Abolition) Act, 1976, Section 4"
   },
   {
-    "title": "Beyond Wages: Employer's Welfare Duties",
-    "description": "Employers in factories and large establishments have statutory obligations to provide various welfare facilities beyond just monetary compensation. These include adequate drinking water, washing facilities, creches (for women employees), canteens, shelters, restrooms, and first-aid appliances. These provisions are crucial for the health, hygiene, and comfort of workers, ensuring a conducive working environment that promotes well-being and dignity.",
-    "source": "The Factories Act, 1948 (Chapter V)",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Union Activities: Protected from Employer Victimisation",
+    "description": "Employers cannot dismiss, transfer, or penalize employees merely for their legitimate trade union activities. Such actions constitute unfair labour practices. Employees have the right to organize and express their concerns without fear of reprisal.",
+    "url": "https://www.barandbench.com/columns/victimization-of-workmen-a-glimpse-through-the-industrial-disputes-act",
+    "ipc_section": "The Industrial Relations Code, 2020, Section 2(zl)"
   },
   {
-    "title": "Contract Pay Guard: Ensuring Wages for Contract Workers",
-    "description": "The principal employer bears responsibility for ensuring that contract labourers employed through contractors receive their wages, even if the contractor defaults. If the contractor fails to pay wages, the principal employer is legally obligated to make the payment and can then recover it from the contractor. This acts as a vital safety net, protecting vulnerable contract workers from non-payment of dues and ensuring they receive their rightful earnings.",
-    "source": "The Contract Labour (Regulation and Abolition) Act, 1970 (Section 21)",
-    "url": "https://labour.gov.in/sites/default/files/ContractLabourAct1970.pdf"
+    "title": "Transparency at Work: Employer's Record-Keeping Duties",
+    "description": "Employers are legally required to maintain proper registers and records regarding wages, attendance, leave, and other employment details. This ensures transparency, accountability, and helps employees verify their entitlements.",
+    "url": "https://labour.gov.in/labour-laws-regulations/labour-laws-and-acts/inter-state-migrant-workmen-regulation-employment-and",
+    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 34"
   },
   {
-    "title": "Health Watch: Reporting Occupational Diseases",
-    "description": "Employers are legally required to report certain specified occupational diseases (e.g., asbestosis, silicosis) contracted by their workers to the authorities. Doctors treating such cases also have a reporting duty. This ensures that proper investigations can be conducted, preventative measures taken, and affected workers receive appropriate medical care and compensation, highlighting the employer's comprehensive responsibility for worker health and safety beyond mere accident prevention.",
-    "source": "The Factories Act, 1948 (Section 89) / Employees' State Insurance Act, 1948",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Worker Health: Employers' Obligation for Examinations",
+    "description": "Certain industries and types of work require employers to arrange for periodic health examinations of their workers, especially those exposed to specific hazards. This proactively safeguards employee health and prevents occupational diseases.",
+    "url": "https://www.lexology.com/library/detail.aspx?g=c216259e-137b-402a-a92e-b61343729e1f",
+    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 23"
   },
   {
-    "title": "Night Work Limits: Protecting Women in Certain Sectors",
-    "description": "Generally, the employment of women between 7 PM and 6 AM is prohibited in factories. While exceptions exist for certain industries or roles with proper safeguards, this provision primarily aims to protect women from safety risks and balance their social responsibilities. The new labor codes are introducing more flexibility with consent and safety, but core protections remain, prioritizing women's well-being and security during night shifts.",
-    "source": "The Factories Act, 1948 (Section 66)",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Immediate Care: Right to First Aid at Workplace",
+    "description": "Every establishment of a certain size must provide adequate and readily accessible first-aid facilities, including trained personnel. In case of workplace injury, employees have the right to immediate medical attention.",
+    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1179068/overtime-under-indian-labour-laws",
+    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 28"
   },
   {
-    "title": "Registered for Safety: Importance of Establishment Registration",
-    "description": "Establishments employing a certain number of workers (e.g., under the Contract Labour Act or Shops & Establishments Act) are often required to register with the appropriate government authorities. This registration ensures that the establishment adheres to fundamental labor laws, allowing for proper oversight and enforcement of worker rights, including minimum wages, working conditions, and social security benefits. It's a crucial step towards organized and compliant employment practices.",
-    "source": "The Contract Labour (Regulation and Abolition) Act, 1970 (Section 7) / State Shops & Establishments Acts",
-    "url": "https://labour.gov.in/sites/default/files/ContractLabourAct1970.pdf"
+    "title": "Gig Workers' Future: Expanding Social Security",
+    "description": "The new Code on Social Security aims to extend social security benefits, like provident fund, ESI, and gratuity, to unorganized, gig, and platform workers. This move seeks to provide a safety net for an evolving workforce.",
+    "url": "https://www.lexology.com/library/detail.aspx?g=d618d6e3-1383-4a16-9b81-6f17822ce0bb",
+    "ipc_section": "The Code on Social Security, 2020, Section 113"
   },
   {
-    "title": "Safety First: Mandatory Safety Officer Roles",
-    "description": "Factories employing 1000 or more workers, or those engaged in hazardous processes, are required to appoint qualified Safety Officers. Their primary role is to advise management on safety policies, conduct regular inspections, and actively promote a robust safety working culture. This ensures dedicated attention to occupational health and safety, minimizing risks and ensuring strict compliance with safety regulations for large and high-risk operations, safeguarding all employees.",
-    "source": "The Factories Act, 1948 (Section 40-B)",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Journalists' Special Rights: Beyond General Labour Laws",
+    "description": "Working journalists and other newspaper employees have specific protections regarding working hours, holidays, and termination, distinct from general labour laws. These ensure fair working conditions for media professionals.",
+    "url": "https://labour.gov.in/labour-laws-regulations/labour-laws-and-acts/working-journalists-and-other-newspaper",
+    "ipc_section": "Working Journalists and Other Newspaper Employees (Conditions of Service) and Miscellaneous Provisions Act, 1955, Section 7"
   },
   {
-    "title": "Transparent Work: RTI for Public Sector Employees",
-    "description": "Employees in government organizations and public sector undertakings can use the Right to Information (RTI) Act to access information related to their service records, promotion criteria, transfer policies, or other work-related matters. This promotes transparency and accountability in public employment, allowing employees to understand decisions affecting their careers and challenge arbitrary actions. It empowers public sector employees with a crucial tool for fairness and clarity in their employment.",
-    "source": "The Right to Information Act, 2005 (Section 2(f), 4)",
-    "url": "https://rti.gov.in/RTICorner/About_RTI.pdf"
+    "title": "Suspended? Your Right to Subsistence Allowance",
+    "description": "If an employee is suspended pending an inquiry, they are entitled to a subsistence allowance during the suspension period. This ensures financial support while their case is being investigated, preventing undue hardship.",
+    "url": "https://www.livelaw.in/tags/subsistence-allowance",
+    "ipc_section": "Industrial Employment (Standing Orders) Act, 1946, Section 10A"
   },
   {
-    "title": "Safety Net: Social Security for Unorganised Workers",
-    "description": "The Unorganised Workers' Social Security Act aims to provide essential social security benefits to workers in the unorganised sector, who often lack formal employment benefits. This includes schemes related to life and disability cover, health and maternity benefits, old age protection, and other welfare measures. While implementation is ongoing, it's a crucial step towards extending a safety net to this vulnerable workforce, ensuring basic protection and dignity for all.",
-    "source": "The Unorganised Workers' Social Security Act, 2008 (Section 3)",
-    "url": "https://labour.gov.in/sites/default/files/UnorganisedWorkersSocialSecurityAct2008.pdf"
+    "title": "Factory Licensing: Ensuring Safe & Regulated Operations",
+    "description": "Factories must obtain a license from the state authorities, which ensures they comply with safety, health, and welfare provisions. Working in an unlicensed factory may expose employees to unregulated and unsafe conditions.",
+    "url": "https://www.indiacode.nic.in/handle/123456789/2202?sam_handle=123456789/1362",
+    "ipc_section": "The Factories Act, 1948, Section 6"
   },
   {
-    "title": "Temporary Halt, Fair Pay: Your Lay-off Rights",
-    "description": "If an employer temporarily suspends work due to reasons like power shortage, raw material scarcity, or accumulation of stock, it's called a 'lay-off'. Workers who are laid off, and have completed at least one year of continuous service, are entitled to compensation. This compensation is typically 50% of their basic wages and dearness allowance for the period of lay-off, up to 45 days in a year, providing financial relief during temporary unemployment.",
-    "source": "The Industrial Disputes Act, 1947 (Section 25C)",
-    "url": "https://labour.gov.in/sites/default/files/IndustrialDisputesAct1947.pdf"
+    "title": "Final Paycheck: Rights of Terminated Employees",
+    "description": "Upon termination of employment, an employee is entitled to receive their full and final wages, including any pending dues, within a specified period. Employers cannot withhold final settlements without legal grounds.",
+    "url": "https://taxguru.in/corporate-law/final-settlement-full-final-employment.html",
+    "ipc_section": "The Code on Wages, 2019, Section 16"
   },
   {
-    "title": "Your Data, Your Rights: Employee Data Privacy",
-    "description": "While India does not yet have a comprehensive standalone employee data privacy law, the Digital Personal Data Protection Act, 2023, significantly impacts how employers collect, process, and store employee data. Employees now have specific rights regarding consent for data collection, access to their data, correction, and erasure. Employers must ensure secure and ethical handling of personal and sensitive employee information, protecting privacy and preventing misuse of personal data.",
-    "source": "The Digital Personal Data Protection Act, 2023",
-    "url": "https://www.meity.gov.in/writereaddata/files/Digital%20Personal%20Data%20Protection%20Act,%202023.pdf"
+    "title": "Protecting Young Workers: Adolescent Employment Rules",
+    "description": "Adolescents (14-18 years) can only be employed in non-hazardous occupations, with strict regulations on working hours and conditions. This protects their health and allows for continued education and development.",
+    "url": "https://labour.gov.in/child-and-adolescent-labour-prohibition-and-regulation-act-1986",
+    "ipc_section": "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986, Section 7"
   },
   {
-    "title": "Prohibition of Employment Below Minimum Age",
-    "description": "Beyond the general child labour prohibition, specific acts reinforce that no person below the prescribed minimum age can be employed in factories or mines. For instance, the Factories Act prohibits employment of persons under 14 years. This strict adherence to age limits is critical for protecting young individuals from the physical and mental hazards associated with industrial work, ensuring their right to education and proper development.",
-    "source": "The Factories Act, 1948 (Section 67)",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Union Membership: Your Free Choice, Protected by Law",
+    "description": "Employees have the freedom to choose whether to join a trade union or not, without coercion or pressure from employers or other union members. This protects individual autonomy and ensures democratic functioning of unions.",
+    "url": "https://indiankanoon.org/doc/1572097/",
+    "ipc_section": "The Trade Unions Act, 1926, Section 16"
   },
   {
-    "title": "Special Provisions for Young Persons in Factories",
-    "description": "The law provides special safeguards for 'young persons' (adolescents between 15 and 18 years) employed in factories. They require a certificate of fitness from a certifying surgeon, and their working hours are regulated to prevent overwork. They are also prohibited from working at night. These provisions ensure that while allowed to work in non-hazardous roles, their health, safety, and development are prioritized and protected.",
-    "source": "The Factories Act, 1948 (Chapter VII, Sections 68-76)",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
+    "title": "Unjust Dismissal? Right to Appeal & Reinstatement",
+    "description": "If an employee believes their dismissal was unfair or illegal, they have the right to challenge it before Labour Courts or Industrial Tribunals. These bodies can order reinstatement with back wages if the termination is found to be unjust.",
+    "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-dismissal-without-domestic-enquiry-industrial-disputes-act-238407",
+    "ipc_section": "The Industrial Relations Code, 2020, Section 64"
   },
   {
-    "title": "Maintenance of Registers and Records by Employer",
-    "description": "Employers are legally obligated to maintain various registers and records pertaining to their employees, including wages paid, attendance, leave taken, and details of accidents or diseases. These records are crucial for ensuring compliance with labor laws and can be inspected by labor authorities. They also serve as evidence for employees to assert their rights, ensuring transparency and accountability in employer-employee relations.",
-    "source": "Various Labour Acts (e.g., The Payment of Wages Act, The Minimum Wages Act)",
-    "url": "https://labour.gov.in/sites/default/files/ThePaymentofWagesAct1936.pdf (Section 13A)"
+    "title": "Stay Hydrated: Your Right to Safe Drinking Water at Work",
+    "description": "Employers are mandated to provide an adequate supply of wholesome and safe drinking water for all employees at the workplace. This is a fundamental health and hygiene requirement, ensuring worker well-being.",
+    "url": "https://www.lexology.com/library/detail.aspx?g=c216259e-137b-402a-a92e-b61343729e1f",
+    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 24"
   },
   {
-    "title": "Prohibition of Employment on Hazardous Processes",
-    "description": "Certain industrial processes are declared 'hazardous' due to their potential to cause bodily injury, poisoning, or disease. The law mandates special precautions for workers engaged in such processes, including specific safety equipment, health monitoring, and appointment of qualified personnel. Importantly, women and young persons are often prohibited from being employed in these highly dangerous operations, ensuring the utmost protection for vulnerable workers.",
-    "source": "The Factories Act, 1948 (Chapter IV-A, Sections 41A-41H)",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
-  },
-  {
-    "title": "Workmen's Compensation for Injuries",
-    "description": "If an employee suffers an injury or contracts an occupational disease arising out of and in the course of employment, they are entitled to compensation from the employer. This includes temporary disablement, permanent disablement, or even death. The compensation amount is calculated based on wages and the nature of the injury. This ensures financial support to workers and their families in case of work-related adversities, distinct from ESI benefits for covered employees.",
-    "source": "The Workmen's Compensation Act, 1923 (now Employee's Compensation Act, 1923) (Section 3)",
-    "url": "https://labour.gov.in/sites/default/files/Employees_Compensation_Act_1923_0.pdf"
-  },
-  {
-    "title": "Right to Appeal Against Disciplinary Action",
-    "description": "If an employee feels that a disciplinary action, such as dismissal or suspension, is unfair or arbitrary, they often have the right to appeal to a higher authority within the organization or to an external labor court or industrial tribunal. This right ensures that decisions can be reviewed and overturned if found to be unjust or not in accordance with established procedures, providing a crucial safeguard against employer overreach.",
-    "source": "Industrial Employment (Standing Orders) Act, 1946 / Industrial Disputes Act, 1947",
-    "url": "https://labour.gov.in/sites/default/files/IndustrialDisputesAct1947.pdf (Section 10)"
-  },
-  {
-    "title": "Employer's Duty to Inform about Hazards",
-    "description": "Employers engaged in hazardous processes have a legal duty to inform all workers who are exposed to such hazards about the risks involved, including health hazards and preventive measures. This includes providing adequate training and instructions for safe handling of substances and processes. This right to know empowers workers to take necessary precautions and work safely, contributing to a proactive safety culture and preventing occupational illnesses.",
-    "source": "The Factories Act, 1948 (Section 41B)",
-    "url": "https://labour.gov.in/sites/default/files/TheFactoriesAct1948.pdf"
-  },
-  {
-    "title": "Employee's Right to Join/Not Join Trade Union",
-    "description": "While employees have the right to form and join trade unions, they also have the right to choose not to join a union. No employer or union can compel an employee to join or refrain from joining a union. This upholds the principle of freedom of association and individual choice, ensuring that union membership is voluntary and not a condition of employment or a coercive measure.",
-    "source": "The Trade Unions Act, 1926 (General Principles)",
-    "url": "https://labour.gov.in/sites/default/files/TheTradeUnionsAct1926.pdf"
+    "title": "No Contract Labour in Core Work: A Key Protection",
+    "description": "The law often restricts the engagement of contract labour in core and perennial activities of an establishment. This provision aims to protect workers from being denied permanent employee benefits for essential work.",
+    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1070260/abolition-of-contract-labour-in-perennial-jobs-some-recent-developments",
+    "ipc_section": "The Contract Labour (Regulation & Abolition) Act, 1970, Section 10"
   }
 ]
