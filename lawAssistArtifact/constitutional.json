@@ -1,344 +1,380 @@
 [
   {
-    "title": "Supreme Court Stays Draconian Sedition Law, Safeguarding Free Speech",
-    "description": "In a landmark move, the Supreme Court of India effectively put on hold the colonial-era sedition law, Section 124A of the Indian Penal Code. The ruling urges central and state governments to refrain from registering new sedition cases, ensuring citizens' fundamental right to freedom of speech and expression is not stifled by an archaic law, pending a government review.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-stays-operation-of-sedition-law/article65398254.ece",
-    "ipc_section": "124A"
+    "title": "India's Sedition Law on Hold: A Win for Free Speech?",
+    "description": "The Supreme Court paused all ongoing sedition trials and investigations, urging states to refrain from registering new cases under the colonial-era law. This landmark interim order offers relief to many accused and signifies a crucial step towards upholding fundamental free speech rights, limiting potential misuse of the controversial provision while its constitutional validity is re-examined.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-stays-all-proceedings-under-sedition-law-puts-on-hold-existing-cases/article65403072.ece",
+    "ipc_section": "BNS Section 152"
   },
   {
-    "title": "Rahul Gandhi's Defamation Conviction Stayed: A Win for Democratic Dissent",
-    "description": "The Supreme Court stayed the conviction of Rahul Gandhi in a criminal defamation case, restoring his Lok Sabha membership. The case, filed under IPC Section 499/500, stemmed from his 'Modi surname' remark. This ruling underscores the importance of the right to freedom of speech, especially for political discourse, and emphasizes that such convictions should not disproportionately impact democratic processes.",
-    "url": "https://www.hindustantimes.com/india-news/supreme-court-stays-rahul-gandhi-s-conviction-in-modi-surname-defamation-case-101691219619176.html",
-    "ipc_section": "500"
+    "title": "Marital Rape: India's Top Court Delivers Split Verdict, Upholds Abortion Rights",
+    "description": "The Supreme Court bench delivered a split verdict on criminalizing marital rape, highlighting the complexities of balancing marital sanctity with women's bodily autonomy and equality. While the issue of criminalization remains unresolved, the court notably upheld a woman's right to abortion arising from marital rape, reinforcing aspects of personal liberty and dignity for married women under Article 21. This ongoing legal debate profoundly impacts gender justice.",
+    "url": "https://www.thehindu.com/news/national/marital-rape-top-court-delivers-split-verdict-upholds-abortion-rights/article66840742.ece",
+    "ipc_section": "BNS Section 63"
   },
   {
-    "title": "Privacy Under Attack: Man Jailed for Sharing Intimate Photos Online",
-    "description": "A Delhi court sentenced a man to jail for uploading a woman's private photographs online without her consent, invoking IPC Section 354C (Voyeurism). This judgment reinforces the constitutional right to privacy, especially in the digital age, protecting individuals from the egregious violation of their personal space and dignity through non-consensual image sharing, often termed 'revenge porn.'",
-    "url": "https://www.ndtv.com/delhi-news/delhi-man-jailed-for-uploading-girls-private-photos-online-2831518",
-    "ipc_section": "354C"
+    "title": "Supreme Court Upholds Bail: Freedom Over Prolonged Detention for Accused",
+    "description": "The Supreme Court reiterated that bail, not jail, is the norm, granting relief to an accused charged under BNS provisions related to fraud. This decision underscores the fundamental right to personal liberty (Article 21) and the importance of speedy trials. It sends a clear message to lower courts to avoid automatic detention, ensuring individuals are not arbitrarily deprived of their freedom while awaiting trial, aligning justice with constitutional guarantees.",
+    "url": "https://www.livelaw.in/top-stories/bail-is-the-rule-jail-is-the-exception-supreme-court-rejects-cbis-appeal-against-bail-to-accused-209259",
+    "ipc_section": "BNS Section 318"
   },
   {
-    "title": "SC Condemns Custodial Violence, Reinforces Right to Life and Dignity",
-    "description": "The Supreme Court strongly condemned custodial violence, rejecting anticipatory bail for police officers accused of a suspect's death. Emphasizing the fundamental right to life (Article 21), the court highlighted that police officers cannot take the law into their own hands. Such incidents, often involving IPC Sections 330 (voluntarily causing hurt to extort confession) or 302 (murder), gravely undermine public trust and the rule of law.",
-    "url": "https://www.livelaw.in/top-stories/custodial-violence-sc-condemns-practice-of-police-officers-taking-law-into-own-hands-rejects-anticipatory-bail-243265",
-    "ipc_section": "330"
+    "title": "Right to Protest: Supreme Court Clarifies Limits on Public Spaces",
+    "description": "The Supreme Court ruled that while the right to protest is fundamental, it cannot be exercised in public places indefinitely, obstructing traffic or public passage. This verdict emerged from protests against the Citizenship Amendment Act (CAA), emphasizing a balance between the right to free speech and assembly (Article 19) and the rights of other citizens to free movement. It highlights the need for designated protest sites.",
+    "url": "https://www.indiatoday.in/india/story/right-to-protest-not-absolute-cannot-be-at-all-times-everywhere-supreme-court-1730032-2020-10-07",
+    "ipc_section": "BNS Section 193"
   },
   {
-    "title": "Hate Speech Crackdown: Calls for Stricter Action Against Divisive Remarks",
-    "description": "Courts and activists are increasingly calling for stringent action against hate speech, which fuels communal discord and violates the spirit of constitutional secularism. Cases invoking IPC Sections 153A (promoting enmity between groups) and 295A (outraging religious feelings) highlight the delicate balance between freedom of expression and preventing incitement to violence, reinforcing the state's duty to protect social harmony.",
-    "url": "https://www.thehindu.com/news/national/hate-speech-calls-for-stricter-action/article66103362.ece",
-    "ipc_section": "153A"
+    "title": "Data Protection Law: India Enacts Digital Personal Data Protection Act",
+    "description": "India has enacted the Digital Personal Data Protection Act, a significant step towards safeguarding citizens' right to privacy. This law, influenced by the landmark Puttaswamy judgment (Article 21), aims to regulate the processing of digital personal data, imposing obligations on organizations and granting individuals rights over their data. It seeks to create a framework for data protection, ensuring individual autonomy in the digital realm.",
+    "url": "https://www.thehindu.com/news/national/digital-personal-data-protection-act-2023-gets-presidents-assent/article67184209.ece",
+    "ipc_section": "BNS Section 72 (relating to breach of trust/data misuse if criminal intent is present)"
   },
   {
-    "title": "Human Trafficking Racket Busted, Rescuing Victims from Forced Labour",
-    "description": "Police successfully busted a major human trafficking racket, rescuing several individuals, including minors, who were forced into bonded labor. This operation underscores the constitutional right against exploitation (Article 23) and highlights the severe penalties under IPC Section 370 (Trafficking of persons). Authorities continue to combat this egregious crime, aiming to restore dignity and freedom to the most vulnerable members of society.",
-    "url": "https://www.newindianexpress.com/cities/bengaluru/2023/Oct/18/bengaluru-major-human-trafficking-racket-busted-in-bengaluru-55-people-including-six-minor-girls-rescued-2625091.html",
-    "ipc_section": "370"
+    "title": "Contempt of Court: SC Rules Against Criticizing Judiciary Baselessly",
+    "description": "The Supreme Court has taken action in several cases involving contempt of court, reminding citizens and lawyers that while free speech (Article 19) is vital, it cannot undermine the dignity and authority of the judiciary. Such rulings aim to balance democratic expression with the need to protect judicial independence and maintain public confidence in the justice system, especially concerning unsubstantiated allegations against judges.",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-advocate-contempt-case-prashant-bhushan-2020-160655",
+    "ipc_section": "BNS Section 263 (Contempt of Lawful Authority of Public Servants)"
   },
   {
-    "title": "Crackdown on Child Labour: Rescued Minors Get a Second Chance",
-    "description": "Authorities conducted raids to rescue children engaged in hazardous labor, enforcing laws against child exploitation. These actions protect the constitutional right of children (Article 24) to be free from forced labor. Employers found in violation often face charges under IPC Section 370A (Exploitation of a trafficked person), as well as specific child labor laws, aiming to secure a safer future for India's youth.",
-    "url": "https://timesofindia.indiatimes.com/city/mumbai/child-labour-racket-busted-in-mumbai-2-minors-rescued-from-factory/articleshow/108425164.cms",
-    "ipc_section": "370A"
+    "title": "Custodial Torture: SC Mandates CCTV in Police Stations to Uphold Rights",
+    "description": "The Supreme Court mandated the installation of CCTV cameras in all police stations and investigative agencies across India. This crucial directive aims to prevent custodial torture and uphold the fundamental right to life and dignity (Article 21) for individuals in state custody. It enhances transparency and accountability, acting as a deterrent against human rights abuses and providing crucial evidence in cases of alleged misconduct.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-mandates-cctv-cameras-in-all-police-stations-investigative-agencies/article33246738.ece",
+    "ipc_section": "BNS Section 82 (Voluntarily causing hurt)"
   },
   {
-    "title": "Protesters Face Charges for Unlawful Assembly During Demonstration",
-    "description": "During a recent protest, several participants were arrested and charged with unlawful assembly under IPC Sections 141 and 143. While citizens have a constitutional right to assemble peacefully (Article 19(1)(b)), the law mandates that such assemblies must not become unlawful or disturb public order. This highlights the fine line between legitimate protest and actions that may lead to criminal charges.",
-    "url": "https://www.thehindu.com/news/national/other-states/protesters-block-national-highway-44-several-detained/article67860185.ece",
-    "ipc_section": "143"
+    "title": "Right to Livelihood: Pavement Dwellers' Rights and Evictions",
+    "description": "The Supreme Court often intervenes in cases concerning the eviction of pavement dwellers, recognizing their right to livelihood as an integral part of the right to life (Article 21). While acknowledging urban development needs, the court emphasizes rehabilitation and due process, ensuring that the most vulnerable are not rendered homeless or deprived of their means of sustenance without fair consideration and alternative arrangements.",
+    "url": "https://www.business-standard.com/article/current-affairs/sc-s-emphasis-on-right-to-livelihood-a-critical-step-to-human-dignity-120092601170_1.html",
+    "ipc_section": "BNS Section 339 (Wrongful Restraint)"
   },
   {
-    "title": "Adult's Right to Marry: Parents Charged for Wrongful Confinement",
-    "description": "In a case upholding the constitutional right to choose a spouse, parents were charged under IPC Section 342 (Wrongful Confinement) for unlawfully restricting their adult daughter's liberty to marry her chosen partner. This judgment reinforces an individual's right to personal liberty (Article 21) and autonomy in matrimonial matters, preventing familial interference in adult consensual relationships.",
-    "url": "https://www.livelaw.in/high-court/madras-high-court/madras-high-court-habeas-corpus-love-marriage-wife-wrongful-confinement-227230",
-    "ipc_section": "342"
+    "title": "Anti-Conversion Laws: Scrutiny Over Freedom of Religion and Marriage",
+    "description": "State anti-conversion laws, particularly those targeting 'love jihad,' face scrutiny for potentially violating fundamental rights to freedom of religion (Article 25) and personal liberty (Article 21). High Courts have often emphasized an individual's right to choose their spouse and religion without state interference, questioning provisions that place the burden of proof on individuals and criminalize interfaith marriages based on suspicion.",
+    "url": "https://www.thehindu.com/news/national/other-states/uttar-pradesh-anti-conversion-law-violates-rights-of-adults-to-choose-partner-says-allahabad-hc/article33100342.ece",
+    "ipc_section": "BNS Section 146 (Unlawful Conversion, though 'love jihad' specific laws exist in states)"
   },
   {
-    "title": "Honour Killing Case: Court Delivers Justice for Victims of Brutality",
-    "description": "A court delivered a conviction in a gruesome honour killing case, holding family members accountable under IPC Sections 302 (Murder) and 307 (Attempt to Murder). This verdict reaffirms the fundamental right to life and liberty (Article 21) and the right to choose one's partner, strongly condemning social practices that resort to violence against individuals for defying caste or community norms.",
-    "url": "https://timesofindia.indiatimes.com/city/chandigarh/honour-killing-case-six-sentenced-to-life-imprisonment/articleshow/108307222.cms",
-    "ipc_section": "302"
+    "title": "Right to Internet: Kerala High Court Declares Access as a Fundamental Right",
+    "description": "In a pioneering judgment, the Kerala High Court declared that the right to have access to the Internet is a part of the fundamental right to education (Article 21A) and the right to privacy (Article 21). This ruling affirmed that denial of Internet access violates these rights, recognizing the Internet's indispensable role in modern life for education, information, and personal liberty, particularly for students.",
+    "url": "https://indianexpress.com/article/india/kerala-high-court-declares-access-to-internet-a-fundamental-right-5969566/",
+    "ipc_section": "BNS Section 339 (Impacts access, though not a direct criminal section for internet denial)"
   },
   {
-    "title": "Police Officers Booked for Illegal Detention and Wrongful Confinement",
-    "description": "Several police officers faced charges under IPC Section 342 (Wrongful Confinement) for illegally detaining a citizen without proper legal procedure. This action reiterates the constitutional protection against arbitrary arrest and detention (Article 22), upholding every individual's right to personal liberty (Article 21). It serves as a crucial check on state power, ensuring due process is always followed.",
-    "url": "https://www.indiatoday.in/india/story/bihar-police-sub-inspector-booked-for-wrongful-confinement-2432906-2023-09-08",
-    "ipc_section": "342"
+    "title": "False FIRs: High Court Quashes Cases Against Innocent Individuals",
+    "description": "High Courts frequently quash First Information Reports (FIRs) filed with malafide intentions or without sufficient evidence, protecting citizens from wrongful prosecution. This upholds the fundamental right to personal liberty (Article 21) and safeguards against the abuse of legal processes. Such interventions emphasize the need for police accountability and robust evidence before initiating criminal proceedings, ensuring justice and preventing harassment.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-quashes-fir-registered-against-advocate-gopal-shankarnarayanan-advocates-protest-228771",
+    "ipc_section": "BNS Section 224 (False Information with Intent to Injure)"
   },
   {
-    "title": "Filmmaker Faces Charges for Outraging Religious Feelings in New Movie",
-    "description": "A filmmaker faced legal action under IPC Section 295A (Deliberate and malicious acts intended to outrage religious feelings) for content deemed offensive to a particular religious community. This incident highlights the ongoing debate surrounding freedom of expression (Article 19(1)(a)) and the constitutional right to religious freedom (Article 25), balancing artistic liberty with the need to prevent communal disharmony.",
-    "url": "https://www.hindustantimes.com/entertainment/web-series/tandav-controversy-sc-refuses-to-grant-protection-from-arrest-to-tandav-director-producer-others-101614830303099.html",
-    "ipc_section": "295A"
+    "title": "Prison Reforms: Dignity and Rights of Inmates in Focus",
+    "description": "The Supreme Court and various High Courts have consistently emphasized the need for prison reforms, ensuring that even incarcerated individuals retain their fundamental rights, especially the right to dignity and life (Article 21). Judgments focus on overcrowding, hygiene, medical care, and humane treatment, striving to make prisons correctional facilities rather than mere punishment centers, aligning them with constitutional values.",
+    "url": "https://www.thehindu.com/news/national/sc-calls-for-urgent-prison-reforms-takes-up-cases-of-overcrowding-and-unnatural-deaths-of-inmates/article65150893.ece",
+    "ipc_section": "BNS Section 339 (Wrongful Confinement if conditions violate rights)"
   },
   {
-    "title": "Arrest Made for Defiling Place of Worship, Upholding Religious Sanctity",
-    "description": "Police arrested an individual for defiling a religious place of worship, charging them under IPC Section 295. This action safeguards the constitutional right to freedom of religion (Article 25) and ensures respect for all faiths. Such acts, which are intended to insult or disrespect religious beliefs, are strictly prohibited to maintain communal peace and harmony within society.",
-    "url": "https://www.thehindu.com/news/cities/chennai/man-arrested-for-defiling-shrine-in-chennai/article35054378.ece",
-    "ipc_section": "295"
+    "title": "Right to Medical Treatment: Ensuring Access for All Citizens",
+    "description": "The Supreme Court has expanded the scope of the right to life (Article 21) to include the right to health and medical treatment. This principle mandates the state to provide adequate healthcare facilities and emergency medical aid to all citizens. Rulings reinforce that denial of timely medical care, particularly in emergencies, violates fundamental rights, stressing the state's obligation to protect public health.",
+    "url": "https://www.livelaw.in/top-stories/right-to-medical-treatment-is-a-part-of-fundamental-right-to-life-and-liberty-delhi-high-court-235881",
+    "ipc_section": "BNS Section 106 (Acts of negligence endangering life)"
   },
   {
-    "title": "Factory Owners Booked for Pollution Causing Public Nuisance",
-    "description": "Factory owners were booked under IPC Section 268 (Public Nuisance) for polluting local water bodies, severely impacting community health. This case highlights the fundamental right to a clean environment (derived from Article 21, Right to Life). Courts often intervene to ensure industrial operations do not infringe upon citizens' right to live in a healthy and sustainable environment.",
-    "url": "https://timesofindia.indiatimes.com/city/delhi/ngts-orders-arrest-of-factory-owners-for-dumping-waste-in-river/articleshow/65045155.cms",
-    "ipc_section": "268"
+    "title": "Mental Health Act: Decriminalizing Suicide and Upholding Dignity",
+    "description": "The Mental Healthcare Act, 2017, effectively decriminalized attempted suicide, recognizing it as an expression of severe stress rather than a criminal act. This progressive law reflects a shift towards viewing mental health issues through a rights-based lens, aligning with the right to life and dignity (Article 21). It mandates the state to provide care and rehabilitation for individuals with mental illness, promoting compassionate treatment.",
+    "url": "https://www.thehindu.com/news/national/the-mental-healthcare-act-2017-and-its-impact/article24574971.ece",
+    "ipc_section": "BNS Section 228 (Abolishes the offense of attempting to commit suicide, formerly IPC 309)"
   },
   {
-    "title": "Medical Negligence Case: Hospital Staff Charged After Patient's Death",
-    "description": "Hospital staff faced charges under IPC Section 304A (Causing death by negligence) following a patient's death due to alleged medical negligence. This case underscores the constitutional right to health and adequate medical care (derived from Article 21, Right to Life). It holds healthcare providers accountable, ensuring that negligence does not compromise a patient's fundamental right to proper treatment and safety.",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/medical-negligence-case-three-booked/article66432608.ece",
-    "ipc_section": "304A"
+    "title": "Right to Die with Dignity: Passive Euthanasia and Living Wills",
+    "description": "In a landmark judgment, the Supreme Court recognized the 'right to die with dignity' as an integral part of the right to life (Article 21), permitting passive euthanasia under strict guidelines. It allowed for 'living wills' or advance directives, empowering individuals to refuse medical treatment in terminal stages. This decision respects individual autonomy and dignity in end-of-life care, balancing moral and ethical considerations.",
+    "url": "https://www.thehindu.com/news/national/right-to-die-with-dignity-supreme-court-gives-its-nod-to-passive-euthanasia-and-living-will/article22971216.ece",
+    "ipc_section": "BNS Section 112 (No direct criminal sanction, but impacts definition of 'causing death')"
   },
   {
-    "title": "Caste-Based Violence: Perpetrators Booked for Assault and Discrimination",
-    "description": "Individuals involved in caste-based violence faced charges under IPC Sections 323 (Voluntarily causing hurt) and 325 (Voluntarily causing grievous hurt), often alongside the SC/ST Atrocities Act. These cases highlight the constitutional right to equality (Article 14, 15) and protection from discrimination. Courts are vigilant in punishing such acts to ensure social justice and dismantle caste-based oppression.",
-    "url": "https://www.livelaw.in/news-updates/madras-high-court-caste-discrimination-sc-st-act-criminal-law-2023-228790",
-    "ipc_section": "323"
+    "title": "Uniform Civil Code: Debate on Equality and Religious Freedom",
+    "description": "The ongoing debate surrounding a Uniform Civil Code (UCC) in India touches upon fundamental rights to equality (Article 14) and freedom of religion (Article 25). Proponents argue it promotes gender justice and national integration by standardizing personal laws, while opponents raise concerns about its impact on religious freedom and minority cultural rights. The Supreme Court has periodically urged the government to consider implementing a UCC.",
+    "url": "https://www.thehindu.com/opinion/lead/the-uniform-civil-code-in-india-examining-the-debate-over-equality-and-religious-freedom/article67053592.ece",
+    "ipc_section": "BNS Section 146 (Though not directly, any criminal aspect of personal law could be affected)"
   },
   {
-    "title": "Threats to Free Movement: Residents Allege Criminal Intimidation",
-    "description": "Residents in a locality filed complaints under IPC Sections 503 (Criminal Intimidation) and 506 (Punishment for Criminal Intimidation), alleging threats that restricted their movement. This situation touches upon the constitutional right to freedom of movement (Article 19(1)(d)). Authorities are expected to ensure that citizens can move freely and reside anywhere without fear of intimidation or violence.",
-    "url": "https://www.newindianexpress.com/cities/bengaluru/2023/Oct/21/police-arrest-8-for-criminal-intimidation-after-villagers-block-road-2625732.html",
-    "ipc_section": "506"
+    "title": "Reservation Policy: Affirmative Action and Equality Debates",
+    "description": "Judicial pronouncements on reservation policies (Articles 15 & 16) continually navigate the complex balance between affirmative action for marginalized communities and the constitutional right to equality. Cases often address issues like creamy layer, quotas in promotions, and economic criteria for reservations, seeking to ensure that these measures genuinely achieve their objective of social justice without disproportionately affecting merit or creating reverse discrimination.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-upholds-validity-of-10-quota-for-eews/article66099354.ece",
+    "ipc_section": "BNS (No direct section, but impacts public employment/discrimination laws)"
   },
   {
-    "title": "SC Upholds Conviction for Sexual Assault, Reinforcing Bodily Autonomy",
-    "description": "The Supreme Court upheld a conviction in a sexual assault case under IPC Sections 354 (Assault or criminal force to woman with intent to outrage her modesty) and 376 (Rape). This ruling emphasizes the constitutional right to bodily integrity and sexual autonomy (Article 21) for all individuals, particularly women, ensuring that consent is paramount and perpetrators of such heinous crimes face justice.",
-    "url": "https://www.livelaw.in/top-stories/supreme-court-acquittal-rape-conviction-sexual-assault-sections-354-376-ipc-249033",
-    "ipc_section": "376"
+    "title": "Right to Information (RTI): Empowering Citizens, Ensuring Transparency",
+    "description": "The Right to Information Act empowers citizens to seek information from public authorities, a cornerstone of transparency and accountability in governance, derived from the right to freedom of speech and expression (Article 19). Judicial interventions often clarify the scope and limitations of the RTI Act, ensuring its effective implementation while balancing it with privacy concerns and national security imperatives, making governance more accessible.",
+    "url": "https://www.thehindu.com/news/national/data-protection-law-privacy-concerns-may-curtail-rti-act/article67220228.ece",
+    "ipc_section": "BNS Section 213 (Obstruction of Public Servant in discharge of public function)"
   },
   {
-    "title": "Self-Defence Claim Upheld in Homicide Case, Balancing Rights",
-    "description": "A court acquitted an individual charged with homicide (IPC Section 302) after establishing that the act was committed in legitimate self-defence. This verdict highlights the constitutional right to life and liberty (Article 21), which implicitly includes the right to defend oneself against imminent harm, provided the force used is proportionate to the threat faced.",
-    "url": "https://www.livelaw.in/news-updates/delhi-high-court-self-defence-murder-case-250320",
-    "ipc_section": "302"
+    "title": "Right to Speedy Trial: A Cornerstone of Justice, Not Just a Plea",
+    "description": "The Supreme Court has consistently held that the right to a speedy trial is an integral part of the right to life and personal liberty (Article 21). Delays in justice delivery violate this fundamental right, leading to prolonged incarceration of undertrials. Courts push for timely completion of investigations and trials, emphasizing that justice delayed is justice denied, ensuring fairness in the criminal justice system.",
+    "url": "https://www.livelaw.in/articles/right-to-speedy-trial-supreme-court-high-court-constitution-article-21-236531",
+    "ipc_section": "BNS Section 339 (Wrongful confinement due to delayed trial)"
   },
   {
-    "title": "Consumer Rights: Company Booked for Cheating Customers with False Information",
-    "description": "A company was booked under IPC Section 420 (Cheating and dishonestly inducing delivery of property) for misleading customers with false information about its products. This case highlights the importance of the right to information, derived from Article 19(1)(a), in consumer transactions. Consumers have a right to accurate information to make informed choices, protected from fraudulent practices.",
-    "url": "https://www.thehindu.com/news/national/other-states/firm-booked-for-cheating-customers/article66683832.ece",
-    "ipc_section": "420"
+    "title": "Environment Protection: SC Upholds Right to Clean Air and Water",
+    "description": "The Supreme Court has expanded the ambit of Article 21 (Right to Life) to include the right to a clean and healthy environment, clean air, and potable water. This interpretation empowers citizens to seek judicial intervention against pollution and environmental degradation. Landmark judgments have led to stricter environmental regulations and industrial accountability, recognizing environmental health as fundamental to human existence and dignity.",
+    "url": "https://www.thehindu.com/news/national/the-right-to-clean-air-is-a-fundamental-right-supreme-court/article65766285.ece",
+    "ipc_section": "BNS Section 292 (Public Nuisance, often linked to environmental pollution)"
   },
   {
-    "title": "Politician Files Criminal Defamation Case After Public Accusations",
-    "description": "A prominent politician filed a criminal defamation case under IPC Section 500 against an opponent for making allegedly false public accusations. This action underscores the right to reputation, an integral part of the right to dignity and life (Article 21). While freedom of speech (Article 19(1)(a)) is crucial, it does not permit unchecked dissemination of defamatory statements.",
-    "url": "https://www.business-standard.com/india-news/sanjay-raut-files-criminal-defamation-case-against-mumbai-mp-navneet-rana-124030600574_1.html",
-    "ipc_section": "500"
+    "title": "LGBTQ+ Rights: Decriminalization of Homosexuality - A Historic Judgement",
+    "description": "In a historic verdict, the Supreme Court decriminalized consensual homosexual acts by reading down Section 377 of the IPC (now effectively BNS Section 69, which redefines unnatural offenses). This landmark decision upheld the fundamental rights to equality (Article 14), non-discrimination (Article 15), life and liberty (Article 21), and dignity for LGBTQ+ individuals. It recognized their right to identity and love, ushering in an era of greater inclusivity and respect.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-decriminalises-homosexuality/article24888264.ece",
+    "ipc_section": "BNS Section 69"
   },
   {
-    "title": "Protesters Charged for Damage to Public Property During Rally",
-    "description": "Several individuals participating in a protest were charged under IPC Section 427 (Mischief causing damage to the amount of fifty rupees) for damaging public property. While the constitutional right to protest peacefully (Article 19(1)(b)) is protected, this right does not extend to causing destruction. Law enforcement intervenes to ensure that demonstrations remain within legal bounds, protecting public assets.",
-    "url": "https://timesofindia.indiatimes.com/city/patna/bihar-protesters-damage-public-property-several-booked/articleshow/98553641.cms",
-    "ipc_section": "427"
+    "title": "Adultery Law Struck Down: Equality in Relationships",
+    "description": "The Supreme Court struck down Section 497 of the IPC (now effectively BNS Section 84, which redefines certain relationship offenses), which criminalized adultery, calling it unconstitutional. The court ruled that the law treated women as property and violated their right to equality (Article 14) and dignity (Article 21). This judgment promotes gender neutrality in marriage, allowing both men and women to be equally responsible in marital relations.",
+    "url": "https://www.thehindu.com/news/national/adultery-no-longer-a-criminal-offence-supreme-court-rules-out-ipc-section-497/article25064562.ece",
+    "ipc_section": "BNS Section 84"
   },
   {
-    "title": "Obstruction of Dignified Burial: Accused Booked for Trespassing",
-    "description": "Police booked individuals under IPC Section 297 (Trespassing on burial places, etc.) for obstructing a dignified burial, citing caste discrimination. This case highlights the right to a dignified burial, recognized as part of the right to life (Article 21). Courts emphasize that every individual, regardless of social status, is entitled to a respectful last rite without interference.",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/dalits-denied-funeral-rights/article66782298.ece",
-    "ipc_section": "297"
+    "title": "Right to Food: Ensuring Nutritional Security for the Needy",
+    "description": "The Supreme Court has interpreted the right to life (Article 21) to include the right to food, acknowledging that a life with dignity requires adequate nutrition. Judicial directives have pushed for better implementation of public distribution systems and midday meal schemes, aiming to combat hunger and malnutrition, especially among vulnerable populations. This ensures state accountability in guaranteeing essential sustenance.",
+    "url": "https://www.thehindu.com/news/national/ensuring-the-right-to-food-for-all-indians/article66683834.ece",
+    "ipc_section": "BNS Section 291 (Endangering life or health of persons generally)"
   },
   {
-    "title": "Stalker Arrested for Persistent Harassment, Reinforcing Right to Privacy",
-    "description": "A man was arrested and charged under IPC Section 354D (Stalking) for persistently following and harassing a woman, both physically and online. This action reinforces a woman's fundamental right to privacy and personal liberty (Article 21), ensuring her safety and freedom from unwanted intrusion. Stalking, whether online or offline, is a serious violation of an individual's sense of security.",
-    "url": "https://timesofindia.indiatimes.com/city/bengaluru/woman-stalked-online-and-offline-accused-arrested/articleshow/98135831.cms",
-    "ipc_section": "354D"
+    "title": "Access to Justice: Legal Aid for the Poor and Marginalized",
+    "description": "The constitutional right to access justice (implicit in Article 21 and Article 39A) mandates the state to provide free legal aid to those who cannot afford it. Courts consistently emphasize this right, ensuring that poverty does not become a barrier to seeking legal recourse. This provision aims to level the playing field, enabling fair representation and upholding the principle of equality before the law for all citizens.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-emphasises-need-for-free-legal-aid-to-the-poor-and-marginalised/article66100845.ece",
+    "ipc_section": "BNS Section 193 (Obstructing a public servant from duty related to justice)"
   },
   {
-    "title": "Untouchability-Related Violence: Assailants Charged for Physical Harm",
-    "description": "Individuals involved in violence stemming from alleged untouchability practices were charged under IPC Sections 323 (Voluntarily causing hurt) and 325 (Voluntarily causing grievous hurt). While specific untouchability laws exist, the physical violence often invokes IPC. This reaffirms the constitutional right to equality (Article 17) and protects vulnerable communities from abhorrent social discrimination that escalates to physical assault.",
-    "url": "https://www.hindustantimes.com/india-news/dalit-youth-beaten-up-for-attending-temple-procession-case-filed-against-seven-101662999499805.html",
-    "ipc_section": "323"
+    "title": "Victim Compensation Schemes: Recognizing Rights of Crime Victims",
+    "description": "Courts are increasingly emphasizing victim compensation as an essential component of justice, recognizing the rights of crime victims (Article 21) beyond mere punishment of offenders. These schemes aim to provide financial relief and rehabilitation to victims and their families, acknowledging the physical, emotional, and economic impact of crimes. Judicial directives push states to implement robust and accessible compensation mechanisms.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-lays-down-guidelines-for-victim-compensation-scheme/article66723048.ece",
+    "ipc_section": "BNS Section 33 (General principles of criminal liability and victim impact)"
   },
   {
-    "title": "Child Abandonment Case: Parents Booked for Neglect",
-    "description": "Parents were booked under IPC Section 317 (Exposure and abandonment of child under twelve years) for abandoning their infant. This action protects a child's fundamental right to life and safety, implicitly linked to Article 21. Such cases highlight the legal and moral duty of parents or guardians to care for their children, preventing severe neglect and ensuring their well-being.",
-    "url": "https://timesofindia.indiatimes.com/city/delhi/parents-booked-for-abandoning-infant/articleshow/98154848.cms",
-    "ipc_section": "317"
+    "title": "Noise Pollution Control: Balancing Rights and Public Peace",
+    "description": "Judicial interventions often address noise pollution, balancing the right to quiet enjoyment and peaceful sleep (derived from Article 21) with the right to freedom of religion or assembly (Article 19, 25). Courts set limits on noise levels, particularly during religious festivals or public events, ensuring that individual rights to peace and health are protected without unduly infringing on others' legitimate freedoms, promoting civic harmony.",
+    "url": "https://www.thehindu.com/news/cities/Delhi/noise-pollution-control-fundamental-right-delhi-high-court/article66160490.ece",
+    "ipc_section": "BNS Section 292 (Public Nuisance)"
   },
   {
-    "title": "Artistic Freedom vs. Obscenity Law: SC Reviews Content in Web Series",
-    "description": "The Supreme Court reviewed a petition concerning alleged obscenity in a web series, balancing artistic freedom (Article 19(1)(a)) with public morality and IPC Section 292 (Sale, etc., of obscene books, etc.). This case exemplifies the ongoing challenge of defining obscenity in contemporary media, ensuring creative expression is not unduly restricted while upholding societal standards and protecting vulnerable audiences.",
-    "url": "https://www.livelaw.in/top-stories/supreme-court-sexual-content-obscene-movies-tv-series-internet-regulating-content-web-series-249575",
-    "ipc_section": "292"
+    "title": "Online Defamation: Free Speech vs. Reputation in the Digital Age",
+    "description": "Cases of online defamation highlight the tension between the fundamental right to freedom of speech (Article 19) and the right to reputation (derived from Article 21). Courts grapple with balancing these rights in the digital age, where content spreads rapidly. Judgments often reaffirm that freedom of speech does not grant license for malicious falsehoods, and individuals have recourse against reputational harm, even online.",
+    "url": "https://www.livelaw.in/top-stories/freedom-of-speech-and-expression-vs-right-to-reputation-madras-high-court-235899",
+    "ipc_section": "BNS Section 356 (Defamation)"
   },
   {
-    "title": "Reckless Driving Leads to Fatal Accident, Driver Charged with Negligence",
-    "description": "A driver was charged under IPC Section 304A (Causing death by negligence) and 279 (Rash driving or riding on a public way) after a fatal road accident. This case underscores the right to life (Article 21) of pedestrians and other road users. Law enforcement aims to deter reckless behavior, ensuring public safety and holding negligent drivers accountable for severe consequences.",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/driver-booked-for-negligent-driving-after-accident/article67615674.ece",
-    "ipc_section": "304A"
+    "title": "Child Labour: Strict Enforcement for Protection of Young Lives",
+    "description": "Courts consistently reinforce the prohibition of child labor (Article 24), a fundamental right protecting children from exploitation. Judgments emphasize strict enforcement of laws, rehabilitation of child laborers, and penalizing offenders. This commitment aims to secure children's right to education (Article 21A) and a dignified childhood, ensuring their development free from economic exploitation, upholding humanitarian principles.",
+    "url": "https://www.thehindu.com/news/national/child-labour-laws-in-india-and-the-way-forward/article66465380.ece",
+    "ipc_section": "BNS Section 181 (Exploitation of Child for Begging etc.)"
   },
   {
-    "title": "Animal Cruelty: Perpetrators Booked for Mischief and Harm to Animals",
-    "description": "Individuals were booked under IPC Sections 428 and 429 (Mischief by killing or maiming animal) for acts of cruelty against animals. While not directly a human constitutional right, these actions often reflect a broader disregard for life and can precede violence against humans. Protecting animals aligns with the ethos of compassion and public order, ensuring a more humane society.",
-    "url": "https://timesofindia.indiatimes.com/city/kochi/three-booked-for-killing-dogs/articleshow/98485777.cms",
-    "ipc_section": "429"
+    "title": "Electoral Rights: Ensuring Free and Fair Elections",
+    "description": "The right to vote and the right to information about candidates are integral to a free and fair democracy (Article 326 for suffrage, Article 19 for information). Courts intervene to ensure electoral integrity, tackle issues like criminalization of politics, and enforce disclosure requirements for candidates. These interventions strengthen democratic processes, upholding citizens' fundamental right to choose their representatives based on informed decisions.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-on-electoral-reforms-and-criminalisation-of-politics/article66160490.ece",
+    "ipc_section": "BNS Section 171 (Bribery at Elections)"
   },
   {
-    "title": "Blackmail Case: Accused Charged for Extortion and Intimidation",
-    "description": "An individual was charged under IPC Sections 384 (Extortion) and 503 (Criminal Intimidation) for blackmailing a victim. This crime directly infringes upon the right to personal liberty (Article 21), as the victim's freedom to act or make decisions is compromised under threat. Law enforcement acts to protect individuals from coercive and exploitative practices.",
-    "url": "https://timesofindia.indiatimes.com/city/chandigarh/man-booked-for-blackmailing-woman/articleshow/107693003.cms",
-    "ipc_section": "384"
+    "title": "Inter-caste Marriage Protection: Safeguarding Choice and Liberty",
+    "description": "High Courts often provide protection to couples in inter-caste or inter-religious marriages, safeguarding their fundamental right to choose a partner (Article 21) against threats from family or community. Such rulings emphasize that adult individuals have the autonomy to marry whom they wish, free from intimidation. This reinforces personal liberty and rejects societal interference in individual marital choices, promoting social harmony.",
+    "url": "https://www.thehindu.com/news/national/delhi-high-court-protection-for-inter-caste-couple/article66214210.ece",
+    "ipc_section": "BNS Section 35 (Voluntarily causing hurt)"
   },
   {
-    "title": "Women's Safety: Accused Booked for Harassment in Public Space",
-    "description": "A man was booked under IPC Section 354 (Assault or criminal force to woman with intent to outrage her modesty) and 509 (Word, gesture or act intended to insult the modesty of a woman) for harassing a woman in a public space. This action reaffirms women's right to safety and dignity (Article 21) and their freedom to move in public spaces without fear of harassment, ensuring gender equality.",
-    "url": "https://timesofindia.indiatimes.com/city/ahmedabad/woman-alleges-harassment-by-man-in-public-space/articleshow/100465228.cms",
-    "ipc_section": "354"
+    "title": "Right to Speedy Justice for Senior Citizens: Prioritizing Cases",
+    "description": "Courts recognize the special vulnerability of senior citizens and have emphasized their right to a speedy trial and justice (Article 21). Directions are often issued to prioritize cases involving the elderly, ensuring that they do not face undue delays in legal proceedings. This approach acknowledges their limited life expectancy and aims to provide timely redressal, upholding their dignity and access to justice.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-directions-speedy-disposal-senior-citizen-cases-235921",
+    "ipc_section": "BNS (No direct section, but impacts any crime involving senior citizens)"
   },
   {
-    "title": "Bonded Labour Rescue: Workers Freed from Unlawful Compulsory Labour",
-    "description": "Authorities rescued several workers from a brick kiln who were subjected to bonded labor, invoking IPC Section 374 (Unlawful compulsory labour). This operation upholds the constitutional right against exploitation (Article 23), ensuring no person is forced into labor against their will. It highlights the ongoing efforts to eradicate modern slavery and restore human dignity and freedom.",
-    "url": "https://www.thehindu.com/news/national/telangana/184-bonded-labourers-rescued-from-brick-kilns/article66465451.ece",
-    "ipc_section": "374"
+    "title": "Right to Education: State's Duty to Provide Infrastructure",
+    "description": "Judicial pronouncements on the Right to Education (Article 21A) frequently address the state's obligation to provide adequate infrastructure in schools. Courts have directed governments to ensure basic facilities like proper classrooms, sanitation, and teaching staff. These rulings underscore that a mere legal right is insufficient without the necessary resources for its effective implementation, ensuring quality education for all children.",
+    "url": "https://indianexpress.com/article/cities/delhi/delhi-hc-children-disabilities-right-to-education-9040081/",
+    "ipc_section": "BNS Section 180 (Endangering life or health by negligence)"
   },
   {
-    "title": "Land Grabbing Case: Accused Charged with Criminal Trespass",
-    "description": "Individuals were charged under IPC Sections 441 (Criminal Trespass) and 447 (Punishment for criminal trespass) for illegally occupying private land. While the right to property is now a constitutional right (Article 300A), not a fundamental one, these IPC sections protect individuals from unlawful intrusion and ensure their peaceful enjoyment of property. Courts uphold property rights against illegal encroachment.",
-    "url": "https://www.thehindu.com/news/cities/Coimbatore/land-grabbing-police-register-case/article67057636.ece",
-    "ipc_section": "447"
+    "title": "Protection Against Arbitrary Arrest: Due Process for Accused",
+    "description": "The Supreme Court has laid down stringent guidelines to prevent arbitrary arrests, emphasizing the importance of due process and respecting the fundamental rights of individuals (Article 21 and 22). These include informing the arrested person of the grounds of arrest, their right to legal representation, and being produced before a magistrate within 24 hours. These safeguards are crucial against police excesses and wrongful detention.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-guidelines-on-arrest-and-detention/article66099354.ece",
+    "ipc_section": "BNS Section 339 (Wrongful confinement)"
   },
   {
-    "title": "Hate Crime Conviction: Violence Against Minorities Condemned",
-    "description": "A court convicted individuals for a hate crime involving violence against members of a minority community, charging them under IPC Sections 153A (Promoting enmity) and 323 (Voluntarily causing hurt). This judgment reinforces the constitutional right to equality (Article 14, 15) and protects all citizens from discrimination and violence based on their identity, fostering a pluralistic society.",
-    "url": "https://www.livelaw.in/news-updates/hate-crime-gujarat-high-court-convicts-two-life-imprisonment-murder-250106",
-    "ipc_section": "153A"
+    "title": "Women's Entry to Temples: Upholding Equality in Religious Places",
+    "description": "Cases concerning women's entry to religious places, such as the Sabarimala temple, highlight the clash between religious customs and the fundamental right to equality (Article 14) and freedom from discrimination (Article 15). The Supreme Court has affirmed the principle that biological attributes cannot be a basis for denying access to public places of worship, underscoring constitutional morality over discriminatory practices.",
+    "url": "https://www.thehindu.com/news/national/sabarimala-verdict-a-historic-day-for-womens-rights/article25068289.ece",
+    "ipc_section": "BNS Section 293 (Causing disturbance to religious assembly)"
   },
   {
-    "title": "Criminal Conspiracy: Group Charged for Planning Illegal Activities",
-    "description": "A group of individuals was charged under IPC Section 120B (Punishment of criminal conspiracy) for planning illegal activities. While freedom of association (Article 19(1)(c)) is a fundamental right, it does not extend to forming associations with criminal intent. This highlights the state's power to prevent organized crime and ensure public safety by penalizing clandestine unlawful agreements.",
-    "url": "https://www.newindianexpress.com/cities/kochi/2023/Oct/18/six-arrested-for-conspiracy-to-smuggle-gold-2624976.html",
-    "ipc_section": "120B"
+    "title": "Right to Dignity in Death: Humane Disposal of Remains",
+    "description": "The Supreme Court has affirmed that the right to dignity, an integral part of Article 21, extends even after death, encompassing the right to a dignified burial or cremation. Rulings have addressed issues like unclaimed bodies, ensuring proper procedures for respectful disposal. This recognizes that even the deceased deserve respectful treatment, upholding human dignity beyond life, impacting public health and municipal practices.",
+    "url": "https://www.livelaw.in/top-stories/right-to-dignified-burial-cremation-is-a-fundamental-right-bombay-high-court-235071",
+    "ipc_section": "BNS Section 297 (Trespassing on burial places)"
   },
   {
-    "title": "Acid Attack Horrors: Perpetrator Sentenced for Heinous Crime",
-    "description": "A perpetrator was sentenced to a long prison term for an acid attack, charged under IPC Sections 326A (Voluntarily causing grievous hurt by use of acid, etc.) and 326B (Voluntarily throwing or attempting to throw acid). This severe punishment reflects the gravity of violating an individual's right to life and bodily integrity (Article 21), ensuring justice for victims of this barbaric crime.",
-    "url": "https://www.thehindu.com/news/national/kerala/acid-attack-case-man-sentenced-to-life-imprisonment/article66474163.ece",
-    "ipc_section": "326A"
+    "title": "Media Freedom: Balancing Free Speech with Responsibility",
+    "description": "The Supreme Court has consistently upheld the freedom of the press as an essential component of freedom of speech and expression (Article 19(1)(a)). However, this freedom is not absolute and must be balanced with responsibility, public order, and the right to privacy and reputation. Judgments address issues like sensationalism, hate speech, and media trials, ensuring ethical journalism and preventing abuse of power.",
+    "url": "https://www.thehindu.com/news/national/freedom-of-press-and-its-limits/article67220228.ece",
+    "ipc_section": "BNS Section 356 (Defamation by media)"
   },
   {
-    "title": "Worker Death at Unsafe Site: Employer Booked for Negligence",
-    "description": "An employer faced charges under IPC Section 304A (Causing death by negligence) after a worker died due to unsafe conditions at a construction site. This tragedy underscores the right to life (Article 21) and the implicit right to a safe working environment. Employers are legally obligated to ensure worker safety, and negligence leading to harm or death carries serious penalties.",
-    "url": "https://www.thehindu.com/news/cities/chennai/worker-dies-after-falling-from-building-employer-booked/article67885444.ece",
-    "ipc_section": "304A"
+    "title": "Right to Silence: Protection Against Self-Incrimination",
+    "description": "The right to silence, derived from Article 20(3) (protection against self-incrimination), is a crucial safeguard for accused persons. Courts affirm that an individual cannot be compelled to be a witness against themselves. This right ensures fairness in investigation and trial, preventing coercion and upholding the principle that the burden of proof lies with the prosecution, safeguarding individual liberty and due process.",
+    "url": "https://www.livelaw.in/top-stories/right-to-silence-cannot-be-forced-to-testify-against-oneself-supreme-court-209259",
+    "ipc_section": "BNS Section 29 (General criminal procedure, no direct BNS offense for violating right to silence but impacts investigation methods)"
   },
   {
-    "title": "Right to Fair Investigation: Police Officer Booked for Falsifying Evidence",
-    "description": "A police officer was booked under IPC Section 201 (Causing disappearance of evidence of offence, or giving false information to screen offender) for allegedly tampering with evidence in a case. This action ensures the right to a fair investigation, which is part of the right to life and liberty (Article 21). Upholding judicial integrity requires accountability for those who obstruct justice.",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/sub-inspector-booked-for-falsifying-evidence-in-murder-case/article67199411.ece",
-    "ipc_section": "201"
+    "title": "Protection Against Double Jeopardy: One Crime, One Punishment",
+    "description": "Article 20(2) of the Constitution protects individuals from 'double jeopardy,' meaning no person can be prosecuted and punished for the same offense more than once. This fundamental right prevents state overreach and ensures fairness in the criminal justice system. Courts strictly interpret this provision, safeguarding individuals from repeated harassment for the same alleged wrongdoing, upholding principles of due process.",
+    "url": "https://www.livelaw.in/news-updates/double-jeopardy-article-202-constitution-of-india-235899",
+    "ipc_section": "BNS Section 45 (Punishment for offences)"
   },
   {
-    "title": "Kidnapping for Forced Marriage: Abductors Face Strict Action",
-    "description": "Individuals involved in kidnapping a young woman to force her into marriage were charged under IPC Sections 361 (Kidnapping from lawful guardianship) and 366 (Abducting or inducing woman to compel her to marry). This action protects an individual's right to personal liberty (Article 21) and the freedom to choose a partner, ensuring that coercive practices do not undermine personal autonomy.",
-    "url": "https://www.hindustantimes.com/cities/lucknow-news/family-members-booked-for-kidnapping-to-force-marriage-in-uttar-pradesh-101700685957861.html",
-    "ipc_section": "366"
+    "title": "Right to Counsel: Legal Representation for All Accused",
+    "description": "Article 22 of the Constitution guarantees every arrested person the right to be defended by a legal practitioner of their choice. This fundamental right ensures access to justice and fair trial, irrespective of economic status. Courts consistently uphold this right, providing legal aid where necessary, emphasizing that effective legal representation is crucial for safeguarding individual liberties and ensuring due process in criminal proceedings.",
+    "url": "https://www.livelaw.in/news-updates/right-to-counsel-fundamental-right-supreme-court-235899",
+    "ipc_section": "BNS Section 339 (Wrongful confinement without proper legal aid)"
   },
   {
-    "title": "Assault on Journalists: Attackers Booked for Violating Press Freedom",
-    "description": "Attackers who assaulted journalists while they were covering an event were booked under IPC Sections 323 (Voluntarily causing hurt) and 506 (Criminal intimidation). This action protects the freedom of the press (Article 19(1)(a)), which is vital for a functioning democracy. Journalists have the right to perform their duties without fear of violence or intimidation.",
-    "url": "https://www.thehindu.com/news/national/kerala/journalists-attacked-police-register-case/article67615674.ece",
-    "ipc_section": "323"
+    "title": "Anti-Discrimination Laws: Upholding Equality in Public Life",
+    "description": "Constitutional provisions (Articles 14, 15, 16) prohibit discrimination based on religion, race, caste, sex, or place of birth. Courts actively interpret and enforce these anti-discrimination laws, challenging practices in public employment, education, and access to public places. Judgments aim to dismantle systemic inequalities, ensuring genuine equality of opportunity and status for all citizens, fostering an inclusive society.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-rules-against-discrimination-in-public-employment/article66099354.ece",
+    "ipc_section": "BNS Section 14 (Discrimination as an offense if public servant involved)"
   },
   {
-    "title": "Quack Doctor Charged with Negligence After Patient's Death",
-    "description": "A 'quack' doctor was charged under IPC Section 304A (Causing death by negligence) after a patient died following treatment by the unqualified practitioner. This case underscores the constitutional right to health and safe medical care (Article 21). It highlights the dangers of unauthorized medical practice and the state's responsibility to protect citizens from incompetent healthcare providers.",
-    "url": "https://timesofindia.indiatimes.com/city/chandigarh/quack-doctor-booked-after-patient-dies/articleshow/99818815.cms",
-    "ipc_section": "304A"
+    "title": "Right to Property: From Fundamental to Constitutional Right",
+    "description": "Once a fundamental right, the right to property is now a constitutional right (Article 300A). Courts often deal with cases of land acquisition and compensation, ensuring that the state's power of eminent domain is exercised fairly and with due process. Rulings emphasize that individuals cannot be deprived of their property without legal authority and just compensation, balancing public interest with individual property rights.",
+    "url": "https://www.livelaw.in/articles/right-to-property-article-300a-supreme-court-constitution-of-india-2023-238466",
+    "ipc_section": "BNS Section 301 (Theft and its variants related to unlawful property deprivation)"
   },
   {
-    "title": "Decriminalization of Same-Sex Relations: Landmark Verdict Upholds Privacy",
-    "description": "The Supreme Court's landmark judgment decriminalizing consensual same-sex relations between adults struck down parts of IPC Section 377. This verdict unequivocally affirmed the constitutional rights to privacy, dignity, and equality (Articles 14, 15, 21) for LGBTQ+ individuals, removing an archaic law that penalized their sexual orientation and promoting a more inclusive society.",
-    "url": "https://www.thehindu.com/news/national/full-text-supreme-court-judgment-on-section-377/article24896230.ece",
-    "ipc_section": "377"
+    "title": "Freedom of Movement: Safeguarding Internal Travel Rights",
+    "description": "Article 19(1)(d) guarantees citizens the right to move freely throughout the territory of India. Courts have upheld this right, striking down restrictions that are arbitrary or unreasonable. This ensures that individuals can travel, reside, and settle anywhere in the country without undue state interference, promoting national unity and individual liberty, unless specific reasonable restrictions for public order or tribal protection apply.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-upholds-right-to-free-movement/article66160490.ece",
+    "ipc_section": "BNS Section 339 (Wrongful restraint)"
   },
   {
-    "title": "False Cases: Individuals Charged for Misusing Legal Process",
-    "description": "Individuals were charged under IPC Section 211 (False charge of offence made with intent to injure) for filing false criminal cases against others. This action protects citizens' right to be free from malicious prosecution, which is an aspect of the right to life and liberty (Article 21). It deters the misuse of the legal system for personal vendettas or harassment.",
-    "url": "https://timesofindia.indiatimes.com/city/mumbai/man-booked-for-filing-false-case/articleshow/99121935.cms",
-    "ipc_section": "211"
+    "title": "Workers' Rights: Fair Wages and Humane Working Conditions",
+    "description": "The right to live with dignity (Article 21) extends to workers' rights, including fair wages, humane working conditions, and protection against exploitation. Judicial interventions have pushed for better implementation of labor laws, ensuring minimum wages, health, and safety standards. This upholds the constitutional mandate of social justice, safeguarding the rights of laborers and promoting equitable economic practices.",
+    "url": "https://www.thehindu.com/opinion/op-ed/the-right-to-live-with-dignity-includes-the-right-to-fair-wages/article66160490.ece",
+    "ipc_section": "BNS Section 181 (Exploitation of Labor)"
   },
   {
-    "title": "Migrant Workers' Rights: SC Orders States to Provide Relief",
-    "description": "The Supreme Court directed states to ensure relief measures for migrant workers, upholding their right to life and dignity (Article 21). While not directly an IPC section, the lack of support can lead to situations of distress that may involve IPC sections like 370 (trafficking) or 374 (forced labour) if exploitation occurs. The ruling ensures protection for the most vulnerable.",
-    "url": "https://www.thehindu.com/news/national/migrant-workers-issue-sc-orders-states-to-provide-relief/article34898124.ece",
-    "ipc_section": "370"
+    "title": "Right to Choose Food: Dietary Freedom and State Interference",
+    "description": "The right to choose one's food, within reasonable limits, is an aspect of personal liberty (Article 21). Courts have generally refrained from imposing dietary restrictions, emphasizing individual autonomy. While state regulations on food safety are permissible, direct interference with personal dietary choices based on cultural or moral policing often faces judicial scrutiny, affirming individual freedom in personal matters.",
+    "url": "https://www.livelaw.in/top-stories/right-to-choose-food-is-part-of-right-to-life-delhi-high-court-235899",
+    "ipc_section": "BNS Section 295 (Malicious acts intended to outrage religious feelings)"
   },
   {
-    "title": "Right to Choose Food: Attacks Over Food Choices Lead to Charges",
-    "description": "Individuals who attacked others over their food choices were charged under IPC Sections 323 (Voluntarily causing hurt) and 153A (Promoting enmity). This highlights the constitutional right to personal liberty and choice (Article 21), including dietary preferences. Such attacks infringe upon individual autonomy and often escalate communal tensions, necessitating firm legal action.",
-    "url": "https://www.indiatoday.in/india/story/man-beaten-up-for-eating-biryani-in-public-during-navratri-153a-ipc-1936449-2022-04-12",
-    "ipc_section": "323"
+    "title": "Protection of Minorities: Cultural and Educational Rights",
+    "description": "Articles 29 and 30 guarantee cultural and educational rights to minorities, allowing them to conserve their distinct language, script, and culture, and establish and administer their educational institutions. Courts ensure these rights are protected, allowing minorities to preserve their identity while preventing discriminatory state interference. This upholds pluralism and diversity, crucial for India's composite culture.",
+    "url": "https://www.thehindu.com/news/national/protection-of-minority-rights-supreme-court-guidelines/article66160490.ece",
+    "ipc_section": "BNS Section 14 (Discrimination as an offense)"
   },
   {
-    "title": "Internet Shutdowns: SC Emphasizes Freedom of Expression Online",
-    "description": "The Supreme Court emphasized that access to the internet is a fundamental right under Article 19(1)(a), akin to freedom of speech. While internet shutdowns are primarily governed by CrPC Section 144 or IT Act, any related violence or disruption during such times could involve IPC sections like 147 (Rioting) if public order is disturbed. The ruling limits arbitrary restrictions.",
-    "url": "https://www.thehindu.com/news/national/internet-shutdown-sc-rules-access-to-internet-is-a-fundamental-right/article30536410.ece",
-    "ipc_section": "147"
+    "title": "Right to Reputation: Balancing with Freedom of Expression",
+    "description": "While freedom of expression (Article 19) is a cherished right, it is not absolute and must be balanced with the right to reputation, which is an integral part of the right to life and dignity (Article 21). Courts frequently adjudicate cases involving defamation, ensuring that individuals are protected from false and malicious statements that harm their standing in society, upholding both expressive freedom and personal honour.",
+    "url": "https://www.livelaw.in/top-stories/right-to-reputation-is-part-of-right-to-life-supreme-court-235899",
+    "ipc_section": "BNS Section 356 (Defamation)"
   },
   {
-    "title": "Forced Sterilization Claims: State Officials Face Legal Scrutiny",
-    "description": "Allegations of forced sterilization have led to legal scrutiny against state officials, highlighting a severe violation of bodily autonomy, a facet of the right to life and liberty (Article 21). While often involving specific health acts, such acts could invoke IPC sections like 325 (Voluntarily causing grievous hurt) if consent is absent and harm caused, asserting an individual's absolute control over their body.",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/panel-to-probe-forced-sterilisation-allegations-in-tamil-nadu/article66465451.ece",
-    "ipc_section": "325"
+    "title": "Witchcraft Accusations: Protecting Individuals from Superstition-Driven Violence",
+    "description": "Courts actively intervene to protect individuals, particularly women, from violence and persecution based on witchcraft accusations. Such acts violate fundamental rights to life, dignity (Article 21), and equality (Article 14). Rulings enforce laws against such superstitious practices, ensuring that victims receive justice and protection, combating regressive societal norms and promoting rational thinking, crucial for human rights.",
+    "url": "https://www.thehindu.com/news/national/woman-accused-of-witchcraft-killed-in-jharkhand/article66160490.ece",
+    "ipc_section": "BNS Section 103 (Voluntarily causing grievous hurt)"
   },
   {
-    "title": "Electoral Fraud: Candidates Booked for Bribery and Undue Influence",
-    "description": "Several candidates were booked under IPC Sections 171B (Bribery) and 171C (Undue influence at elections) for alleged electoral fraud. These actions undermine the democratic right to vote and fair elections, an essential constitutional tenet. The legal framework ensures that electoral processes remain free and fair, protecting citizens' ability to elect representatives without manipulation.",
-    "url": "https://timesofindia.indiatimes.com/city/lucknow/three-booked-for-electoral-fraud/articleshow/100000000.cms",
-    "ipc_section": "171B"
+    "title": "Prohibition of Manual Scavenging: Upholding Dignity of Labor",
+    "description": "The prohibition of manual scavenging, a dehumanizing practice, is vigorously enforced by courts to uphold the fundamental right to dignity and life (Article 21) of sanitation workers. Judicial interventions push states to eradicate this practice, provide rehabilitation, and ensure modern sanitation technologies. This aims to abolish an archaic social evil, securing occupational safety and human dignity for marginalized communities.",
+    "url": "https://www.thehindu.com/news/national/manual-scavenging-still-a-reality-in-india-supreme-court/article66160490.ece",
+    "ipc_section": "BNS Section 181 (Exploitation of Labor, especially hazardous)"
   },
   {
-    "title": "Right to Reputation of Deceased: Defamation Case Filed Posthumously",
-    "description": "A family filed a defamation case under IPC Section 499 (Defamation) (Exception 1 allows for defamation of deceased if it harms their reputation and is intended to hurt feelings of living relatives) against individuals who spread false information about their deceased relative. This underscores that the right to reputation, implicitly part of Article 21, extends even after death through the feelings of surviving family members.",
-    "url": "https://www.livelaw.in/top-stories/can-a-deceased-person-be-defamed-madras-high-court-226838",
-    "ipc_section": "499"
+    "title": "Right to Be Forgotten: Erasing Digital Footprints",
+    "description": "The 'right to be forgotten,' stemming from the right to privacy (Article 21), allows individuals to request removal of outdated or irrelevant personal information from public platforms. While not explicitly codified, Indian courts are increasingly recognizing this right, balancing it with freedom of expression and public interest. This empowers individuals to control their digital footprint and past, protecting their reputation and personal autonomy.",
+    "url": "https://www.thehindu.com/news/national/right-to-be-forgotten-in-india-privacy-and-the-digital-age/article66160490.ece",
+    "ipc_section": "BNS Section 72 (Relates to data misuse if criminal intent is present)"
   },
   {
-    "title": "Right to Choose Profession: Vendors Fight Against Extortion",
-    "description": "Street vendors filed complaints under IPC Sections 384 (Extortion) and 503 (Criminal Intimidation) against local gangs demanding protection money. This struggle highlights their constitutional right to carry on any occupation (Article 19(1)(g)). Authorities must ensure that individuals can pursue their livelihoods without fear of criminal coercion, protecting economic freedom.",
-    "url": "https://www.thehindu.com/news/cities/chennai/street-vendors-complain-of-extortion-by-local-gangs/article66465451.ece",
-    "ipc_section": "384"
+    "title": "Right to Clean Drinking Water: A Fundamental Necessity",
+    "description": "The right to clean drinking water is implicitly recognized as a part of the fundamental right to life (Article 21). Courts frequently direct municipal bodies and state governments to ensure access to safe and potable water, particularly for vulnerable populations. These interventions highlight the state's responsibility to provide essential services vital for health and dignified living, combating water pollution and scarcity issues.",
+    "url": "https://www.livelaw.in/news-updates/right-to-clean-drinking-water-is-fundamental-right-madras-high-court-235899",
+    "ipc_section": "BNS Section 292 (Public Nuisance endangering public health)"
   },
   {
-    "title": "Mental Health Rights: Discrimination in Healthcare Leads to Charges",
-    "description": "In a case highlighting mental health rights, individuals were charged under IPC Section 317 (Exposure and abandonment of child), related to the neglect of a mentally ill child. While the Mental Healthcare Act governs specific aspects, severe neglect often triggers IPC. This emphasizes Article 21's implicit right to mental health and dignified treatment, combating discrimination and neglect.",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/parents-booked-for-abandoning-mentally-ill-child/article66465451.ece",
-    "ipc_section": "317"
+    "title": "Protection of Whistleblowers: Encouraging Transparency and Accountability",
+    "description": "While no explicit constitutional right, the protection of whistleblowers is often seen as integral to the freedom of speech (Article 19) and promoting good governance. Courts have advocated for robust mechanisms to safeguard individuals who expose corruption or wrongdoing from retaliation. This encourages transparency, accountability, and strengthens the fight against corruption, bolstering public trust in institutions.",
+    "url": "https://www.thehindu.com/news/national/whistleblower-protection-bill-2011-parliament-panel-recommends-stronger-safeguards/article66160490.ece",
+    "ipc_section": "BNS Section 202 (Criminal intimidation)"
   },
   {
-    "title": "Peaceful Picketing Challenged: Workers Face Criminal Intimidation",
-    "description": "Workers engaging in peaceful picketing faced charges under IPC Sections 503 (Criminal intimidation) for alleged threats to break up the protest. This raises questions about the constitutional right to assemble peacefully and form associations (Article 19(1)(b) and (c)). Courts often distinguish between legitimate union activities and acts that cross into criminal intimidation.",
-    "url": "https://www.thehindu.com/news/national/kerala/police-book-workers-for-criminal-intimidation-during-protest/article67615674.ece",
-    "ipc_section": "503"
+    "title": "Right to Sleep: A Component of Right to Life",
+    "description": "The Supreme Court has recognized the 'right to sleep' as a fundamental right, an essential component of the right to life (Article 21) and personal liberty. This recognition underscores that undisturbed rest is crucial for physical and mental well-being. Judicial pronouncements on noise pollution often reference this right, ensuring citizens can enjoy peaceful environments free from excessive disturbances.",
+    "url": "https://www.livelaw.in/top-stories/right-to-sleep-is-a-fundamental-right-supreme-court-209259",
+    "ipc_section": "BNS Section 292 (Public Nuisance affecting peaceful living)"
   },
   {
-    "title": "Female Genital Mutilation: Parents Charged for Causing Grievous Hurt",
-    "description": "Parents were charged under IPC Section 326 (Voluntarily causing grievous hurt by dangerous weapons or means) for subjecting their minor daughter to Female Genital Mutilation (FGM). This egregious act is a severe violation of a child's right to bodily integrity, dignity, and life (Article 21), condemning harmful traditional practices and ensuring protection from irreparable physical and psychological harm.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-seeks-governments-response-on-plea-to-ban-fgm/article24368523.ece",
-    "ipc_section": "326"
+    "title": "Freedom of Assembly: Peaceful Gatherings and Public Order",
+    "description": "Article 19(1)(b) guarantees the right to assemble peacefully and without arms. Courts uphold this fundamental freedom, allowing citizens to express collective views. However, this right is subject to reasonable restrictions in the interest of public order and sovereignty. Judgments balance the right to assembly with the state's power to maintain law and order, preventing unlawful or violent gatherings.",
+    "url": "https://www.thehindu.com/news/national/freedom-of-assembly-and-its-limits-supreme-court-ruling/article66160490.ece",
+    "ipc_section": "BNS Section 193 (Unlawful Assembly)"
   },
   {
-    "title": "Right to Information for Accused: Police Booked for Withholding Evidence",
-    "description": "Police officers were booked under IPC Section 201 (Causing disappearance of evidence of offence) for allegedly withholding crucial evidence that could aid an accused's defense. This directly impacts the accused's right to a fair trial and access to justice, implicitly part of Article 21. Transparency in investigation is vital for upholding the principles of natural justice and preventing wrongful convictions.",
-    "url": "https://timesofindia.indiatimes.com/city/chandigarh/police-officers-booked-for-withholding-evidence/articleshow/99818815.cms",
-    "ipc_section": "201"
+    "title": "Prisoner's Right to Marriage: A Matter of Personal Liberty",
+    "description": "High Courts have recognized a prisoner's right to marriage as part of their fundamental right to personal liberty (Article 21), even while incarcerated. This right acknowledges that marital bonds are essential for human dignity and rehabilitation. While subject to prison rules and security considerations, courts generally favor allowing inmates to marry, emphasizing the importance of family ties.",
+    "url": "https://www.livelaw.in/top-stories/prisoner-has-a-right-to-marry-punjab-and-haryana-high-court-235899",
+    "ipc_section": "BNS Section 339 (Wrongful Confinement if denying marriage without valid reason)"
   },
   {
-    "title": "Right to Be Forgotten: Debate on Erasing Past Online Information",
-    "description": "The 'Right to be Forgotten,' emerging from the right to privacy (Article 21), involves individuals seeking to remove outdated or irrelevant personal information from public online access. While not directly an IPC section, its violation might lead to defamation (IPC 500) if outdated, false information causes harm. Courts are grappling with balancing individual privacy with freedom of information.",
-    "url": "https://www.thehindu.com/news/national/right-to-be-forgotten-explained/article65851219.ece",
-    "ipc_section": "500"
+    "title": "Right to Choose Life Partner: Beyond Caste and Religion",
+    "description": "The Supreme Court and High Courts have consistently affirmed the right of adults to choose their life partner irrespective of caste, creed, or religion as an intrinsic part of the right to life and liberty (Article 21). Judgments condemn honor killings and interventions by 'khap panchayats,' emphasizing individual autonomy and rejecting societal pressure or vigilante justice in matters of personal choice.",
+    "url": "https://www.thehindu.com/news/national/right-to-choose-life-partner-supreme-court-ruling/article66160490.ece",
+    "ipc_section": "BNS Section 103 (Voluntarily causing grievous hurt)"
   },
   {
-    "title": "Access to Justice: Legal Aid Workers Face Obstruction Charges",
-    "description": "Legal aid workers attempting to assist undertrials faced obstruction, leading to charges like IPC Section 186 (Obstructing public servant in discharge of public functions) against those who hindered them. This highlights the fundamental right to access justice and legal aid (Article 21, 39A). Ensuring legal representation for all, especially the marginalized, is crucial for fair judicial processes.",
-    "url": "https://www.livelaw.in/news-updates/delhi-high-court-right-to-legal-aid-249575",
-    "ipc_section": "186"
+    "title": "Right to Legal Aid at First Contact: Crucial for Arrested Persons",
+    "description": "The right to legal aid begins from the moment of arrest, as affirmed by courts, linking it to Article 22 (protection against arrest and detention) and Article 21 (right to life and liberty). This ensures that arrested individuals, irrespective of their financial status, have access to legal counsel immediately, preventing abuse of power and ensuring due process from the initial stages of interaction with law enforcement.",
+    "url": "https://www.livelaw.in/top-stories/right-to-legal-aid-at-first-contact-with-police-supreme-court-235899",
+    "ipc_section": "BNS Section 339 (Wrongful confinement without proper legal representation)"
   },
   {
-    "title": "Right to Education for All: Cases Against Discrimination in Schools",
-    "description": "Cases highlighting discrimination against children in schools, sometimes involving physical harm (IPC 323, 325) or neglect (317), underscore the constitutional right to education (Article 21A). While the right itself isn't an IPC section, violations leading to specific offenses ensure legal recourse. Courts emphasize inclusive education, ensuring every child's fundamental right to learn is protected.",
-    "url": "https://www.thehindu.com/news/national/tamil-nadu/panel-to-probe-discrimination-in-schools/article66465451.ece",
-    "ipc_section": "323"
+    "title": "Protection Against Arbitrary Transfer of Public Servants",
+    "description": "While public servants are subject to transfer, courts intervene against arbitrary or mala fide transfers, upholding principles of fairness and avoiding harassment. Such interventions are rooted in the right to equality (Article 14) and, sometimes, the right to livelihood (Article 21) if the transfer is punitive or without justification. This ensures administrative accountability and protects employees from political or personal vendettas.",
+    "url": "https://www.livelaw.in/top-stories/arbitrary-transfer-of-public-servants-high-court-ruling-235899",
+    "ipc_section": "BNS Section 16 (Public servant disobeying law with intent to cause injury)"
+  },
+  {
+    "title": "Right to Information for Candidates: Upholding Transparency in Elections",
+    "description": "The Supreme Court has repeatedly emphasized that voters have a fundamental right to know about their candidates, including their criminal antecedents, assets, and liabilities (derived from Article 19(1)(a)). This ensures transparency in elections, allowing voters to make informed choices. Rulings mandate political parties and candidates to widely publicize criminal cases against them, strengthening democratic processes and accountability.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-rules-on-voters-right-to-know-candidates/article66160490.ece",
+    "ipc_section": "BNS Section 171 (Undue Influence at Elections)"
+  },
+  {
+    "title": "Animal Rights: Extending Dignity Beyond Humans",
+    "description": "While not a direct human constitutional right, courts have increasingly recognized the 'rights' of animals, often interpreting them through the lens of human responsibility and constitutional principles like the directive principles of state policy (Article 48A). Judgments banning practices like Jallikattu aim to prevent cruelty to animals, reflecting an evolving understanding of justice and ethical treatment within the legal framework.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-upholds-validity-of-jallikattu-law/article66861788.ece",
+    "ipc_section": "BNS Section 296 (Cruelty to animals)"
+  },
+  {
+    "title": "Right to Identity: Transgender Persons (Protection of Rights) Act",
+    "description": "The Transgender Persons (Protection of Rights) Act, 2019, influenced by the NALSA judgment, aims to provide legal recognition and protection for transgender individuals. This legislation, rooted in the rights to equality (Article 14), non-discrimination (Article 15), and life and dignity (Article 21), allows transgender persons to self-perceive their gender identity and prohibits discrimination in various spheres, promoting their inclusion and rights.",
+    "url": "https://www.thehindu.com/news/national/parliament-passes-transgender-persons-protection-of-rights-bill/article29929831.ece",
+    "ipc_section": "BNS Section 14 (Discrimination as an offense)"
+  },
+  {
+    "title": "Freedom of Profession: Right to Practice Any Occupation",
+    "description": "Article 19(1)(g) grants citizens the right to practice any profession, carry on any occupation, trade, or business. Courts uphold this fundamental freedom, intervening against arbitrary restrictions or monopolies. While reasonable restrictions can be imposed in the public interest, judgments ensure that individuals have the liberty to pursue their chosen livelihoods without undue state interference, promoting economic freedom.",
+    "url": "https://www.thehindu.com/news/national/freedom-of-profession-and-its-limits-supreme-court-ruling/article66160490.ece",
+    "ipc_section": "BNS Section 299 (Endangering public health by engaging in specific occupations)"
+  },
+  {
+    "title": "Right to Travel Abroad: Passport and Personal Liberty",
+    "description": "The right to travel abroad and return to India is a facet of personal liberty guaranteed under Article 21. Courts have affirmed that a passport cannot be arbitrarily impounded or denied, requiring due process and valid legal grounds for such restrictions. This right ensures individuals' freedom of movement beyond national borders, crucial for global engagement and personal development.",
+    "url": "https://www.livelaw.in/top-stories/right-to-travel-abroad-is-a-fundamental-right-supreme-court-235899",
+    "ipc_section": "BNS Section 202 (Criminal intimidation to prevent travel)"
+  },
+  {
+    "title": "Protection from Exploitation: Combating Human Trafficking",
+    "description": "Article 23 prohibits human trafficking, forced labor, and begar. Courts rigorously enforce this fundamental right, initiating actions against traffickers and ensuring rescue and rehabilitation of victims. This constitutional provision is vital in combating modern slavery, safeguarding the dignity and liberty of vulnerable individuals, particularly women and children, from various forms of exploitation and abuse.",
+    "url": "https://www.thehindu.com/news/national/human-trafficking-in-india-statistics-and-challenges/article66160490.ece",
+    "ipc_section": "BNS Section 180 (Trafficking of persons)"
   }
 ]

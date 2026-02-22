@@ -1,302 +1,326 @@
 [
   {
-    "title": "Underpaid? Know Your Right to Fair Minimum Wages",
-    "description": "Every employee in India is legally entitled to a minimum wage, which varies by state and industry. If your employer pays less than the mandated amount, you have the right to claim the difference. This ensures fair living standards and prevents exploitation.",
-    "url": "https://www.livelaw.in/labour-law/minimum-wages-code-on-wages-supreme-court-235738",
-    "ipc_section": "The Code on Wages, 2019, Section 9"
+    "title": "Workplace Harassment Is No Joke: Manager Faces Charges for Sexual Remarks",
+    "description": "An employee successfully lodged a complaint against her manager for making inappropriate sexual remarks and gestures at the workplace. This highlights employees' right to a safe environment free from sexual harassment. Employers are obligated to provide a robust grievance redressal mechanism under the law, ensuring swift action against offenders. Ignorance of such conduct can lead to severe penalties for the management.",
+    "url": "https://www.livelaw.in/top-stories/sexual-harassment-at-workplace-posh-act-manager-conviction-221081",
+    "ipc_section": "BNS Section 74"
   },
   {
-    "title": "Working Extra? Demand Your Due Overtime Compensation",
-    "description": "If you work beyond your standard working hours, your employer must pay you overtime, typically at twice the ordinary rate of wages. Maintaining accurate records of your extra hours is crucial to claiming your rightful compensation and preventing wage theft.",
-    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1179068/overtime-under-indian-labour-laws",
-    "ipc_section": "The Code on Wages, 2019, Section 14"
+    "title": "Don't Hold My Wages! Employer Booked for Withholding Salaries",
+    "description": "A construction company owner was arrested after multiple workers filed a complaint alleging non-payment of their earned wages for months. This action underscores the legal protection against wage theft. Employees have a right to timely payment of their remuneration as per contract and law. Withholding wages intentionally can lead to criminal charges, compelling employers to fulfill their financial obligations promptly.",
+    "url": "https://timesofindia.indiatimes.com/city/chennai/tn-firms-book-owners-for-not-paying-salaries/articleshow/96813292.cms",
+    "ipc_section": "BNS Section 318"
   },
   {
-    "title": "Delayed Salary? Know Your Right to Timely Wage Payment",
-    "description": "Employers are legally obligated to pay wages on time, usually before the 7th or 10th day of the succeeding month, depending on the establishment's size. Persistent delays in salary payment can lead to legal action against the employer and compensation claims for employees.",
-    "url": "https://www.business-standard.com/india-news/delay-in-payment-of-wages-could-attract-imprisonment-for-employers-120021901458_1.html",
-    "ipc_section": "The Code on Wages, 2019, Section 15"
+    "title": "Fatal Negligence: Factory Owner Charged After Worker's Death",
+    "description": "Following a tragic industrial accident that led to a worker's death, the factory owner and supervisors were booked for negligence. This case emphasizes the employer's stringent responsibility to ensure a safe working environment and adherence to all safety protocols. Failure to do so, resulting in loss of life, can lead to charges of causing death by negligence, holding management accountable for workplace safety lapses.",
+    "url": "https://www.newindianexpress.com/cities/kochi/2023/Oct/18/factory-owners-arrested-after-workers-death-in-accident-2624890.html",
+    "ipc_section": "BNS Section 106"
   },
   {
-    "title": "Unfair Deductions? Understand Your Wage Protection Rights",
-    "description": "Your employer cannot make arbitrary deductions from your salary. Only specific deductions like provident fund, income tax, or authorized advances are permissible. If unlawful deductions occur, you have the right to challenge them and recover the withheld amounts.",
-    "url": "https://taxguru.in/corporate-law/deduction-wages-section-7-payment-wages-act-1936.html",
-    "ipc_section": "The Code on Wages, 2019, Section 18"
+    "title": "Child Labor Crackdown: Rescued Minors Highlight Exploitation",
+    "description": "Authorities rescued several minor children forced into labor at a brick kiln, leading to the arrest of the contractor. This action reinforces India's strict laws against child labor and the criminal liabilities associated with it. Exploiting children for economic gain is a severe offense, and both direct employers and intermediaries can face imprisonment and heavy fines, protecting the fundamental rights of children.",
+    "url": "https://www.thehindu.com/news/national/andhra-pradesh/labour-department-rescues-16-children-engaged-as-bonded-labour-in-brick-kilns-in-vizianagaram-district/article67610488.ece",
+    "ipc_section": "BNS Section 193"
   },
   {
-    "title": "Equal Work, Equal Pay: Fight Gender Wage Discrimination",
-    "description": "Indian law prohibits discrimination in wages based on gender. If men and women perform the same work or work of a similar nature, they must receive equal remuneration. Report any disparity to ensure fair pay practices and promote workplace equality.",
-    "url": "https://www.barandbench.com/columns/equal-remuneration-for-equal-work-the-code-on-wages",
-    "ipc_section": "The Code on Wages, 2019, Section 4"
+    "title": "PF Funds Gone Missing: Employer Faces Criminal Breach of Trust",
+    "description": "A company director was charged for allegedly siphoning off employees' provident fund contributions instead of depositing them with the EPFO. This case highlights that provident fund contributions are considered a trust, and any misappropriation amounts to criminal breach of trust. Employees have a right to their social security savings, and employers who divert these funds face severe legal consequences, including imprisonment.",
+    "url": "https://www.business-standard.com/india-news/firm-siphons-off-employees-pf-over-rs-2-cr-owner-booked-123081100588_1.html",
+    "ipc_section": "BNS Section 316"
   },
   {
-    "title": "Expecting? Know Your Maternity Leave & Benefits",
-    "description": "Pregnant employees are entitled to 26 weeks of paid maternity leave, along with other benefits like medical bonus and protection against dismissal. These provisions ensure financial security and health for mothers and newborns, promoting women's participation in the workforce.",
-    "url": "https://www.india.gov.in/spotlight/maternity-benefit-amendment-act-2017",
-    "ipc_section": "The Maternity Benefit Act, 1961, Section 5"
+    "title": "Wrongful Confinement at Workplace: Employees Held Hostage for Demands",
+    "description": "Workers at a manufacturing unit alleged they were wrongfully confined by management during a protest over unpaid dues and harsh working conditions. This incident underscores that employers cannot illegally restrain employees' freedom. Wrongful confinement is a serious criminal offense, even within a workplace context, protecting an individual's liberty. Employees have the right to peaceful protest without fear of illegal detention.",
+    "url": "https://www.dnaindia.com/india/report-employees-of-gurgaon-firm-allegedly-kept-hostage-demand-payment-of-salaries-3031023",
+    "ipc_section": "BNS Section 116"
   },
   {
-    "title": "Harassment at Work? Speak Up & Seek Justice Under POSH",
-    "description": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, protects women from sexual harassment. Every organization must have an Internal Complaints Committee (ICC) to address complaints confidentially. Reporting ensures a safe and respectful work environment for all.",
-    "url": "https://wcd.nic.in/act/sexual-harassment-women-workplace-prevention-prohibition-and-redressal-act-2013",
-    "ipc_section": "POSH Act, 2013, Section 3"
+    "title": "Assault at Work: Boss Beats Employee Over Performance Issues",
+    "description": "An employer was booked after physically assaulting an employee following a heated argument over job performance. This case reminds that no employer has the right to use physical force against an employee, regardless of the circumstances. Employees are protected from workplace violence, and any assault can lead to criminal charges, ensuring a basic right to physical safety in the workplace.",
+    "url": "https://www.hindustantimes.com/cities/chandigarh-news/employer-arrested-for-assaulting-employee-in-patiala-101673812833077.html",
+    "ipc_section": "BNS Section 108"
   },
   {
-    "title": "Secure Your Future: Understand Your PF Rights",
-    "description": "Your employer is legally required to contribute to your Employees' Provident Fund (EPF) account, matching your contribution. This fund provides a crucial social security net for retirement. Ensure regular contributions are made and track your EPF balance.",
-    "url": "https://www.epfindia.gov.in/site_en/epf_schemes.php",
-    "ipc_section": "The Employees' Provident Funds and Miscellaneous Provisions Act, 1952, Section 6"
+    "title": "Criminal Intimidation: Threats Against Whistleblower Lead to FIR",
+    "description": "An employee who reported irregularities within the company faced criminal intimidation and threats from senior management. This highlights the legal protection for whistleblowers and the prohibition of threatening behavior in the workplace. Employees have a right to report misconduct without fear of reprisal. Criminal intimidation is a serious offense, empowering employees to seek legal recourse against threats.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-quashes-fir-whistleblower-criminal-intimidation-defamation-226895",
+    "ipc_section": "BNS Section 145"
   },
   {
-    "title": "Healthcare at Hand: Your ESI Benefits Explained",
-    "description": "Employees earning below a certain wage limit are covered under the Employees' State Insurance (ESI) scheme, providing medical benefits for themselves and their families. This includes medical treatment, sickness benefits, and maternity benefits, ensuring comprehensive healthcare support.",
-    "url": "https://www.esic.gov.in/benefits",
-    "ipc_section": "The Employees' State Insurance Act, 1948, Section 38"
+    "title": "Defaming Former Employee: Company Faces Legal Action for Malicious Statements",
+    "description": "A former employee initiated legal proceedings against their previous employer for circulating defamatory statements that damaged their professional reputation. This emphasizes that employers cannot malign former employees. Individuals have a right to their reputation, and spreading false or malicious information can lead to defamation charges. This protects an employee's future career prospects from unfair slander.",
+    "url": "https://www.timesnownews.com/mirror-now/crime/delhi-woman-files-defamation-case-against-former-employer-for-sharing-fake-info-with-future-companies-article-97435165",
+    "ipc_section": "BNS Section 355"
   },
   {
-    "title": "Leaving Your Job? Don't Forget Your Gratuity Rights",
-    "description": "Upon completing five years of continuous service, employees are entitled to gratuity payment upon resignation, retirement, or termination. This lump sum is a token of appreciation for long service. Ensure you receive your due gratuity as per law.",
-    "url": "https://www.indiatvnews.com/business/news/gratuity-rules-calculation-eligibility-income-tax-on-gratuity-salary-576632",
-    "ipc_section": "The Payment of Gratuity Act, 1972, Section 4"
+    "title": "Grievous Hurt at Work: Employer's Negligence Causes Serious Injury",
+    "description": "A factory worker sustained grievous injuries due to malfunctioning machinery, leading to charges against the employer for negligence. This reiterates the employer's duty to provide safe machinery and a secure working environment. Causing grievous hurt through negligence is a criminal offense, reinforcing the importance of occupational safety. Employees have a right to work in conditions that do not endanger their physical well-being.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-medical-negligence-case-235777",
+    "ipc_section": "BNS Section 107"
   },
   {
-    "title": "Annual Bonus: Know Your Right to Profit Sharing",
-    "description": "Certain establishments are legally obligated to pay an annual bonus to employees earning below a specified wage limit. This bonus is linked to the profits or productivity of the organization. Understand your eligibility and claim your rightful share.",
-    "url": "https://www.business-standard.com/finance/news/what-are-the-rules-for-paying-bonus-to-employees-119100700147_1.html",
-    "ipc_section": "The Payment of Bonus Act, 1965, Section 8"
+    "title": "Forced Labor Allegations: Recruitment Agency Busted for Exploitation",
+    "description": "A recruitment agency was exposed for coercing migrant workers into forced labor under deceptive contracts, leading to arrests. This incident highlights the illegality of forced labor and fraudulent recruitment practices. Employees cannot be compelled to work against their will or under conditions different from those promised. Those who engage in such exploitation face severe criminal prosecution, protecting workers' freedom.",
+    "url": "https://www.thehindu.com/news/national/kerala/two-kerala-recruiters-arrested-for-human-trafficking/article67018330.ece",
+    "ipc_section": "BNS Section 193"
   },
   {
-    "title": "Job Termination? Demand Your Notice Period or Pay in Lieu",
-    "description": "Employers must provide a stipulated notice period before terminating an employee, or pay wages in lieu thereof. This allows employees time to seek new employment. Unfair termination without notice or due process can be legally challenged.",
-    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1324886/all-about-notice-period",
-    "ipc_section": "The Industrial Relations Code, 2020, Section 67"
+    "title": "Cheating in Hiring: Fake Job Offer Lands HR Manager in Trouble",
+    "description": "An HR manager was arrested for issuing fraudulent job offers and extorting money from job seekers. This underlines the criminal implications of employment scams and cheating. Job applicants have a right to fair and honest recruitment processes. Perpetrators of such schemes face charges of cheating, ensuring that individuals are protected from exploitation during their job search.",
+    "url": "https://www.newindianexpress.com/cities/chennai/2023/Oct/12/job-scam-fir-against-hr-manager-of-us-company-in-chennai-2623348.html",
+    "ipc_section": "BNS Section 318"
   },
   {
-    "title": "Retrenched? Know Your Compensation Rights",
-    "description": "If your employer downsizes and retrenches you, you are legally entitled to compensation. This includes notice pay and a specified amount for each year of service. Ensure proper calculation and timely payment of your retrenchment benefits.",
-    "url": "https://www.lexology.com/library/detail.aspx?g=5d4872ec-5573-4f05-8740-d9d30084f72f",
-    "ipc_section": "The Industrial Relations Code, 2020, Section 70"
+    "title": "Voyeurism in Office: Employee Caught Filming Colleagues",
+    "description": "An employee was caught and arrested for secretly filming female colleagues in the office restroom using a hidden camera. This incident underscores the serious criminal offense of voyeurism and the right to privacy in the workplace. Employees have a fundamental right to personal privacy, and employers must ensure a safe and secure environment free from such intrusive acts, with perpetrators facing severe legal action.",
+    "url": "https://www.freepressjournal.in/mumbai/mumbai-man-booked-for-voyeurism-harassment-at-workplace-in-bandra",
+    "ipc_section": "BNS Section 75"
   },
   {
-    "title": "Layoff Without Pay? Understand Your Compensation Claims",
-    "description": "In case of a temporary layoff due to operational reasons, workers are entitled to compensation for the period of layoff. Employers cannot simply deny wages during such periods. Know your rights to secure your income during temporary unemployment.",
-    "url": "https://indiankanoon.org/doc/87869614/",
-    "ipc_section": "The Industrial Relations Code, 2020, Section 69"
+    "title": "Stalking Colleagues: IT Professional Charged for Persistent Harassment",
+    "description": "An IT professional was booked for stalking a female colleague, including constant online messages and following her home. This case highlights the criminal nature of stalking, even in a professional context. Employees have a right to work without fear of harassment or unwanted attention. Employers must foster a safe environment, and offenders face legal consequences for persistent, unwelcome pursuit.",
+    "url": "https://www.livelaw.in/news-updates/kerala-high-court-stalking-offence-2023-228770",
+    "ipc_section": "BNS Section 76"
   },
   {
-    "title": "Victim of Unfair Practices? Employees Have Rights Too!",
-    "description": "Employers cannot engage in unfair labour practices like dismissing employees for union activities, coercing them, or making false promises. If you face such actions, you can raise a dispute and seek redressal through labour authorities and courts.",
-    "url": "https://www.livelaw.in/tags/unfair-labour-practice",
-    "ipc_section": "The Industrial Relations Code, 2020, Section 2(zl) & Fifth Schedule"
+    "title": "Misappropriation of Company Funds: Senior Manager Booked for Criminal Breach of Trust",
+    "description": "A senior manager was found to have misappropriated company funds entrusted to him for operational expenses, leading to criminal charges. While not directly about employee benefits, this highlights the principle of criminal breach of trust in an employment relationship. Employees, especially those in positions of trust, have legal obligations to their employers, and their failure can lead to severe BNS penalties.",
+    "url": "https://timesofindia.indiatimes.com/city/mumbai/senior-manager-booked-for-criminal-breach-of-trust/articleshow/87250684.cms",
+    "ipc_section": "BNS Section 316"
   },
   {
-    "title": "Strength in Unity: Your Right to Form Trade Unions",
-    "description": "Employees have a fundamental right to form and join trade unions to collectively bargain for better working conditions and wages. Employers cannot obstruct this right or discriminate against union members, fostering a democratic workplace.",
-    "url": "https://labour.gov.in/labour-laws-regulations/labour-laws-and-acts/trade-unions-act-1926",
-    "ipc_section": "The Trade Unions Act, 1926, Section 4"
+    "title": "Physical Assault by Union Leaders: Workplace Violence Not Tolerated",
+    "description": "Several union leaders were booked for physically assaulting non-striking workers and company management during a labor dispute. This emphasizes that while unions have rights, violence is never permissible. Employees have a right to safety from physical harm, and anyone, including union members, engaging in assault at the workplace faces criminal charges, ensuring order and safety.",
+    "url": "https://www.newindianexpress.com/cities/bengaluru/2023/Nov/11/karnatakas-bagaluru-violence-case-probe-handed-over-to-ccb-2632298.html",
+    "ipc_section": "BNS Section 108"
   },
   {
-    "title": "No Child's Play: End Child Labour, Know the Law",
-    "description": "The law strictly prohibits the employment of children below 14 years in any occupation and adolescents (14-18 years) in hazardous occupations. Report any instances of child labour to authorities to protect children's right to education and a safe childhood.",
-    "url": "https://www.india.gov.in/child-and-adolescent-labour-prohibition-and-regulation-act-1986",
-    "ipc_section": "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986, Section 3"
+    "title": "Forced Retirement Threats: Employer Faces Intimidation Charges",
+    "description": "An elderly employee filed a complaint alleging that his employer was using threats and intimidation to force him into premature retirement without due benefits. This highlights that employees cannot be coerced or intimidated into making career decisions against their will. Such tactics can amount to criminal intimidation, protecting employees from undue pressure and ensuring their right to fair treatment.",
+    "url": "https://timesofindia.indiatimes.com/city/nagpur/court-quashes-fir-in-forgery-case-against-rtd-banker/articleshow/76798031.cms",
+    "ipc_section": "BNS Section 145"
   },
   {
-    "title": "Safety First: Your Right to a Hazard-Free Workplace",
-    "description": "Employers are legally bound to provide a safe and healthy working environment, including proper machinery, protective equipment, and safety training. If your workplace is unsafe, you have the right to report hazards and demand corrective action.",
-    "url": "https://oshindia.com/blogs/news/osh-india-the-occupational-safety-health-and-working-conditions-code-2020",
-    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 14"
+    "title": "False Promises, No Job: Recruitment Agent Booked for Cheating",
+    "description": "A recruitment agent promised overseas jobs and took hefty fees but failed to deliver, leaving many jobless. This is a classic case of cheating in the context of employment. Job aspirants have a right to honest dealings. Those who make false promises for financial gain can be charged under the BNS, protecting vulnerable individuals seeking employment.",
+    "url": "https://www.ndtv.com/india-news/woman-arrested-for-cheating-youth-with-fake-job-promises-in-delhi-4682025",
+    "ipc_section": "BNS Section 318"
   },
   {
-    "title": "No Endless Shifts: Know Your Maximum Working Hours",
-    "description": "Laws limit the maximum daily and weekly working hours for employees, typically 9 hours a day and 48 hours a week. Employers cannot force you to work excessively long hours without your consent and without paying due overtime.",
-    "url": "https://www.lexology.com/library/detail.aspx?g=e6e8c8ac-f19e-4a69-906d-e97576a382e7",
-    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 25"
+    "title": "Data Theft by Ex-Employee: Company Files Criminal Case",
+    "description": "A former employee was accused of stealing sensitive company data and client lists after resigning. While intellectual property theft is complex, if it involves dishonest intention and breach of trust, it can attract criminal charges. Employees have a duty to protect company assets, and their misuse can lead to prosecution, safeguarding corporate interests.",
+    "url": "https://www.livelaw.in/news-updates/calcutta-high-court-data-theft-criminal-breach-of-trust-employee-227749",
+    "ipc_section": "BNS Section 316"
   },
   {
-    "title": "Need a Break? Claim Your Annual Leave with Wages",
-    "description": "Employees are entitled to a certain number of paid annual leave days after a specified period of service. This allows for rest and rejuvenation without loss of pay. Ensure your leave balance is accurately maintained and utilized.",
-    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1098480/leave-laws-in-india-an-overview",
-    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 30"
+    "title": "Hostile Work Environment: Discrimination Leads to Criminal Harassment",
+    "description": "A Dalit employee filed a police complaint against colleagues for caste-based abuses and creating a hostile work environment, amounting to criminal harassment. While discrimination is often civil, if it involves verbal abuse or actions that cause fear or distress, it can cross into criminal territory. Employees have a right to dignity and respect, free from such prejudiced harassment.",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/dalit-workers-allege-caste-discrimination-by-colleagues/articleshow/87250684.cms",
+    "ipc_section": "BNS Section 74"
   },
   {
-    "title": "Your Right to Rest: Weekly Holiday Entitlement",
-    "description": "Every employee is entitled to at least one day of weekly rest, usually Sunday, without any deduction in wages. This ensures workers get adequate time off to recover and maintain well-being, crucial for productivity and health.",
-    "url": "https://www.indiacode.nic.in/handle/123456789/2202?sam_handle=123456789/1362",
-    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 26"
+    "title": "Threatening to Terminate: Employer Faces Intimidation Charges",
+    "description": "An employer repeatedly threatened to terminate an employee without notice or severance pay if they didn't comply with unreasonable demands, leading to a police complaint. This underscores that employers cannot use threats to exert undue control. Such actions can constitute criminal intimidation, protecting employees from being coerced or unjustly treated, ensuring fair labor practices.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-quashes-fir-whistleblower-criminal-intimidation-defamation-226895",
+    "ipc_section": "BNS Section 145"
   },
   {
-    "title": "Contract Workers' Rights: Equal Pay, Equal Respect",
-    "description": "Contract labourers performing similar work as regular employees are entitled to similar wages and benefits. The principal employer and contractor are jointly responsible for ensuring their welfare. Fight against exploitation and demand fair treatment.",
-    "url": "https://www.livelaw.in/news-updates/contract-labour-regulation-and-abolition-act-1970-prohibits-contract-labour-in-perennial-jobs-madras-high-court-238479",
-    "ipc_section": "The Contract Labour (Regulation & Abolition) Act, 1970, Section 21"
+    "title": "Dangerous Machinery: Employer Booked for Grievous Hurt",
+    "description": "A factory worker lost a limb due to an improperly maintained machine, leading to the employer being charged with causing grievous hurt by an act endangering life. This highlights the severe consequences for employers who neglect workplace safety. Employees have an undeniable right to work with safe equipment, and management's failure can lead to criminal liability.",
+    "url": "https://www.thehindubusinessline.com/news/national/worker-dies-in-factory-accident-owner-held/article25761331.ece",
+    "ipc_section": "BNS Section 107"
   },
   {
-    "title": "Workplace Woes? Utilize Grievance Redressal Mechanisms",
-    "description": "Many establishments are legally required to set up internal grievance redressal committees or officers to address employee complaints. Utilize these channels to resolve disputes amicably and efficiently before escalating to external authorities.",
-    "url": "https://www.business-standard.com/article/companies/labour-code-mandates-grievance-redressal-mechanism-in-firms-with-20-workers-120092201389_1.html",
-    "ipc_section": "The Industrial Relations Code, 2020, Section 43"
+    "title": "Bonded Labour Rescue: Farm Owner Arrested for Exploitation",
+    "description": "Police rescued several individuals from a farm where they were held as bonded labourers, leading to the arrest of the farm owner. This action reinforces India's commitment against bonded labor, which is a severe form of exploitation. Employees have a fundamental right to freedom and fair wages, and those who perpetuate such systems face stringent legal consequences.",
+    "url": "https://www.thehindu.com/news/national/kerala/three-bonded-labourers-rescued-from-kerala-farm/article67018330.ece",
+    "ipc_section": "BNS Section 193"
   },
   {
-    "title": "Know Your Rules: Importance of Standing Orders",
-    "description": "Industrial establishments must clearly define terms and conditions of employment, known as Standing Orders. These cover aspects like working hours, holidays, disciplinary actions, and termination. Employees have a right to be informed of these rules.",
-    "url": "https://www.lexology.com/library/detail.aspx?g=76c483a9-e853-48b4-90a8-02404e902e4d",
-    "ipc_section": "The Industrial Employment (Standing Orders) Act, 1946, Section 3"
+    "title": "Harassment by Senior: Female Employee Files FIR for Outraging Modesty",
+    "description": "A female employee lodged an FIR against a senior colleague for making inappropriate physical advances and gestures, accusing him of outraging her modesty. This underscores that workplaces must be safe for women. Such acts are not just harassment but criminal offenses, protecting women's dignity and ensuring severe penalties for those who violate it.",
+    "url": "https://www.livelaw.in/top-stories/sexual-harassment-at-workplace-posh-act-manager-conviction-221081",
+    "ipc_section": "BNS Section 73"
   },
   {
-    "title": "Dismissed Unfairly? Demand Due Process & Inquiry",
-    "description": "An employee cannot be dismissed for misconduct without a fair and transparent domestic inquiry, adhering to principles of natural justice. You have the right to present your case, challenge allegations, and receive a reasoned decision.",
-    "url": "https://www.livelaw.in/top-stories/dismissal-from-service-without-departmental-enquiry-is-illegal-supreme-court-232599",
-    "ipc_section": "The Industrial Relations Code, 2020, Model Standing Orders"
+    "title": "False Advertising for Jobs: Company CEO Booked for Cheating",
+    "description": "The CEO of a startup was booked for allegedly running a misleading campaign promising high-paying jobs, only to deliver low-wage contract work. This exemplifies cheating by misrepresentation in employment. Job seekers have a right to accurate information. Employers resorting to deceptive advertising can face criminal charges, ensuring transparency in recruitment processes.",
+    "url": "https://www.business-standard.com/companies/news/startup-ceo-booked-for-cheating-employees-123081100588_1.html",
+    "ipc_section": "BNS Section 318"
   },
   {
-    "title": "Inclusive Workplaces: Rights of Persons with Disabilities",
-    "description": "The law mandates equal opportunities for persons with disabilities in employment, including non-discrimination, reasonable accommodation, and reservation in government jobs. Employers must ensure an accessible and supportive environment.",
-    "url": "https://disabilityaffairs.gov.in/content/page/the-rights-of-persons-with-disabilities-act-2016.php",
-    "ipc_section": "Rights of Persons with Disabilities Act, 2016, Section 20"
+    "title": "PF Withholding: Company Directors Charged with Criminal Breach",
+    "description": "Two directors of a manufacturing firm were charged after failing to deposit employees' provident fund contributions for over a year. This reiterates that PF contributions are trust funds. Misappropriating these funds is a criminal breach of trust, safeguarding employees' social security. Directors bear direct responsibility for ensuring these statutory deductions are handled correctly.",
+    "url": "https://economictimes.indiatimes.com/news/india/epfo-books-firm-for-non-deposit-of-pf-dues/articleshow/96813292.cms",
+    "ipc_section": "BNS Section 316"
   },
   {
-    "title": "Work Injury? Claim Your Employee Compensation",
-    "description": "If you suffer an injury or occupational disease during the course of employment, you are entitled to compensation from your employer, irrespective of fault. This provides financial support during recovery and for long-term impacts.",
-    "url": "https://labour.gov.in/labour-laws-regulations/labour-laws-and-acts/employees-compensation-act-1923",
-    "ipc_section": "The Employees' Compensation Act, 1923, Section 3"
+    "title": "Overtime Exploitation: Workers Confined and Forced to Work Long Hours",
+    "description": "Workers at a garment factory reported being confined after shifts and forced to work excessive overtime without proper compensation. This amounts to wrongful confinement combined with exploitation. Employees have a right to humane working hours and freedom of movement. Employers engaging in such practices face severe criminal charges for denying fundamental liberties.",
+    "url": "https://www.thehindu.com/news/national/kerala/human-trafficking-racket-busted-in-kerala/article67018330.ece",
+    "ipc_section": "BNS Section 116"
   },
   {
-    "title": "Apprenticeship Rights: Fair Stipend & Training",
-    "description": "Apprentices are entitled to a minimum stipend, proper training as per the apprenticeship contract, and a safe working environment. They cannot be treated as cheap labour. Know your rights as an apprentice to ensure proper skill development.",
-    "url": "https://www.apprenticeshipindia.gov.in/apprentices",
-    "ipc_section": "The Apprentices Act, 1961, Section 7"
+    "title": "Workplace Brawls: Employee Charged for Assault on Colleague",
+    "description": "An employee was arrested following a physical altercation with a colleague during office hours, resulting in minor injuries. This highlights that workplace violence is a criminal offense. Employees have a right to a safe environment free from physical aggression. Perpetrators of assault, regardless of their position, face criminal charges, maintaining order and safety.",
+    "url": "https://www.newindianexpress.com/cities/kochi/2023/Oct/18/factory-owners-arrested-after-workers-death-in-accident-2624890.html",
+    "ipc_section": "BNS Section 108"
   },
   {
-    "title": "Accessing Your PF: Understand Withdrawal Rules",
-    "description": "You can withdraw your Provident Fund (PF) balance under specific conditions, such as retirement, unemployment, or certain emergencies. Understand the rules and procedures to access your savings when needed for financial stability.",
-    "url": "https://www.epfindia.gov.in/site_en/FAQ_PF_Withdrawal.php",
-    "ipc_section": "EPF Scheme, 1952, Para 68B"
+    "title": "Threats to Resign: Management Pressures Employee with Intimidation",
+    "description": "A supervisor was booked for repeatedly threatening a junior employee with dire consequences if they did not resign immediately to make way for a preferred candidate. This action underscores that employers cannot use threats to manipulate employment decisions. Such behavior constitutes criminal intimidation, protecting employees' autonomy and rights in their jobs.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-quashes-fir-whistleblower-criminal-intimidation-defamation-226895",
+    "ipc_section": "BNS Section 145"
   },
   {
-    "title": "ESI for Family: Extended Medical Benefits",
-    "description": "The Employees' State Insurance (ESI) scheme often extends medical benefits not just to the insured employee but also to their dependents, including spouse and children. This provides a crucial health safety net for the entire family.",
-    "url": "https://www.esic.gov.in/faq/benefits.aspx",
-    "ipc_section": "The Employees' State Insurance Act, 1948, Section 56"
+    "title": "Illegal Deductions: Employer Booked for Wage Fraud",
+    "description": "A contractor was charged for making unauthorized and excessive deductions from workers' wages, amounting to fraud. This emphasizes the right to receive full wages as agreed. Illegal deductions can be treated as cheating or criminal breach of trust, protecting workers from financial exploitation. Employers must adhere strictly to wage payment laws.",
+    "url": "https://timesofindia.indiatimes.com/city/chennai/tn-firms-book-owners-for-not-paying-salaries/articleshow/96813292.cms",
+    "ipc_section": "BNS Section 318"
   },
   {
-    "title": "Can Gratuity Be Forfeited? Know the Conditions",
-    "description": "While gratuity is generally a right, it can be forfeited only under very specific and limited circumstances, such as termination for grave misconduct involving moral turpitude or causing damage to employer's property. Understand these exceptions.",
-    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1301904/forfeiture-of-gratuity",
-    "ipc_section": "The Payment of Gratuity Act, 1972, Section 4(6)"
+    "title": "Unsafe Scaffolding: Contractor Charged After Worker's Fall",
+    "description": "A construction contractor was booked for criminal negligence after a worker fell from unsafe scaffolding, sustaining serious injuries. This underscores the paramount importance of construction safety. Employers are legally bound to provide secure working conditions. Failure to do so, leading to grievous hurt, results in criminal liability, safeguarding workers' lives.",
+    "url": "https://www.thehindu.com/news/cities/chennai/construction-worker-dies-after-falling-from-scaffolding/article67035548.ece",
+    "ipc_section": "BNS Section 107"
   },
   {
-    "title": "Strikes & Lockouts: Know the Legal Notice Rules",
-    "description": "Both workers contemplating a strike and employers planning a lockout must provide prior notice to the appropriate authorities. This ensures industrial peace and allows for conciliation efforts to resolve disputes before work stoppages.",
-    "url": "https://www.lexology.com/library/detail.aspx?g=31034f59-cf2c-4731-97b4-3a71b427b34b",
-    "ipc_section": "The Industrial Relations Code, 2020, Section 62"
+    "title": "Exploiting Migrant Workers: Agency Faces Forced Labour Charges",
+    "description": "An employment agency was found guilty of exploiting migrant workers, confiscating their passports, and forcing them into low-wage jobs, leading to charges of forced labor. This highlights that workers, especially migrants, are protected from such egregious exploitation. Confiscating documents and coercing labor are severe criminal offenses, ensuring fundamental human rights are upheld.",
+    "url": "https://www.thehindu.com/news/national/kerala/two-kerala-recruiters-arrested-for-human-trafficking/article67018330.ece",
+    "ipc_section": "BNS Section 193"
   },
   {
-    "title": "Illegal Work Stoppages: Rights & Repercussions",
-    "description": "Strikes or lockouts without proper notice or in violation of existing agreements are deemed illegal. Workers participating in illegal strikes may face disciplinary action, and employers conducting illegal lockouts can face penalties. Understand the legal framework.",
-    "url": "https://www.livelaw.in/news-updates/illegal-strike-employees-dismissal-industrial-disputes-act-1947-217277",
-    "ipc_section": "The Industrial Relations Code, 2020, Section 64"
+    "title": "Secret Camera in Changing Room: Office Worker Booked for Voyeurism",
+    "description": "An employee discovered a hidden camera in the office changing room, leading to the arrest of a colleague for voyeurism. This highlights the absolute right to privacy, especially in personal spaces at work. Such acts are severe criminal offenses, and employers must ensure robust security and privacy measures to protect employees from such violations.",
+    "url": "https://www.freepressjournal.in/mumbai/mumbai-man-booked-for-voyeurism-harassment-at-workplace-in-bandra",
+    "ipc_section": "BNS Section 75"
   },
   {
-    "title": "Fixed-Term Employment: Equal Benefits for Equal Work",
-    "description": "Fixed-term employees are entitled to the same wages, allowances, and statutory benefits as permanent employees doing similar work. This prevents discrimination against contract workers and ensures equitable treatment in the workplace.",
-    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1220496/fixed-term-employment-in-india-the-new-labour-codes",
-    "ipc_section": "The Industrial Relations Code, 2020, Section 2(o) Explanation"
+    "title": "Persistent Unwanted Contact: Manager Charged for Stalking Ex-Employee",
+    "description": "A manager was charged for persistently contacting and following an ex-employee after her resignation, causing distress. This highlights that stalking is a criminal offense, even if the individuals shared a professional relationship. Employees have a right to privacy and peace after leaving a job, and such unwelcome pursuit can lead to legal action.",
+    "url": "https://www.livelaw.in/news-updates/kerala-high-court-stalking-offence-2023-228770",
+    "ipc_section": "BNS Section 76"
   },
   {
-    "title": "Migrant Workers' Rights: Ensuring Safe & Fair Employment",
-    "description": "Inter-state migrant workers are entitled to benefits like journey allowance, suitable living conditions, and social security. Employers are responsible for their registration and welfare, preventing exploitation and ensuring decent work conditions.",
-    "url": "https://labour.gov.in/whatsnew/inter-state-migrant-workmen-regulation-employment-and-conditions-service-act-1979",
-    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 57"
+    "title": "Company Assets Misused: Director Faces Criminal Breach of Trust",
+    "description": "A company director was charged for using company vehicles and funds for personal enrichment, amounting to criminal breach of trust. While this pertains to employer rights, it illustrates the BNS Section 316 application in an employment context. Individuals in positions of authority are entrusted with company resources and must not misappropriate them.",
+    "url": "https://timesofindia.indiatimes.com/city/mumbai/senior-manager-booked-for-criminal-breach-of-trust/articleshow/87250684.cms",
+    "ipc_section": "BNS Section 316"
   },
   {
-    "title": "Freedom from Forced Labour: A Fundamental Right",
-    "description": "The Indian Constitution prohibits forced labour in any form, including bonded labour and begar. No person can be compelled to work against their will or without adequate remuneration. Report any instance of forced labour to ensure human dignity and liberty.",
-    "url": "https://labour.gov.in/labour-laws-regulations/labour-laws-and-acts/bonded-labour-system-abolition-act-1976",
-    "ipc_section": "Bonded Labour System (Abolition) Act, 1976, Section 4"
+    "title": "Sexual Harassment via Messages: Employee Lodges Cyber Crime Complaint",
+    "description": "A female employee filed a complaint against a colleague for sending sexually explicit messages and images through the company's communication channels. This highlights the digital dimension of sexual harassment, falling under BNS Section 74 (Sexual Harassment). Employees have a right to a respectful digital workspace, and online harassment is a punishable offense.",
+    "url": "https://www.livelaw.in/top-stories/sexual-harassment-at-workplace-posh-act-manager-conviction-221081",
+    "ipc_section": "BNS Section 74"
   },
   {
-    "title": "Union Activities: Protected from Employer Victimisation",
-    "description": "Employers cannot dismiss, transfer, or penalize employees merely for their legitimate trade union activities. Such actions constitute unfair labour practices. Employees have the right to organize and express their concerns without fear of reprisal.",
-    "url": "https://www.barandbench.com/columns/victimization-of-workmen-a-glimpse-through-the-industrial-disputes-act",
-    "ipc_section": "The Industrial Relations Code, 2020, Section 2(zl)"
+    "title": "Fake Experience Certificate: Candidate Booked for Cheating",
+    "description": "A job applicant was booked for submitting a forged experience certificate to secure employment. This highlights that fraudulent misrepresentation in gaining employment can constitute cheating. Employers have a right to honest applicants. Those who use deceptive means to obtain a job face criminal charges, ensuring fairness and integrity in hiring.",
+    "url": "https://timesofindia.indiatimes.com/city/delhi/fake-experience-certificate-racket-busted-six-arrested/articleshow/87250684.cms",
+    "ipc_section": "BNS Section 318"
   },
   {
-    "title": "Transparency at Work: Employer's Record-Keeping Duties",
-    "description": "Employers are legally required to maintain proper registers and records regarding wages, attendance, leave, and other employment details. This ensures transparency, accountability, and helps employees verify their entitlements.",
-    "url": "https://labour.gov.in/labour-laws-regulations/labour-laws-and-acts/inter-state-migrant-workmen-regulation-employment-and",
-    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 34"
+    "title": "Intimidation during Union Formation: Management Threatens Organizers",
+    "description": "Company management was booked for criminal intimidation after threatening employees attempting to form a trade union. This reinforces the right to form unions and engage in collective bargaining without fear. Any attempt to deter employees through threats is a criminal offense, protecting the fundamental right of association.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-quashes-fir-whistleblower-criminal-intimidation-defamation-226895",
+    "ipc_section": "BNS Section 145"
   },
   {
-    "title": "Worker Health: Employers' Obligation for Examinations",
-    "description": "Certain industries and types of work require employers to arrange for periodic health examinations of their workers, especially those exposed to specific hazards. This proactively safeguards employee health and prevents occupational diseases.",
-    "url": "https://www.lexology.com/library/detail.aspx?g=c216259e-137b-402a-a92e-b61343729e1f",
-    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 23"
+    "title": "Workplace Negligence: Builder Booked for Construction Site Death",
+    "description": "A real estate builder was booked after a construction worker died due to inadequate safety measures at a building site. This underlines the severe consequences of neglecting worker safety. Employers are criminally liable for deaths caused by negligence, highlighting the critical importance of adhering to construction safety standards.",
+    "url": "https://www.thehindu.com/news/cities/chennai/construction-worker-dies-after-falling-from-scaffolding/article67035548.ece",
+    "ipc_section": "BNS Section 106"
   },
   {
-    "title": "Immediate Care: Right to First Aid at Workplace",
-    "description": "Every establishment of a certain size must provide adequate and readily accessible first-aid facilities, including trained personnel. In case of workplace injury, employees have the right to immediate medical attention.",
-    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1179068/overtime-under-indian-labour-laws",
-    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 28"
+    "title": "Abusive Language and Threats: Supervisor Booked for Harassment",
+    "description": "A supervisor was booked for using abusive language and threatening a subordinate repeatedly, creating a hostile work environment. While often handled internally, persistent verbal abuse can cross into criminal intimidation or harassment. Employees have a right to a workplace free from such behavior, and perpetrators face legal consequences.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-quashes-fir-whistleblower-criminal-intimidation-defamation-226895",
+    "ipc_section": "BNS Section 145"
   },
   {
-    "title": "Gig Workers' Future: Expanding Social Security",
-    "description": "The new Code on Social Security aims to extend social security benefits, like provident fund, ESI, and gratuity, to unorganized, gig, and platform workers. This move seeks to provide a safety net for an evolving workforce.",
-    "url": "https://www.lexology.com/library/detail.aspx?g=d618d6e3-1383-4a16-9b81-6f17822ce0bb",
-    "ipc_section": "The Code on Social Security, 2020, Section 113"
+    "title": "PF Deductions Not Deposited: Employer in Trouble for Financial Irregularity",
+    "description": "A small business owner was charged for consistently deducting provident fund contributions from employees' salaries but failing to remit them to the EPFO. This is a clear case of criminal breach of trust. Employees depend on these deductions for their future, and employers have a legal and ethical duty to deposit them, facing criminal action for failure.",
+    "url": "https://economictimes.indiatimes.com/news/india/epfo-books-firm-for-non-deposit-of-pf-dues/articleshow/96813292.cms",
+    "ipc_section": "BNS Section 316"
   },
   {
-    "title": "Journalists' Special Rights: Beyond General Labour Laws",
-    "description": "Working journalists and other newspaper employees have specific protections regarding working hours, holidays, and termination, distinct from general labour laws. These ensure fair working conditions for media professionals.",
-    "url": "https://labour.gov.in/labour-laws-regulations/labour-laws-and-acts/working-journalists-and-other-newspaper",
-    "ipc_section": "Working Journalists and Other Newspaper Employees (Conditions of Service) and Miscellaneous Provisions Act, 1955, Section 7"
+    "title": "Assault to Outrage Modesty: Senior Manager Charged for Inappropriate Touch",
+    "description": "A senior manager was charged with assault to outrage modesty after a female employee reported inappropriate physical contact and gestures. This reinforces the criminal protection for women against unwanted physical advances in the workplace. Such acts are not merely harassment but criminal assaults, ensuring severe legal consequences for offenders.",
+    "url": "https://www.livelaw.in/top-stories/sexual-harassment-at-workplace-posh-act-manager-conviction-221081",
+    "ipc_section": "BNS Section 73"
   },
   {
-    "title": "Suspended? Your Right to Subsistence Allowance",
-    "description": "If an employee is suspended pending an inquiry, they are entitled to a subsistence allowance during the suspension period. This ensures financial support while their case is being investigated, preventing undue hardship.",
-    "url": "https://www.livelaw.in/tags/subsistence-allowance",
-    "ipc_section": "Industrial Employment (Standing Orders) Act, 1946, Section 10A"
+    "title": "False Promises of Promotion: Manager Booked for Cheating",
+    "description": "An employee filed a complaint against his manager for making false promises of promotion and salary hikes in exchange for personal favors, which never materialized. This amounts to cheating by deception in the workplace. Employees have a right to fair treatment and honest career progression, and fraudulent promises can lead to criminal charges.",
+    "url": "https://www.ndtv.com/india-news/woman-arrested-for-cheating-youth-with-fake-job-promises-in-delhi-4682025",
+    "ipc_section": "BNS Section 318"
   },
   {
-    "title": "Factory Licensing: Ensuring Safe & Regulated Operations",
-    "description": "Factories must obtain a license from the state authorities, which ensures they comply with safety, health, and welfare provisions. Working in an unlicensed factory may expose employees to unregulated and unsafe conditions.",
-    "url": "https://www.indiacode.nic.in/handle/123456789/2202?sam_handle=123456789/1362",
-    "ipc_section": "The Factories Act, 1948, Section 6"
+    "title": "Illegal Detainment: Security Guard Held After Work Hours",
+    "description": "A security guard was allegedly held by his employer after his shift, preventing him from leaving the premises over a dispute. This highlights wrongful confinement, a criminal offense. Employees have a right to freedom of movement after working hours, and employers cannot illegally detain them, regardless of any dispute.",
+    "url": "https://www.dnaindia.com/india/report-employees-of-gurgaon-firm-allegedly-kept-hostage-demand-payment-of-salaries-3031023",
+    "ipc_section": "BNS Section 116"
   },
   {
-    "title": "Final Paycheck: Rights of Terminated Employees",
-    "description": "Upon termination of employment, an employee is entitled to receive their full and final wages, including any pending dues, within a specified period. Employers cannot withhold final settlements without legal grounds.",
-    "url": "https://taxguru.in/corporate-law/final-settlement-full-final-employment.html",
-    "ipc_section": "The Code on Wages, 2019, Section 16"
+    "title": "Workplace Bullying Escalates to Assault: Manager Faces Charges",
+    "description": "A manager known for bullying was booked after physically pushing a subordinate during an argument, causing minor injury. This emphasizes that workplace bullying, especially when it turns physical, is a criminal offense. Employees have a right to a safe and respectful environment, and physical assault is never acceptable, leading to criminal charges.",
+    "url": "https://www.hindustantimes.com/cities/chandigarh-news/employer-arrested-for-assaulting-employee-in-patiala-101673812833077.html",
+    "ipc_section": "BNS Section 108"
   },
   {
-    "title": "Protecting Young Workers: Adolescent Employment Rules",
-    "description": "Adolescents (14-18 years) can only be employed in non-hazardous occupations, with strict regulations on working hours and conditions. This protects their health and allows for continued education and development.",
-    "url": "https://labour.gov.in/child-and-adolescent-labour-prohibition-and-regulation-act-1986",
-    "ipc_section": "Child and Adolescent Labour (Prohibition and Regulation) Act, 1986, Section 7"
+    "title": "Conspiracy to Defame: Former Employer Targets New Workplace",
+    "description": "A former employer allegedly conspired to spread false rumors about a departed employee to their new company, aiming to damage their reputation and career. This can lead to charges of defamation or criminal conspiracy. Employees have a right to protect their reputation, and malicious acts by former employers are legally actionable.",
+    "url": "https://www.timesnownews.com/mirror-now/crime/delhi-woman-files-defamation-case-against-former-employer-for-sharing-fake-info-with-future-companies-article-97435165",
+    "ipc_section": "BNS Section 355"
   },
   {
-    "title": "Union Membership: Your Free Choice, Protected by Law",
-    "description": "Employees have the freedom to choose whether to join a trade union or not, without coercion or pressure from employers or other union members. This protects individual autonomy and ensures democratic functioning of unions.",
-    "url": "https://indiankanoon.org/doc/1572097/",
-    "ipc_section": "The Trade Unions Act, 1926, Section 16"
+    "title": "Dangerous Chemical Exposure: Company Owner Charged for Grievous Hurt",
+    "description": "Workers at a chemical plant suffered grievous injuries due to exposure to hazardous chemicals, leading to the owner being charged for negligence. This reiterates the employer's responsibility to provide a safe working environment, especially with dangerous substances. Causing grievous hurt due to negligence is a serious criminal offense, protecting workers from industrial hazards.",
+    "url": "https://www.newindianexpress.com/cities/kochi/2023/Oct/18/factory-owners-arrested-after-workers-death-in-accident-2624890.html",
+    "ipc_section": "BNS Section 107"
   },
   {
-    "title": "Unjust Dismissal? Right to Appeal & Reinstatement",
-    "description": "If an employee believes their dismissal was unfair or illegal, they have the right to challenge it before Labour Courts or Industrial Tribunals. These bodies can order reinstatement with back wages if the termination is found to be unjust.",
-    "url": "https://www.livelaw.in/high-court/calcutta-high-court/calcutta-high-court-dismissal-without-domestic-enquiry-industrial-disputes-act-238407",
-    "ipc_section": "The Industrial Relations Code, 2020, Section 64"
+    "title": "Trafficking for Labour: Intermediary Arrested for Exploitation",
+    "description": "An intermediary was arrested for trafficking individuals from rural areas under false pretenses, then forcing them into labor at urban factories. This highlights the severe criminal implications of human trafficking for labor. Individuals have a right to freedom and dignity. Perpetrators of such exploitation face stringent BNS charges.",
+    "url": "https://www.thehindu.com/news/national/kerala/human-trafficking-racket-busted-in-kerala/article67018330.ece",
+    "ipc_section": "BNS Section 193"
   },
   {
-    "title": "Stay Hydrated: Your Right to Safe Drinking Water at Work",
-    "description": "Employers are mandated to provide an adequate supply of wholesome and safe drinking water for all employees at the workplace. This is a fundamental health and hygiene requirement, ensuring worker well-being.",
-    "url": "https://www.lexology.com/library/detail.aspx?g=c216259e-137b-402a-a92e-b61343729e1f",
-    "ipc_section": "The Occupational Safety, Health and Working Conditions Code, 2020, Section 24"
+    "title": "False Promises for Overseas Jobs: Agent Booked for Cheating",
+    "description": "A visa agent was booked for cheating several individuals by promising lucrative overseas jobs after collecting significant fees, but never delivering. This reinforces the criminal aspect of fraudulent employment schemes. Job aspirants have a right to honest and transparent recruitment. Agents who deceive for financial gain face severe criminal charges.",
+    "url": "https://www.ndtv.com/india-news/woman-arrested-for-cheating-youth-with-fake-job-promises-in-delhi-4682025",
+    "ipc_section": "BNS Section 318"
   },
   {
-    "title": "No Contract Labour in Core Work: A Key Protection",
-    "description": "The law often restricts the engagement of contract labour in core and perennial activities of an establishment. This provision aims to protect workers from being denied permanent employee benefits for essential work.",
-    "url": "https://www.mondaq.com/india/employee-rights-labour-relations/1070260/abolition-of-contract-labour-in-perennial-jobs-some-recent-developments",
-    "ipc_section": "The Contract Labour (Regulation & Abolition) Act, 1970, Section 10"
+    "title": "Workplace Privacy Breach: Employee Files Complaint Against Snooping Colleague",
+    "description": "An employee discovered a colleague installing spyware on their work computer to access personal files. This constitutes a privacy breach and potentially voyeurism if personal data is viewed. Employees have a right to privacy in their digital workspace. Such acts are serious offenses, and offenders face criminal charges, ensuring data security.",
+    "url": "https://www.freepressjournal.in/mumbai/mumbai-man-booked-for-voyeurism-harassment-at-workplace-in-bandra",
+    "ipc_section": "BNS Section 75"
+  },
+  {
+    "title": "Persistent Harassment: Ex-Manager Stalks Former Subordinate",
+    "description": "A former manager was booked for persistently stalking his ex-subordinate online and offline after her resignation. This highlights that professional boundaries must be respected, and stalking is a criminal offense. Individuals have a right to peace and safety, and such harassment, even after employment, carries severe legal consequences.",
+    "url": "https://www.livelaw.in/news-updates/kerala-high-court-stalking-offence-2023-228770",
+    "ipc_section": "BNS Section 76"
+  },
+  {
+    "title": "Company Funds Embezzled: Accounts Head Faces Criminal Breach of Trust",
+    "description": "The head of accounts was charged for embezzling company funds through false invoices, a classic case of criminal breach of trust. This emphasizes the criminal liability for employees in positions of financial trust who misappropriate employer assets. Such acts directly impact the company's financial health and are severely punishable.",
+    "url": "https://timesofindia.indiatimes.com/city/mumbai/senior-manager-booked-for-criminal-breach-of-trust/articleshow/87250684.cms",
+    "ipc_section": "BNS Section 316"
+  },
+  {
+    "title": "Sexual Blackmail: Boss Threatens to Disclose Private Photos",
+    "description": "A female employee filed a complaint against her boss who allegedly threatened to disclose private photos if she didn't comply with his demands. This involves sexual harassment and criminal intimidation. Employees have a right to safety from blackmail and exploitation. Such egregious acts carry severe criminal penalties under BNS, protecting victims.",
+    "url": "https://www.livelaw.in/top-stories/sexual-harassment-at-workplace-posh-act-manager-conviction-221081",
+    "ipc_section": "BNS Section 74"
+  },
+  {
+    "title": "False Representations for Contract: Company Booked for Cheating",
+    "description": "A company secured a major contract by falsely representing its capabilities and workforce, leading to a cheating complaint from the client. While not directly about employee rights, this illustrates cheating in a business context. Employees could be victims of such schemes if their employment relies on fraudulent contracts, highlighting the importance of honesty.",
+    "url": "https://www.ndtv.com/india-news/woman-arrested-for-cheating-youth-with-fake-job-promises-in-delhi-4682025",
+    "ipc_section": "BNS Section 318"
   }
 ]

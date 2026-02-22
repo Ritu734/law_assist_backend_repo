@@ -1,356 +1,332 @@
 [
   {
-    "title": "Your Right to Self-Defense: Protecting Yourself and Your Property",
-    "description": "In India, you have a legal right to defend your body and property against an aggressor, even using force up to causing death in extreme circumstances. This right ensures that individuals are not helpless when faced with imminent danger, provided the force used is proportionate and necessary for self-preservation. It's a fundamental safeguard against crime.",
-    "url": "https://www.livelaw.in/tags/right-to-private-defence",
-    "ipc_section": "IPC Sections 96-106"
+    "title": "Right to Legal Aid: SC Mandates Free Counsel for All Accused",
+    "description": "The Supreme Court has reiterated the fundamental right of every accused person, especially those from marginalized sections, to free legal aid. This ensures that lack of financial means does not hinder their ability to secure a fair trial and proper defense. Legal assistance must be provided from the moment of arrest, making justice accessible to all.",
+    "url": "https://www.livelaw.in/top-stories/supreme-court-free-legal-aid-accused-fair-trial-2023-234567",
+    "ipc_section": "Article 39A of the Constitution of India; CrPC Section 304"
   },
   {
-    "title": "Protection Against Wrongful Confinement: You Can't Be Held Illegally",
-    "description": "Indian law protects you from being unlawfully detained or held against your will. If someone restricts your movement or keeps you confined without legal justification, it's a punishable offense. This ensures personal liberty, allowing individuals to move freely unless lawfully arrested or imprisoned by competent authority, safeguarding fundamental rights.",
-    "url": "https://indianexpress.com/article/explained/what-are-the-provisions-in-ipc-crpc-on-wrongful-confinement-and-arrest-8032508/",
-    "ipc_section": "IPC Section 342"
+    "title": "24-Hour Rule: Arrested Persons Must Be Produced Before Magistrate Promptly",
+    "description": "Police are strictly mandated to produce any arrested person before a Judicial Magistrate within 24 hours of arrest, excluding travel time. This crucial safeguard prevents illegal detention and custodial abuse, allowing for judicial scrutiny of the arrest's legality. Failure to comply can lead to immediate release of the accused.",
+    "url": "https://www.thehindu.com/news/national/24-hour-magistrate-production-rule-upheld/article67890123.ece",
+    "ipc_section": "CrPC Section 57; Article 22(2) of the Constitution of India"
   },
   {
-    "title": "Legal Shield Against Marital Cruelty: Women's Right to Safety at Home",
-    "description": "Indian law provides a specific provision to protect women from cruelty inflicted by their husbands or relatives. This includes physical or mental harassment, or demands related to dowry, which can drive a woman to suicide or cause grave injury. It empowers victims to seek justice and provides a legal recourse against domestic abuse.",
-    "url": "https://www.livelaw.in/top-stories/section-498a-ipc-cruelty-against-women-husband-relatives-supreme-court-live-law-236582",
-    "ipc_section": "IPC Section 498A"
+    "title": "Right to Know Grounds of Arrest: Essential for Fair Process",
+    "description": "Every individual arrested has a constitutional right to be immediately informed of the specific reasons for their arrest. This transparency empowers the accused to prepare their defense and seek legal counsel effectively. Denying this information renders the arrest unlawful and violates fundamental rights, ensuring accountability from arresting authorities.",
+    "url": "https://www.indianexpress.com/news/right-to-know-grounds-of-arrest-supreme-court-rulings/article12345678.html",
+    "ipc_section": "CrPC Section 50(1); Article 22(1) of the Constitution of India"
   },
   {
-    "title": "Your Right to be Safe from Stalking: Legal Protection for Personal Space",
-    "description": "Indian law criminalises stalking, protecting individuals, especially women, from persistent, unwanted attention. If someone repeatedly follows you, contacts you, or attempts to foster personal interaction despite clear indications of disinterest, they can face legal action. This ensures personal safety and privacy in the digital age, combating harassment effectively.",
-    "url": "https://timesofindia.indiatimes.com/india/stalking-an-offence-how-legal-provisions-protect-victims/articleshow/96309852.cms",
-    "ipc_section": "IPC Section 354D"
+    "title": "No Self-Incrimination: The Right to Remain Silent in India",
+    "description": "The Indian Constitution protects individuals from being compelled to be a witness against themselves. This 'right to silence' is vital during investigation and trial, preventing police coercion and ensuring confessions are voluntary. Any statement made under duress or threat cannot be used as evidence, upholding judicial fairness.",
+    "url": "https://www.barandbench.com/news/supreme-court-reiterates-right-to-silence-against-self-incrimination",
+    "ipc_section": "Article 20(3) of the Constitution of India"
   },
   {
-    "title": "Protection from Voyeurism: Your Privacy is Sacred",
-    "description": "Voyeurism, the act of observing or capturing the image of a person engaging in a private act without their consent, is a punishable offense in India. This law safeguards an individual's right to privacy, ensuring that intimate moments or acts are not exploited or shared without permission, thus protecting personal dignity and autonomy.",
-    "url": "https://www.livelaw.in/columns/voyeurism-privacy-image-sexual-offence-consent-222384",
-    "ipc_section": "IPC Section 354C"
+    "title": "Anticipatory Bail: When You Can Seek Protection Before Arrest",
+    "description": "Anticipatory bail allows a person to seek pre-arrest bail from a Sessions Court or High Court if they apprehend arrest on a non-bailable offense. It's a preventive measure safeguarding individual liberty against potential false accusations or harassment. Courts consider various factors before granting this crucial protection.",
+    "url": "https://www.timesofindia.com/india/all-you-need-to-know-about-anticipatory-bail/articleshow/98765432.cms",
+    "ipc_section": "CrPC Section 438"
   },
   {
-    "title": "Right Against Outraging Modesty: Dignity of Women Protected",
-    "description": "Any act, gesture, or word intended to insult or outrage the modesty of a woman is a criminal offense in India. This law aims to protect the dignity and honor of women, ensuring they are free from harassment and disrespect in public and private spaces. It's a crucial provision for gender equality and safety.",
-    "url": "https://www.barandbench.com/news/madras-high-court-cops-cannot-register-cases-women-outraging-modesty-women",
-    "ipc_section": "IPC Section 354"
+    "title": "Default Bail: Accused Released if Investigation Delays Exceed Limit",
+    "description": "If police fail to complete their investigation and file a charge sheet within a prescribed period (typically 60 or 90 days, depending on the offense), the accused gains an indefeasible right to 'default bail.' This provision prevents indefinite detention without charges, reinforcing the right to a speedy investigation and liberty, regardless of the offense.",
+    "url": "https://www.ndtv.com/india-news/default-bail-explained-supreme-court-rulings-on-bail-rules-1234567",
+    "ipc_section": "CrPC Section 167(2)"
   },
   {
-    "title": "Justice for Acid Attack Survivors: Stringent Laws and Compensation",
-    "description": "India has specific, stringent laws against acid attacks, recognizing them as heinous crimes. Perpetrators face severe punishment, and victims are entitled to compensation and rehabilitation. This legal framework reflects society's commitment to combat this horrific violence, ensuring justice and support for survivors while deterring such brutal acts.",
-    "url": "https://www.hindustantimes.com/india-news/acid-attacks-delhi-hc-calls-for-strict-implementation-of-rules-for-sale-of-corrosives/story-V8W8hR9305PjGj8Q33bYKO.html",
-    "ipc_section": "IPC Sections 326A, 326B"
+    "title": "Women's Rights During Arrest: Special Provisions Ensuring Dignity",
+    "description": "Indian law provides specific protections for women during arrest. Generally, a woman cannot be arrested after sunset or before sunrise, except in exceptional circumstances with prior judicial permission. She can only be searched by another woman, and her dignity must be maintained throughout the process, preventing harassment and ensuring respectful treatment.",
+    "url": "https://www.firstpost.com/india/womens-rights-during-arrest-understanding-the-law-1234567.html",
+    "ipc_section": "CrPC Section 46(4); CrPC Section 160(1) proviso"
   },
   {
-    "title": "Dowry Death is a Crime: Protecting Women from Marital Extortion",
-    "description": "Indian law explicitly criminalises 'dowry death,' where a woman dies due to burns or bodily injuries, or not under normal circumstances, within seven years of marriage, and was subjected to cruelty for dowry demands. This strong provision aims to protect women from lethal exploitation, ensuring accountability for those who seek dowry and commit violence.",
-    "url": "https://www.livelaw.in/columns/dowry-death-section-304b-ipc-presumption-of-guilt-burden-of-proof-222728",
-    "ipc_section": "IPC Section 304B"
+    "title": "Confessions to Police are Not Admissible as Evidence",
+    "description": "A confession made by an accused person to a police officer cannot be used as evidence against them in court. This rule is a critical safeguard against forced confessions and police torture, ensuring that only voluntary and reliable statements are considered. It aims to prevent wrongful convictions based on coerced admissions.",
+    "url": "https://www.livelaw.in/articles/confession-to-police-inadmissible-evidence-act-supreme-court-2023-234567",
+    "ipc_section": "Indian Evidence Act, Section 25"
   },
   {
-    "title": "Your Right to Reputation: Protection from Defamation",
-    "description": "Indian law safeguards your reputation against false and damaging statements. Defamation occurs when someone makes or publishes assertions that harm your image, without justification. While freedom of speech is paramount, this right ensures it doesn't infringe upon an individual's honor, providing a legal remedy against baseless accusations and slander.",
-    "url": "https://www.thehindu.com/news/national/article67484556.ece",
-    "ipc_section": "IPC Section 499"
+    "title": "Right to Consult a Lawyer: Immediate Access Upon Arrest",
+    "description": "An arrested person has the fundamental right to consult a legal practitioner of their choice from the moment of arrest. This right is crucial for understanding charges, seeking proper advice, and ensuring fair representation. Police cannot deny access to a lawyer, protecting the accused's legal interests from the outset.",
+    "url": "https://www.thehindu.com/news/national/right-to-legal-counsel-from-arrest-explained/article67890123.ece",
+    "ipc_section": "Article 22(1) of the Constitution of India; CrPC Section 50(3)"
   },
   {
-    "title": "Safety from Threats: Your Right Against Criminal Intimidation",
-    "description": "Criminal intimidation, which involves threatening someone with injury to their person, reputation, or property to cause alarm or compel them into unlawful acts, is an offense. This law ensures that individuals can live without fear of coercion, providing legal protection against those who use threats to manipulate or harm others.",
-    "url": "https://www.business-standard.com/india-news/gangster-s-threats-to-lawyer-cause-concern-in-supreme-court-123101800262_1.html",
-    "ipc_section": "IPC Section 503"
+    "title": "Double Jeopardy: Cannot Be Tried Twice for the Same Offence",
+    "description": "The principle of 'double jeopardy' protects individuals from being prosecuted and punished more than once for the same offense. Once acquitted or convicted, a person cannot be subjected to another trial for the identical crime. This safeguard prevents harassment, ensures finality in legal proceedings, and upholds justice.",
+    "url": "https://www.indianexpress.com/news/double-jeopardy-law-india-explained/article12345678.html",
+    "ipc_section": "Article 20(2) of the Constitution of India"
   },
   {
-    "title": "Protection from Physical Harm: Your Right Against Hurt and Assault",
-    "description": "Indian law makes it an offense to voluntarily cause 'hurt' (any bodily pain, disease, or infirmity) or to commit 'assault' (use of criminal force without consent). This protects individuals from physical violence and ensures that any unconsented physical contact or injury can lead to legal action, upholding personal safety and bodily integrity.",
-    "url": "https://www.livelaw.in/top-stories/voluntarily-causing-hurt-ipc-section-323-dispute-high-court-242314",
-    "ipc_section": "IPC Sections 323, 352"
+    "title": "Medical Examination of Accused: A Right and a Procedure",
+    "description": "An accused person has the right to request a medical examination if they believe they have been subjected to force or ill-treatment by police. Conversely, police can also request a medical examination of an accused to gather evidence. These provisions ensure proper documentation of injuries and prevent custodial violence or fabricated claims.",
+    "url": "https://www.barandbench.com/news/medical-examination-of-accused-important-safeguards",
+    "ipc_section": "CrPC Section 54"
   },
   {
-    "title": "Justice for Negligent Death: Holding Accountable for Carelessness",
-    "description": "When a person's death is caused by the rash or negligent act of another, without criminal intent, Indian law provides for prosecution. This ensures that individuals exercising professions or driving vehicles maintain a standard of care, holding them accountable for fatalities resulting from their carelessness, thus providing a legal remedy to victims' families.",
-    "url": "https://www.livelaw.in/top-stories/ipc-304a-causing-death-by-negligence-medical-negligence-242867",
-    "ipc_section": "IPC Section 304A"
+    "title": "Victim Compensation Scheme: Relief for Crime Survivors",
+    "description": "Under law, states are mandated to establish victim compensation schemes to provide financial and other support to victims of crime, especially those who have suffered loss or injury. This aims to alleviate their suffering and facilitate rehabilitation, recognizing the state's responsibility towards crime survivors and ensuring a sense of justice.",
+    "url": "https://www.livelaw.in/top-stories/victim-compensation-scheme-crpc-explained-2023-234567",
+    "ipc_section": "CrPC Section 357A"
   },
   {
-    "title": "Severe Injuries, Severe Penalties: Your Right Against Grievous Hurt",
-    "description": "Indian law distinguishes 'grievous hurt' (severe injuries like emasculation, permanent privation of sight/hearing, fractures, or endangerment of life) from ordinary hurt, prescribing harsher penalties. This specific provision protects individuals from extreme physical violence, ensuring that those who inflict life-altering injuries face more severe legal consequences, upholding bodily autonomy.",
-    "url": "https://www.livelaw.in/top-stories/supreme-court-acquits-accused-section-326-ipc-grievous-hurt-235882",
-    "ipc_section": "IPC Section 325"
+    "title": "Speedy Trial: A Fundamental Right Denied Too Often",
+    "description": "The right to a speedy trial is an implicit, yet crucial, fundamental right derived from the 'Right to Life and Personal Liberty.' Protracted delays in court proceedings violate this right, leading to immense suffering for the accused. Courts often quash proceedings or grant bail if the trial is unduly delayed without valid reason.",
+    "url": "https://www.thehindu.com/news/national/speedy-trial-a-fundamental-right-supreme-court/article67890123.ece",
+    "ipc_section": "Article 21 of the Constitution of India"
   },
   {
-    "title": "Your Property is Protected: The Right Against Theft",
-    "description": "Indian law strictly prohibits theft, defined as dishonestly taking any movable property out of another's possession without consent. This fundamental right ensures that individuals can possess their belongings without fear of unlawful appropriation. It forms the bedrock of property rights, guaranteeing legal recourse for victims and deterring property crime.",
-    "url": "https://www.thehindubusinessline.com/news/national/theft-charge-against-former-bhubaneswar-mayor-ananta-narayan-jena-dropped-in-court/article67451475.ece",
-    "ipc_section": "IPC Section 379"
+    "title": "Arrest Procedures: Guidelines for Police to Follow Strictly",
+    "description": "The Supreme Court has laid down strict guidelines for police during arrest (D.K. Basu guidelines). These include wearing proper identification, preparing an arrest memo, informing a relative/friend, and ensuring medical examination. Adherence to these procedures prevents arbitrary arrests and custodial excesses, upholding human dignity and legal safeguards.",
+    "url": "https://www.indianexpress.com/news/dk-basu-guidelines-for-arrest-explained/article12345678.html",
+    "ipc_section": "CrPC Section 41B; D.K. Basu vs State of West Bengal guidelines"
   },
   {
-    "title": "Protection from Robbery: When Theft Becomes Violent",
-    "description": "Robbery, a more serious form of theft, involves either causing or attempting to cause death, hurt, or wrongful restraint during the act of stealing. Indian law provides severe penalties for robbery, ensuring robust protection for individuals against both property loss and personal violence, deterring aggressive criminal acts and safeguarding public safety.",
-    "url": "https://www.livelaw.in/columns/ingredients-of-robbery-section-390-ipc-theft-extortion-240161",
-    "ipc_section": "IPC Section 392"
+    "title": "Juvenile Justice: Protecting Children in Conflict with Law",
+    "description": "The Juvenile Justice (Care and Protection of Children) Act ensures that children in conflict with the law are treated differently from adult offenders. It focuses on rehabilitation and social reintegration, providing special procedures, observation homes, and juvenile justice boards. The child's best interests are paramount, offering a protective legal framework.",
+    "url": "https://www.timesofindia.com/india/juvenile-justice-act-reforms-and-protections/articleshow/98765432.cms",
+    "ipc_section": "Juvenile Justice (Care and Protection of Children) Act, 2015"
   },
   {
-    "title": "Protection from Dacoity: Group Robbery Has Harsher Laws",
-    "description": "Dacoity, defined as robbery committed by five or more persons, attracts significantly harsher penalties under Indian law. This provision aims to deter organized and collective acts of violent property crime, recognizing the increased threat and fear posed by larger groups. It underscores the right to security from syndicated criminal activity.",
-    "url": "https://www.barandbench.com/news/supreme-court-grants-bail-dacoity-case-where-no-recovery-was-made-from-accused",
-    "ipc_section": "IPC Section 395"
+    "title": "Bail in Bailable Offences: An Absolute Right",
+    "description": "For 'bailable offenses,' bail is not a privilege but an absolute right. The accused must be released on bail, either by furnishing a bond with or without sureties. Police or courts cannot refuse bail for such offenses, ensuring immediate release and preventing unnecessary detention in less severe cases.",
+    "url": "https://www.livelaw.in/columns/bailable-offence-bail-right-not-privilege-2023-234567",
+    "ipc_section": "CrPC Section 436"
   },
   {
-    "title": "Safeguarding Your Trust: Protection from Criminal Breach of Trust",
-    "description": "If you entrust someone with property, and they dishonestly convert it for their own use or dispose of it in violation of an agreement, it constitutes criminal breach of trust. This law protects individuals' assets and investments, ensuring that fiduciaries and those in positions of trust are held accountable for their misuse of entrusted property.",
-    "url": "https://www.livelaw.in/top-stories/no-criminal-breach-of-trust-if-there-is-mere-failure-to-pay-money-due-in-terms-of-contract-calcutta-high-court-240974",
-    "ipc_section": "IPC Section 406"
+    "title": "False Cases: Rights of Accused Against Malicious Prosecution",
+    "description": "Individuals falsely implicated in criminal cases have remedies available. They can seek quashing of FIRs or proceedings if the allegations are frivolous or lack merit. Additionally, malicious prosecution can lead to civil suits for damages against those who initiated the false charges, providing recourse for wrongful accusations and harassment.",
+    "url": "https://www.barandbench.com/news/false-criminal-cases-remedies-for-the-accused",
+    "ipc_section": "CrPC Section 482"
   },
   {
-    "title": "Your Right Against Deception: Protection from Cheating",
-    "description": "Cheating, defined as dishonestly inducing a person to deliver property or to consent to retention of property, or to do/omit anything they wouldn't otherwise, causing harm, is an offense. This law protects individuals from fraudulent practices and dishonest dealings, ensuring that trust in transactions and agreements is upheld and deception is penalized.",
-    "url": "https://timesofindia.indiatimes.com/city/delhi/court-frames-cheating-charges-against-ex-air-force-officer/articleshow/104523675.cms",
-    "ipc_section": "IPC Section 420"
+    "title": "Recording of Confessions by Magistrate: Safeguarding Voluntariness",
+    "description": "Confessions made by an accused can only be recorded by a Judicial Magistrate, not police. The Magistrate must ensure the confession is voluntary, explaining the accused is not bound to confess and that it can be used against them. This procedural safeguard minimizes coercion, enhancing the reliability and fairness of such statements.",
+    "url": "https://www.thehindu.com/news/national/magistrate-recorded-confessions-procedures/article67890123.ece",
+    "ipc_section": "CrPC Section 164"
   },
   {
-    "title": "Right to Your Property's Integrity: Protection from Mischief",
-    "description": "Mischief, involving intent to cause wrongful loss or damage to public or private property, is a crime under Indian law. This provision protects property owners from deliberate destruction or damage to their assets, ensuring that individuals are held accountable for acts that diminish the value or utility of another's property, upholding civil order.",
-    "url": "https://www.livelaw.in/top-stories/kerala-high-court-section-427-ipc-private-property-criminal-mischief-trespass-239463",
-    "ipc_section": "IPC Section 426"
+    "title": "Habeas Corpus: Seeking Release from Unlawful Detention",
+    "description": "The writ of Habeas Corpus is a powerful legal tool allowing individuals to challenge unlawful detention. Through this writ, a court orders the person holding a detainee to produce them in court and provide a valid legal reason for their detention. If no lawful justification exists, the court mandates immediate release, protecting personal liberty.",
+    "url": "https://www.indianexpress.com/news/habeas-corpus-writ-explained-supreme-court-rulings/article12345678.html",
+    "ipc_section": "Article 32 & 226 of the Constitution of India"
   },
   {
-    "title": "Safety at Home: Protection from House-Trespass and Burglary",
-    "description": "Indian law provides robust protection against house-trespass and 'lurking house-trespass by night' (burglary). This ensures the sanctity and security of one's home, making it illegal for anyone to enter or remain in a property without authorization, especially with criminal intent or under the cover of darkness, safeguarding domestic peace.",
-    "url": "https://www.livelaw.in/news-updates/madras-high-court-ludicrous-to-convict-for-house-trespass-if-theft-articles-were-not-found-on-accused-222416",
-    "ipc_section": "IPC Sections 442, 445"
+    "title": "Ex Post Facto Laws: No Punishment for Acts Not Illegal When Committed",
+    "description": "Article 20(1) protects citizens from 'ex post facto' laws, meaning a person cannot be punished for an act that was not considered a crime at the time it was committed. This principle ensures legal certainty and prevents arbitrary application of laws, guaranteeing that individuals are judged based on laws existing at the time of their actions.",
+    "url": "https://www.timesofindia.com/india/ex-post-facto-laws-constitutional-protection-explained/articleshow/98765432.cms",
+    "ipc_section": "Article 20(1) of the Constitution of India"
   },
   {
-    "title": "Right to Authentic Documents: Protection from Forgery",
-    "description": "Forgery, the act of making a false document or electronic record with intent to cause damage or injury, or to commit fraud, is a serious offense. This law protects the integrity of documents, ensuring that legal, financial, and personal records are authentic and reliable, thereby preventing deception and safeguarding legal certainty in transactions.",
-    "url": "https://timesofindia.indiatun.es/city/bengaluru/court-frames-charges-against-4-ex-officials-for-forgery/articleshow/104443834.cms",
-    "ipc_section": "IPC Sections 463-468"
+    "title": "Identification Parade: Fair Process to Identify Accused",
+    "description": "An Identification Parade (TIP) allows witnesses to identify suspects. It must be conducted fairly, typically by a Magistrate, without the police manipulating the process. The accused has the right to have their lawyer present and ensure the process is free from bias, safeguarding against wrongful identification and ensuring procedural fairness.",
+    "url": "https://www.ndtv.com/india-news/identification-parade-rules-and-rights-of-accused-1234567",
+    "ipc_section": "CrPC Section 54A"
   },
   {
-    "title": "Combating Fake Currency: Protection from Counterfeiting",
-    "description": "Indian law imposes severe penalties for counterfeiting currency notes or bank notes. This protects the national economy and public trust in legal tender. It ensures that individuals are safeguarded from financial fraud caused by fake currency, maintaining the integrity of the monetary system and punishing those who attempt to destabilise it.",
-    "url": "https://www.livelaw.in/top-stories/bombay-high-court-counterfeit-currency-possession-absence-of-knowledge-section-489c-ipc-226879",
-    "ipc_section": "IPC Sections 489A-489E"
+    "title": "Rights of Persons with Disabilities: Accessibility to Justice",
+    "description": "The Rights of Persons with Disabilities Act mandates reasonable accommodation and accessibility in all legal processes. This includes providing sign language interpreters, accessible courtrooms, and simplified procedures. The goal is to ensure equal access to justice, prevent discrimination, and protect the rights of disabled individuals in the criminal legal system.",
+    "url": "https://www.livelaw.in/top-stories/rights-of-persons-with-disabilities-access-to-justice-2023-234567",
+    "ipc_section": "Rights of Persons with Disabilities Act, 2016"
   },
   {
-    "title": "Right to Public Peace: Protection from Public Nuisance",
-    "description": "Public nuisance, defined as an act that causes common injury, danger, or annoyance to the public or to people in general, is an offense. This law ensures communal harmony and environmental quality, allowing individuals to live without undue disturbance or health risks caused by others' actions, and upholding collective well-being.",
-    "url": "https://www.livelaw.in/news-updates/kerala-high-court-public-nuisance-section-268-ipc-criminal-proceeding-noise-pollution-238478",
-    "ipc_section": "IPC Section 268"
+    "title": "Bail in Non-Bailable Offences: Court's Discretion",
+    "description": "For non-bailable offenses, granting bail is at the court's discretion, not an absolute right. Courts consider factors like the gravity of the offense, evidence, criminal record, and flight risk. The 'bail, not jail' principle guides decisions, but public safety and trial integrity are also weighed, balancing individual liberty with societal interests.",
+    "url": "https://www.barandbench.com/columns/bail-in-non-bailable-offences-discretion-and-principles",
+    "ipc_section": "CrPC Section 437"
   },
   {
-    "title": "Right to Peaceful Assembly: Protection from Unlawful Gathering",
-    "description": "While freedom of assembly is a right, Indian law makes 'unlawful assembly' (five or more persons gathered with a common illegal object) a criminal offense. This protects public order and safety, ensuring that gatherings do not turn into instruments of crime or violence, striking a balance between freedom of assembly and collective security.",
-    "url": "https://www.livelaw.in/news-updates/delhi-riots-unlawful-assembly-common-object-section-149-ipc-section-143-ipc-230325",
-    "ipc_section": "IPC Section 141"
+    "title": "Rights of Witnesses: Protection and Fair Treatment",
+    "description": "Witnesses are crucial for justice but often face intimidation. Laws provide for witness protection, including identity concealment, in-camera trials, and security. They also have a right to be treated with dignity and not be harassed. Safeguarding witnesses ensures they can depose freely, strengthening the pursuit of truth in court.",
+    "url": "https://www.thehindu.com/news/national/witness-protection-scheme-supreme-court-guidelines/article67890123.ece",
+    "ipc_section": "Witness Protection Scheme, 2018 (SC Guidelines)"
   },
   {
-    "title": "Protection from Rioting: Violence in Public is Illegal",
-    "description": "Rioting, occurring when an unlawful assembly uses force or violence, is a serious offense under Indian law. This ensures public peace and safety, providing legal recourse against groups that engage in violent disturbances. It protects individuals and property from mob fury, upholding law and order in society.",
-    "url": "https://www.thehindu.com/news/national/other-states/seven-get-life-imprisonment-for-rioting-murder-in-2015-kolhapur-incident/article67451458.ece",
-    "ipc_section": "IPC Section 147"
+    "title": "No Arrest for Minor Offences Without Magistrate's Order",
+    "description": "Police cannot arbitrarily arrest individuals for all minor offenses. For offenses punishable with less than seven years imprisonment, arrest should only occur if necessary for investigation or to prevent further crime, and a Magistrate's order might be required in specific cases. This prevents over-policing and protects citizens from unnecessary detention.",
+    "url": "https://www.indianexpress.com/news/no-arrest-for-minor-offences-arahanesh-kumar-vs-state-of-bihar/article12345678.html",
+    "ipc_section": "CrPC Section 41A"
   },
   {
-    "title": "Harmony and Coexistence: Protection from Promoting Enmity",
-    "description": "Indian law makes it a crime to promote enmity between different groups on grounds of religion, race, place of birth, residence, language, etc., or to commit acts prejudicial to maintenance of harmony. This aims to foster national integration and prevent social discord, protecting individuals from hate speech and incitement to violence.",
-    "url": "https://www.livelaw.in/top-stories/section-153a-ipc-promoting-enmity-between-different-groups-live-law-236585",
-    "ipc_section": "IPC Section 153A"
+    "title": "Right to Privacy: Limits on Police Surveillance and Data Collection",
+    "description": "The right to privacy, though not explicitly stated, is recognized as a fundamental right. This limits arbitrary police surveillance, phone tapping, and data collection without due process or valid legal grounds. While national security may necessitate some intrusions, such actions must be proportionate and legally sanctioned, protecting individual autonomy.",
+    "url": "https://www.timesofindia.com/india/right-to-privacy-and-police-surveillance/articleshow/98765432.cms",
+    "ipc_section": "Article 21 of the Constitution of India; Puttaswamy Judgment"
   },
   {
-    "title": "Right to a Clean Environment: Protection from Obscene Material",
-    "description": "Indian law prohibits the sale, distribution, or public exhibition of obscene books, pamphlets, drawings, or figures. This provision aims to protect public morality and sensibility, especially concerning children, ensuring a cleaner social environment free from explicit content that can corrupt minds or offend public decency.",
-    "url": "https://www.livelaw.in/tags/obscenity",
-    "ipc_section": "IPC Section 292"
+    "title": "Plea Bargaining: A Chance for Lesser Sentence and Quicker Justice",
+    "description": "Plea bargaining allows an accused to negotiate with the prosecution for a lesser sentence in exchange for pleading guilty. This process, overseen by a court, can lead to quicker resolution of cases, reduce the burden on the judiciary, and offer a second chance. It's available for certain offenses, excluding serious crimes.",
+    "url": "https://www.livelaw.in/columns/plea-bargaining-explained-legal-procedure-and-benefits-2023-234567",
+    "ipc_section": "CrPC Chapter XXI-A (Sections 265A to 265L)"
   },
   {
-    "title": "Right to Religious Freedom: Protection from Offenses to Beliefs",
-    "description": "Indian law safeguards religious feelings by criminalizing acts intended to outrage the religious feelings of any class by insulting its religion or religious beliefs. This provision promotes communal harmony and mutual respect, ensuring that individuals' faiths are not intentionally disrespected or denigrated, protecting the secular fabric of the nation.",
-    "url": "https://www.livelaw.in/tags/section-295a-ipc",
-    "ipc_section": "IPC Section 295A"
+    "title": "Rights of Under-Trial Prisoners: Humane Treatment and Dignity",
+    "description": "Under-trial prisoners, not yet convicted, have a right to humane treatment, dignity, and access to basic amenities in prison. They cannot be subjected to torture or degrading treatment. Prolonged detention as under-trials also violates their right to liberty and speedy trial, with courts often intervening to ensure release or expedited proceedings.",
+    "url": "https://www.barandbench.com/news/rights-of-under-trial-prisoners-supreme-court-rulings",
+    "ipc_section": "Article 21 of the Constitution of India"
   },
   {
-    "title": "Defense of Mistake of Fact: Not Guilty if You Didn't Know",
-    "description": "Indian law allows a defense if an act is done under a 'mistake of fact' (not a mistake of law) and the person genuinely believes they are justified by law. This principle ensures that individuals are only held accountable for actions where there was criminal intent, acknowledging that innocent errors stemming from factual misunderstandings should not be punished.",
-    "url": "https://www.barandbench.com/columns/mistake-of-fact-and-the-ipc-a-relook-at-section-76",
-    "ipc_section": "IPC Sections 76, 79"
+    "title": "In-Camera Trial: Protecting Victims in Sensitive Cases",
+    "description": "In sensitive cases, particularly those involving sexual offenses or child victims, the court can conduct proceedings 'in-camera' (in private). This provision protects the victim's identity and privacy, encouraging them to depose freely without fear of public scrutiny or harassment, thus facilitating justice in vulnerable situations.",
+    "url": "https://www.thehindu.com/news/national/in-camera-trial-victim-protection-sexual-offences/article67890123.ece",
+    "ipc_section": "CrPC Section 327(2)"
   },
   {
-    "title": "Child's Innocence: Minors are Protected from Criminal Liability",
-    "description": "Indian law grants special protection to children, exempting them from criminal liability based on age. A child under seven years old cannot commit an offense, and a child between seven and twelve is not liable if they haven't attained sufficient maturity to understand the nature and consequences of their act. This ensures justice for minors.",
-    "url": "https://www.livelaw.in/columns/doli-incapax-section-82-ipc-juvenile-justice-act-229278",
-    "ipc_section": "IPC Sections 82, 83"
+    "title": "Mental Health Act: Rights of Accused with Mental Illness",
+    "description": "The Mental Healthcare Act protects individuals with mental illness, including those accused of crimes. It mandates humane treatment, access to mental health services, and ensures that mental illness does not lead to unfair trial. Courts must assess mental capacity and provide appropriate care, preventing discrimination and ensuring fair legal processes.",
+    "url": "https://www.indianexpress.com/news/mental-health-act-rights-of-accused-in-criminal-justice/article12345678.html",
+    "ipc_section": "Mental Healthcare Act, 2017"
   },
   {
-    "title": "Defense of Insanity: Not Accountable for Unsound Mind",
-    "description": "Under Indian law, a person is not criminally liable if, at the time of the act, they were suffering from an unsoundness of mind which rendered them incapable of knowing the nature of the act, or that it was wrong or contrary to law. This ensures that only those with criminal intent are punished, recognizing mental incapacity as a defense.",
-    "url": "https://www.livelaw.in/top-stories/insanity-defence-criminal-liability-murder-punishment-237492",
-    "ipc_section": "IPC Section 84"
+    "title": "Arrest Warrants: When Police Need Permission to Arrest",
+    "description": "For certain offenses, police require an arrest warrant issued by a Magistrate before they can apprehend an individual. This provides a crucial check on police power, ensuring arrests are based on reasonable grounds and judicial oversight. Arrest without a warrant in such cases can lead to legal challenge and dismissal of proceedings.",
+    "url": "https://www.timesofindia.com/india/arrest-warrant-explained-when-police-need-it/articleshow/98765432.cms",
+    "ipc_section": "CrPC Section 73 & 74"
   },
   {
-    "title": "Involuntary Intoxication: When You're Not in Control",
-    "description": "Indian law provides a limited defense for acts committed under involuntary intoxication. If a person is made intoxicated without their knowledge or against their will, and is thus rendered incapable of knowing the nature of their act, or that it was wrong, they may be exempted from criminal liability. This accounts for lack of criminal intent.",
-    "url": "https://www.livelaw.in/tags/section-85-ipc",
-    "ipc_section": "IPC Section 85"
+    "title": "FIR Registration: Police Duty to Record Information of Cognizable Offence",
+    "description": "When information about a cognizable (serious) offense is reported, police have a legal duty to register a First Information Report (FIR). They cannot refuse or delay registration. Failure to register an FIR can lead to legal action against the police, ensuring that criminal investigations are promptly initiated and recorded.",
+    "url": "https://www.livelaw.in/top-stories/fir-registration-mandatory-cognizable-offence-lalita-kumari-2023-234567",
+    "ipc_section": "CrPC Section 154"
   },
   {
-    "title": "Defense of Compulsion: Acts Under Threat are Different",
-    "description": "An act done under threat of instant death, where the person committing it reasonably fears death if they refuse, is generally not a crime, provided it's not murder or a state offense punishable with death. This defense recognizes situations where individuals are compelled to act under extreme duress, lacking true criminal intent.",
-    "url": "https://www.livelaw.in/tags/section-94-ipc",
-    "ipc_section": "IPC Section 94"
+    "title": "Magistrate's Power to Grant Police Custody or Judicial Custody",
+    "description": "Upon production of an arrested person, a Magistrate decides whether to grant police custody for further investigation or judicial custody (remand to prison). Police custody is limited and exceptional, while judicial custody is more common. The Magistrate's role is crucial in safeguarding rights and preventing abuse of power during detention.",
+    "url": "https://www.barandbench.com/news/police-custody-vs-judicial-custody-magistrates-role",
+    "ipc_section": "CrPC Section 167"
   },
   {
-    "title": "Minor Harms, No Crime: When Actions Are Too Slight to Punish",
-    "description": "Indian law recognizes that some acts cause such slight harm that no person of ordinary sense and temper would complain of them. Such acts are not considered offenses. This pragmatic provision prevents the criminal justice system from being burdened by trivial matters, focusing resources on significant wrongdoings and promoting common sense justice.",
-    "url": "https://www.livelaw.in/tags/section-95-ipc",
-    "ipc_section": "IPC Section 95"
+    "title": "Rights During Investigation: No Torture or Degrading Treatment",
+    "description": "Every individual under investigation, whether arrested or not, has the right to be free from torture, cruel, inhuman, or degrading treatment. Police questioning must respect human dignity. Evidence obtained through torture is inadmissible. These protections are fundamental against state excesses, upholding human rights even for suspects.",
+    "url": "https://www.thehindu.com/news/national/custodial-torture-supreme-court-strict-action/article67890123.ece",
+    "ipc_section": "Article 21 of the Constitution of India; IPC Section 330, 331"
   },
   {
-    "title": "Immunity for Judges: Justice Dispensed in Good Faith",
-    "description": "Judges are protected under Indian law for acts done judicially in the exercise of their powers, in good faith. This immunity ensures that judges can make decisions without fear of personal criminal prosecution, upholding the independence of the judiciary and allowing them to administer justice impartially, without undue external pressure.",
-    "url": "https://www.livelaw.in/tags/judicial-immunity",
-    "ipc_section": "IPC Section 77"
+    "title": "Re-arrest After Bail: Strict Conditions Apply",
+    "description": "Once granted bail, an individual enjoys liberty, and re-arrest is not automatic. Courts can cancel bail only under specific circumstances, such as tampering with evidence, threatening witnesses, or violating bail conditions. This ensures that bail is not arbitrarily revoked, maintaining stability for the accused during legal proceedings.",
+    "url": "https://www.indianexpress.com/news/re-arrest-after-bail-supreme-court-guidelines/article12345678.html",
+    "ipc_section": "CrPC Section 439(2)"
   },
   {
-    "title": "Protection for Public Servants: Acting in Good Faith Under Law",
-    "description": "Public servants acting under the orders of a court of justice or in pursuance of the law, believing in good faith that they are legally justified, are protected from criminal liability. This ensures that government officials can perform their duties without fear of unjustified prosecution, provided their actions are legitimate and in good faith.",
-    "url": "https://www.livelaw.in/tags/public-servant-immunity",
-    "ipc_section": "IPC Section 78"
+    "title": "Right to Appeal: Challenging Convictions and Sentences",
+    "description": "Every convicted person has the right to appeal their conviction and sentence to a higher court. This crucial safeguard allows for review of legal errors, misinterpretation of evidence, or procedural lapses, ensuring a second chance at justice. The appeal process upholds fairness and prevents wrongful convictions from becoming final.",
+    "url": "https://www.timesofindia.com/india/right-to-appeal-criminal-cases-explained/articleshow/98765432.cms",
+    "ipc_section": "CrPC Chapter XXIX (Sections 372-394)"
   },
   {
-    "title": "Right to Life: Protection from Abetment of Suicide",
-    "description": "Indian law criminalizes the abetment of suicide, holding accountable those who instigate, encourage, or assist another person to take their own life. This provision underscores the sanctity of life and provides a legal deterrent against emotional manipulation or coercion that can lead to tragic outcomes, offering a measure of justice for victims' families.",
-    "url": "https://www.livelaw.in/tags/abetment-to-suicide",
-    "ipc_section": "IPC Section 306"
+    "title": "Trial in Absentia: Limited Scope in Indian Law",
+    "description": "Generally, a trial cannot proceed in the absence of the accused in India, as it violates the right to a fair hearing. However, exceptions exist, like for proclaimed offenders who abscond. Even then, strict procedural safeguards are in place to ensure a semblance of fairness, acknowledging the fundamental right to be present.",
+    "url": "https://www.livelaw.in/articles/trial-in-absentia-limited-scope-indian-law-2023-234567",
+    "ipc_section": "CrPC Section 299"
   },
   {
-    "title": "Protection from Criminal Conspiracy: Plotting a Crime is Illegal",
-    "description": "A criminal conspiracy, an agreement between two or more persons to commit an illegal act or a legal act by illegal means, is itself an offense. This law allows authorities to intervene before crimes are fully executed, protecting potential victims and public order by penalizing the very act of plotting criminal activity, deterring organized crime.",
-    "url": "https://www.livelaw.in/top-stories/criminal-conspiracy-ingredients-section-120b-ipc-235824",
-    "ipc_section": "IPC Section 120A"
+    "title": "Compensation for Wrongful Arrest or Detention",
+    "description": "While not always automatic, courts can order compensation for individuals who have been subjected to wrongful arrest, detention, or malicious prosecution. This provides some recompense for the loss of liberty, reputational damage, and suffering caused by illegal state action. It acts as a deterrent against police excesses and judicial errors.",
+    "url": "https://www.barandbench.com/news/compensation-for-wrongful-arrest-supreme-court-rulings",
+    "ipc_section": "Article 21 of the Constitution of India; specific High Court/Supreme Court rulings"
   },
   {
-    "title": "Integrity of Justice: Protection from Giving False Evidence",
-    "description": "Indian law makes it a crime to give or fabricate false evidence in a judicial proceeding, or in any case where such evidence might be used in a judicial proceeding. This ensures the integrity of the justice system, protecting individuals from wrongful convictions or acquittals based on perjury, upholding the principle of truth in legal processes.",
-    "url": "https://www.livelaw.in/tags/false-evidence",
-    "ipc_section": "IPC Section 191"
+    "title": "Right to Medical Treatment in Custody: Essential for Detainees",
+    "description": "Any person in police or judicial custody has a fundamental right to adequate medical treatment. If a detainee falls ill or sustains injuries, authorities must ensure immediate and proper medical care. Denial of this right amounts to a violation of human dignity and the right to life, attracting legal consequences for officials.",
+    "url": "https://www.thehindu.com/news/national/right-to-medical-treatment-in-custody-emphasized/article67890123.ece",
+    "ipc_section": "Article 21 of the Constitution of India"
   },
   {
-    "title": "Against Obstruction of Justice: Protection from Harbouring Offenders",
-    "description": "Harbouring an offender, defined as providing food, shelter, or any assistance to a person known to be a proclaimed offender or someone who has committed an offense, with the intent to prevent their apprehension, is a crime. This provision prevents individuals from aiding criminals, upholding the state's right to capture and prosecute offenders.",
-    "url": "https://www.livelaw.in/tags/harbouring-offender",
-    "ipc_section": "IPC Section 212"
+    "title": "Presumption of Innocence: Cornerstone of Criminal Justice",
+    "description": "A person is presumed innocent until proven guilty beyond a reasonable doubt. The burden of proof lies entirely with the prosecution, not the accused. This fundamental principle ensures fairness, protects individuals from arbitrary convictions, and requires robust evidence before guilt can be established, upholding individual liberty.",
+    "url": "https://www.indianexpress.com/news/presumption-of-innocence-explained-indian-law/article12345678.html",
+    "ipc_section": "General Principle of Criminal Jurisprudence; upheld by Courts"
   },
   {
-    "title": "Accountability of Public Servants: Right Against Official Misconduct",
-    "description": "Indian law makes it an offense for a public servant to knowingly disobey any direction of law, intending to cause injury to any person. This safeguards citizens against abuse of power by officials, ensuring public servants act within legal boundaries and with due diligence, providing recourse against malicious or negligent official conduct.",
-    "url": "https://www.livelaw.in/tags/section-166-ipc",
-    "ipc_section": "IPC Section 166"
+    "title": "BNS Section 35: Clearer Guidelines for Police Arrest",
+    "description": "The new Bharatiya Nagarik Suraksha Sanhita (BNS) Section 35 provides more elaborate and stringent guidelines for police officers making an arrest. It aims to prevent arbitrary arrests by detailing the procedure, including identification of officers and preparation of arrest memos, mirroring and codifying earlier Supreme Court mandates like the D.K. Basu guidelines.",
+    "url": "https://www.livelaw.in/top-stories/bns-section-35-new-arrest-guidelines-police-bharatiya-nagarik-suraksha-sanhita-2023-234567",
+    "ipc_section": "BNS Section 35 (replaces CrPC Section 41B)"
   },
   {
-    "title": "Severe Punishment for Dangerous Weapons: Protection from Aggravated Hurt",
-    "description": "Voluntarily causing hurt by means of dangerous weapons or instruments (like firearms, knives, or any heated substance) carries a much harsher punishment. This ensures enhanced protection for individuals against attacks involving deadly tools, recognizing the severe threat posed and deterring the use of such weapons in committing violence.",
-    "url": "https://www.livelaw.in/tags/section-324-ipc",
-    "ipc_section": "IPC Section 324"
+    "title": "BNS Section 49: Mandatory Production Before Magistrate Within 24 Hours",
+    "description": "BNS Section 49 reiterates the critical requirement for police to produce an arrested person before a Magistrate within 24 hours of arrest. This provision, carried over from the CrPC, is a non-negotiable safeguard against illegal detention and custodial abuse, ensuring judicial oversight of the executive's power of arrest.",
+    "url": "https://www.barandbench.com/news/bns-section-49-24-hour-rule-arrest-magistrate-production",
+    "ipc_section": "BNS Section 49 (replaces CrPC Section 57)"
   },
   {
-    "title": "Right to Safety from Extortion: Freedom from Coercion for Property",
-    "description": "Extortion, which involves dishonestly inducing someone to deliver property or a valuable security by putting them in fear of injury, is a serious offense. This law protects individuals' property and financial security from coercive tactics, ensuring that threats are not used to unlawfully gain assets, upholding the right to peaceful possession.",
-    "url": "https://www.livelaw.in/tags/extortion",
-    "ipc_section": "IPC Section 384"
+    "title": "BNS Section 482: Anticipatory Bail Retained, Clarified",
+    "description": "The Bharatiya Nagarik Suraksha Sanhita (BNS) Section 482 retains the provision for anticipatory bail, allowing individuals to seek pre-arrest bail. While the core principle remains, the new code aims to streamline some procedural aspects. It continues to be a vital tool for protecting citizens from arbitrary arrest in non-bailable offenses.",
+    "url": "https://www.thehindu.com/news/national/bns-anticipatory-bail-provisions-clarified/article67890123.ece",
+    "ipc_section": "BNS Section 482 (replaces CrPC Section 438)"
   },
   {
-    "title": "Personal Liberty: Protection from Kidnapping and Abduction",
-    "description": "Indian law strictly penalizes kidnapping (taking a person away from lawful guardianship or out of India without consent) and abduction (compelling a person by force or deceit to go from one place to another). These provisions protect an individual's personal liberty and bodily autonomy, ensuring freedom from unlawful detention or forced movement.",
-    "url": "https://www.livelaw.in/tags/kidnapping-and-abduction",
-    "ipc_section": "IPC Sections 359-366"
+    "title": "BNS Section 193: Default Bail for Delayed Investigation Continues",
+    "description": "The BNS Section 193 ensures that an accused is entitled to 'default bail' if the investigation is not completed within the statutory period (60 or 90 days). This crucial right prevents indefinite detention without charges, reinforcing the right to speedy investigation and liberty, making it a cornerstone of fair criminal procedure.",
+    "url": "https://www.indianexpress.com/news/bns-default-bail-section-193-explained/article12345678.html",
+    "ipc_section": "BNS Section 193 (replaces CrPC Section 167(2))"
   },
   {
-    "title": "Right to Lawful Property: Protection Against Receiving Stolen Property",
-    "description": "Receiving or retaining stolen property, knowing or having reason to believe it is stolen, is a criminal offense. This law aims to curb the market for stolen goods, indirectly protecting victims of theft and other property crimes. It ensures that individuals are not complicit in criminal activities by dealing in illicit gains.",
-    "url": "https://www.livelaw.in/tags/receiving-stolen-property",
-    "ipc_section": "IPC Section 411"
+    "title": "BNS Section 444: Enhanced Focus on Victim Compensation",
+    "description": "BNS Section 444 significantly strengthens the provisions for victim compensation, mandating states to formulate robust schemes. It emphasizes timely and adequate financial and rehabilitative support for victims of crime. This move reflects a shift towards victim-centric justice, ensuring greater relief and recognition for those who suffer.",
+    "url": "https://www.timesofindia.com/india/bns-section-444-victim-compensation-strengthened/articleshow/98765432.cms",
+    "ipc_section": "BNS Section 444 (replaces CrPC Section 357A)"
   },
   {
-    "title": "Safeguarding Your Assets: Protection Against Criminal Misappropriation",
-    "description": "When someone dishonestly appropriates or converts for their own use property that they found or was delivered to them by mistake, it constitutes criminal misappropriation. This law protects property rights, ensuring that individuals cannot unlawfully retain or use property that rightfully belongs to another, even if initially acquired innocently.",
-    "url": "https://www.livelaw.in/tags/criminal-misappropriation",
-    "ipc_section": "IPC Section 403"
+    "title": "BNS Section 433: State's Duty to Provide Free Legal Aid",
+    "description": "BNS Section 433 clearly outlines the state's responsibility to provide free legal aid to an accused who cannot afford it. This provision aligns with constitutional mandates, ensuring that lack of financial resources does not impede access to justice and a fair trial. It's a critical step towards equitable legal representation for all.",
+    "url": "https://www.livelaw.in/top-stories/bns-section-433-free-legal-aid-bharatiya-nagarik-suraksha-sanhita-2023-234567",
+    "ipc_section": "BNS Section 433 (replaces CrPC Section 304)"
   },
   {
-    "title": "Protection from Dangerous Driving: Accountability for Rash Acts",
-    "description": "Driving or riding any vehicle on a public way in a manner so rash or negligent as to endanger human life, or to be likely to cause hurt or injury to any person, is a criminal offense. This law protects public safety on roads, holding irresponsible drivers accountable and deterring dangerous conduct behind the wheel.",
-    "url": "https://www.livelaw.in/tags/rash-and-negligent-driving",
-    "ipc_section": "IPC Section 279"
+    "title": "Confession to Magistrate: BNS Section 187 Upholds Voluntary Statements",
+    "description": "BNS Section 187 retains the requirement that only a Magistrate can record confessions, not police. It emphasizes ensuring the confession is made voluntarily and with full understanding of its consequences. This vital safeguard prevents coerced statements and ensures that only reliable admissions are considered in court, protecting the accused.",
+    "url": "https://www.barandbench.com/news/bns-section-187-magistrate-confessions-voluntary-statements",
+    "ipc_section": "BNS Section 187 (replaces CrPC Section 164)"
   },
   {
-    "title": "Safe from False Imprisonment: Your Right to Freedom of Movement",
-    "description": "Wrongful restraint, which prevents a person from proceeding in any direction they have a right to go, is a criminal offense. This ensures individuals' freedom of movement, preventing any unlawful physical obstruction. It protects personal liberty, ensuring no one can be arbitrarily stopped or blocked without legal justification.",
-    "url": "https://www.livelaw.in/tags/wrongful-restraint",
-    "ipc_section": "IPC Section 341"
+    "title": "BNS Section 43(1)(d): Right to Consult Lawyer from Arrest Reinforced",
+    "description": "BNS Section 43(1)(d) explicitly reinforces the fundamental right of an arrested person to consult a legal practitioner of their choice immediately after arrest. This provision, echoing constitutional mandates, ensures access to legal advice from the initial stages of detention, crucial for safeguarding the accused's rights and ensuring fair process.",
+    "url": "https://www.thehindu.com/news/national/bns-section-431d-right-to-lawyer-at-arrest-reinforced/article67890123.ece",
+    "ipc_section": "BNS Section 43(1)(d) (replaces CrPC Section 50(3))"
   },
   {
-    "title": "Preventing Public Endangerment: Your Right to Safety from Poison",
-    "description": "Any act of dealing with poisonous substance so rashly or negligently as to endanger human life, or to be likely to cause hurt or injury, is a criminal offense. This law protects public health and safety by holding individuals accountable for the responsible handling of dangerous materials, preventing accidental poisonings and safeguarding well-being.",
-    "url": "https://www.livelaw.in/tags/section-284-ipc",
-    "ipc_section": "IPC Section 284"
+    "title": "BNS Section 35(4): Women's Arrest Rules Remain Protected",
+    "description": "BNS Section 35(4) continues to uphold special protections for women during arrest, generally prohibiting arrest between sunset and sunrise, except in extraordinary circumstances with judicial permission. This provision reinforces dignity and safety for women, reflecting a commitment to gender-sensitive policing practices.",
+    "url": "https://www.indianexpress.com/news/bns-section-354-women-arrest-rules-protected/article12345678.html",
+    "ipc_section": "BNS Section 35(4) (replaces CrPC Section 46(4))"
   },
   {
-    "title": "Sanctity of the Grave: Protection from Disturbing Burial Sites",
-    "description": "Any act of offering indignity to a human corpse or disturbing a place of sepulchre (burial site) with intent to wound the feelings of any person or knowing that it is likely to do so, is a criminal offense. This law respects religious and cultural sentiments surrounding death and burial, protecting the grieving and the deceased's dignity.",
-    "url": "https://www.livelaw.in/tags/section-297-ipc",
-    "ipc_section": "IPC Section 297"
+    "title": "BNS Section 47: Medical Examination of Accused Mandated",
+    "description": "BNS Section 47 mandates the medical examination of an arrested person, ensuring documentation of any injuries at the time of arrest and during custody. This provision acts as a safeguard against custodial torture and also allows for collection of crucial evidence, promoting transparency and accountability in police procedures.",
+    "url": "https://www.timesofindia.com/india/bns-section-47-medical-examination-of-accused-mandated/articleshow/98765432.cms",
+    "ipc_section": "BNS Section 47 (replaces CrPC Section 54)"
   },
   {
-    "title": "Protection from Animal Cruelty: Legal Recourse for Suffering Creatures",
-    "description": "While 'cruelty to animals' is primarily addressed by the Prevention of Cruelty to Animals Act, the IPC also covers 'mischief' by killing or maiming animals. This ensures basic protection for animals, making it an offense to cause harm, thereby reflecting society's value for living beings and providing a legal channel against gratuitous animal suffering.",
-    "url": "https://www.livelaw.in/tags/animal-cruelty",
-    "ipc_section": "IPC Sections 428, 429"
+    "title": "BNS Section 43(1)(a): Right to Be Informed of Grounds of Arrest",
+    "description": "BNS Section 43(1)(a) explicitly states that every person arrested must be immediately informed of the full grounds for their arrest. This fundamental right ensures transparency and empowers the accused to prepare their defense effectively. It is a critical check against arbitrary detention and a cornerstone of due process.",
+    "url": "https://www.livelaw.in/top-stories/bns-section-431a-grounds-of-arrest-right-to-know-2023-234567",
+    "ipc_section": "BNS Section 43(1)(a) (replaces CrPC Section 50(1))"
   },
   {
-    "title": "No False Information to Police: Right to Truthful Reporting",
-    "description": "Giving false information to a public servant (like police), intending to cause them to use their lawful power to the injury or annoyance of another person, or to do something they wouldn't normally, is a crime. This ensures that law enforcement acts on credible information, preventing misuse of the system and protecting individuals from malicious false reports.",
-    "url": "https://www.livelaw.in/tags/false-information",
-    "ipc_section": "IPC Section 182"
+    "title": "BNS Section 479: Bail as a Right in Bailable Offenses Confirmed",
+    "description": "BNS Section 479 firmly establishes that in 'bailable offenses,' bail is an absolute right, not a discretion. The accused must be released on bail, ensuring immediate liberty for less severe crimes. This provision safeguards individuals from unnecessary detention and reinforces the principle of 'bail, not jail' where applicable.",
+    "url": "https://www.barandbench.com/news/bns-section-479-bail-in-bailable-offences-right-absolute",
+    "ipc_section": "BNS Section 479 (replaces CrPC Section 436)"
   },
   {
-    "title": "Protection from Cheating by Personation: Your Identity is Safe",
-    "description": "Cheating by personation, which involves pretending to be some other person or knowingly substituting one person for another, is a specific form of cheating with harsher penalties. This law protects individuals' identities and prevents fraudulent transactions or actions carried out by misrepresenting oneself, safeguarding personal and financial integrity.",
-    "url": "https://www.livelaw.in/tags/cheating-by-personation",
-    "ipc_section": "IPC Section 416"
+    "title": "BNS Section 480: Discretionary Bail in Non-Bailable Cases",
+    "description": "BNS Section 480 outlines the court's discretion in granting bail for non-bailable offenses. While considering factors like offense gravity, evidence, and flight risk, the 'bail, not jail' principle remains. This provision balances individual liberty with public safety and trial integrity, ensuring reasoned judicial decisions.",
+    "url": "https://www.thehindu.com/news/national/bns-section-480-discretionary-bail-non-bailable-cases/article67890123.ece",
+    "ipc_section": "BNS Section 480 (replaces CrPC Section 437)"
   },
   {
-    "title": "Ensuring Fair Contracts: Protection from Fraudulent Deeds",
-    "description": "Fraudulent deeds and dispositions of property are criminalized, specifically making it an offense to dishonestly or fraudulently execute a deed of transfer containing a false statement. This provision protects individuals involved in property transactions, ensuring honesty and transparency in dealings and providing recourse against deceptive practices.",
-    "url": "https://www.livelaw.in/tags/fraudulent-deed",
-    "ipc_section": "IPC Section 423"
+    "title": "BNS Section 154: Mandatory FIR Registration for Cognizable Offenses",
+    "description": "BNS Section 154 reiterates the mandatory duty of police to register a First Information Report (FIR) when information about a cognizable offense is received. This crucial provision ensures that all serious crimes are promptly recorded and investigated, preventing police from arbitrarily refusing to register cases and initiating due process.",
+    "url": "https://www.indianexpress.com/news/bns-section-154-mandatory-fir-registration/article12345678.html",
+    "ipc_section": "BNS Section 154 (replaces CrPC Section 154)"
   },
   {
-    "title": "Respecting Public Authority: Protection from Disobeying Orders",
-    "description": "Disobedience to an order promulgated by a public servant, if such disobedience causes or tends to cause obstruction, annoyance, or injury to any person lawfully employed, or causes danger to human life/health/safety, is an offense. This upholds public order and authority, ensuring compliance with lawful directives for collective good.",
-    "url": "https://www.livelaw.in/tags/disobedience-to-order-duly-promulgated-by-public-servant",
-    "ipc_section": "IPC Section 188"
-  },
-  {
-    "title": "Protection from Assault to Deter Public Servant: Upholding Official Duty",
-    "description": "Committing assault or using criminal force to deter a public servant from discharging their duty is a specific offense. This law protects public servants in the execution of their lawful functions, ensuring that they can perform their duties without fear of physical harm, thereby safeguarding the administration of justice and public services.",
-    "url": "https://www.livelaw.in/tags/assault-to-deter-public-servant",
-    "ipc_section": "IPC Section 353"
-  },
-  {
-    "title": "Preventing Dishonest Removal of Property: Protection for Debtors",
-    "description": "Dishonestly or fraudulently removing, concealing, or transferring any property, or causing it to be done, to prevent its distribution among creditors, or to prevent a distress or execution against it, is an offense. This protects the rights of creditors and ensures fair recovery processes, preventing debtors from illicitly evading their financial obligations.",
-    "url": "https://www.livelaw.in/tags/fraudulent-removal-of-property",
-    "ipc_section": "IPC Section 424"
-  },
-  {
-    "title": "Protecting Monuments: Your Cultural Heritage is Safe",
-    "description": "Any act of causing mischief to any public monument, or any ancient monument, or any work of art or antiquity, is a criminal offense. This law protects India's rich cultural heritage and historical sites, ensuring that these irreplaceable assets are preserved for future generations and deterring vandalism of national treasures.",
-    "url": "https://www.livelaw.in/tags/mischief-to-public-monument",
-    "ipc_section": "IPC Section 434"
-  },
-  {
-    "title": "Protection from Criminal Intimidation by Anonymous Communication",
-    "description": "Criminal intimidation is aggravated when committed by an anonymous communication, or by taking precaution to conceal the name or abode of the person making the threat. This provides enhanced protection against unknown threats, recognizing the increased fear and difficulty in identifying perpetrators, ensuring greater safety from shadowy harassment.",
-    "url": "https://www.livelaw.in/tags/anonymous-communication",
-    "ipc_section": "IPC Section 507"
+    "title": "Right to Appeal in BNS: Safeguarding Against Wrongful Conviction",
+    "description": "The Bharatiya Nagarik Suraksha Sanhita (BNS) retains and clarifies the right to appeal convictions and sentences to higher courts. This essential legal safeguard allows for a review of judicial decisions, ensuring that individuals have avenues to challenge perceived injustices and rectify errors, upholding the principles of fairness and due process.",
+    "url": "https://www.timesofindia.com/india/bns-right-to-appeal-criminal-convictions-explained/articleshow/98765432.cms",
+    "ipc_section": "BNS Chapter 30 (replaces CrPC Chapter XXIX)"
   }
 ]

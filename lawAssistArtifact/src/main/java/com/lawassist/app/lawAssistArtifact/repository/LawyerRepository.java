@@ -1,0 +1,13 @@
+package com.lawassist.app.lawAssistArtifact.repository;
+
+import com.lawassist.app.lawAssistArtifact.models.Lawyer;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.List;
+
+@Repository
+public interface LawyerRepository extends JpaRepository<Lawyer, Long> {
+
+    List<Lawyer> findByIsVerifiedTrue();
+}

@@ -1,6 +1,5 @@
 package com.lawassist.app.lawAssistArtifact.controllers;
 
-import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.lawassist.app.lawAssistArtifact.aiService.GeminiService;
@@ -8,7 +7,6 @@ import com.lawassist.app.lawAssistArtifact.aiService.OpenAiService;
 import com.lawassist.app.lawAssistArtifact.fileService.FileStorageService;
 import com.lawassist.app.lawAssistArtifact.models.Story;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.core.io.ClassPathResource;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
@@ -16,7 +14,6 @@ import org.springframework.web.bind.annotation.RestController;
 
 import java.io.FileWriter;
 import java.io.IOException;
-import java.io.InputStream;
 import java.nio.file.Files;
 import java.util.List;
 
@@ -219,7 +216,7 @@ public class ApiControllers {
         Path filePath = Paths.get("criminal.json");
         String prompt = "Give me 50 stories on criminal legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story." +
-                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
                 "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
                 "The news links must be real links pointing directly to content";
             String jsonResponse = new GeminiService().askGemini(prompt);
@@ -241,7 +238,7 @@ public class ApiControllers {
         Path filePath = Paths.get("digital.json");
         String prompt = "Give me 50 stories on digital legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
-                "BNC or IPC section tags: Provide the exact official IPC section." +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
                 "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
                 "The news links must be real links pointing directly to content";
             String jsonResponse = new GeminiService().askGemini(prompt);
@@ -262,7 +259,7 @@ public class ApiControllers {
         Path filePath = Paths.get("renting.json");
         String prompt = "Give me 50 stories on renting legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
-                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section. " +
                 "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content";
             String jsonResponse = new GeminiService().askGemini(prompt);
@@ -283,7 +280,7 @@ public class ApiControllers {
         Path filePath = Paths.get("civil.json");
         String prompt = "Give me 50 stories on civil legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story." +
-                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
                 "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content";
             String jsonResponse = new GeminiService().askGemini(prompt);
@@ -304,7 +301,7 @@ public class ApiControllers {
         Path filePath = Paths.get("women_rights.json");
         String prompt = "Give me 50 stories on women legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
-                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
                 "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content";
             String jsonResponse = new GeminiService().askGemini(prompt);
@@ -325,7 +322,7 @@ public class ApiControllers {
         Path filePath = Paths.get("trending.json");
         String prompt = "Give me 50 stories on trending legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
-                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
                 "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content";
             String jsonResponse = new GeminiService().askGemini(prompt);
@@ -346,7 +343,7 @@ public class ApiControllers {
         Path filePath = Paths.get("constitutional.json");
         String prompt = "Give me 50 stories on constitutional legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
-                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
                 "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content";
             String jsonResponse = new GeminiService().askGemini(prompt);
@@ -367,7 +364,7 @@ public class ApiControllers {
         Path filePath = Paths.get("family.json");
         String prompt = "Give me 50 stories on family legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
-                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
                 "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content";
             String jsonResponse = new GeminiService().askGemini(prompt);
@@ -388,7 +385,7 @@ public class ApiControllers {
         Path filePath = Paths.get("employment.json");
         String prompt = "Give me 50 stories on employment legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
-                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
                 "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content";
             String jsonResponse = new GeminiService().askGemini(prompt);
@@ -409,7 +406,7 @@ public class ApiControllers {
         Path filePath = Paths.get("consumer.json");
         String prompt = "Give me 50 stories on consumer legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon. Read More Link: Provide a valid working news link to read more about the story. " +
-                "BNC or IPC section tags: Provide the exact official IPC section. " +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
                 "Output: JSON array with keys: title, description, url, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content";
             String jsonResponse = new GeminiService().askGemini(prompt);

@@ -1,12 +1,8 @@
 package com.lawassist.app.lawAssistArtifact.aiService;
 
 import com.google.genai.Client;
-import com.google.genai.errors.ApiException;
 import com.google.genai.types.GenerateContentResponse;
 import org.springframework.stereotype.Service;
-
-import java.io.IOException;
-import java.rmi.ServerException;
 
 @Service
 public class GeminiService {
@@ -15,7 +11,7 @@ public class GeminiService {
 
     public String askGemini(String prompt) throws InterruptedException {
         int maxRetries = 5;
-        long delayMillis = 1000; // 1 second initial delay
+        long delayMillis = 2000; // 1 second initial delay
 
         for (int attempt = 1; attempt <= maxRetries; attempt++) {
             try {
@@ -28,16 +24,17 @@ public class GeminiService {
                 System.out.println(response.text());
                 return response.text();
 
-            } catch (RuntimeException e) {
-                String message = e.getMessage() != null ? e.getMessage() : "";
-
-                if ((message.contains("503") || message.contains("429") || message.contains("Service Unavailable"))
-                        && attempt < maxRetries) {
-                    System.err.println("Attempt " + attempt + " failed. Retrying in " + delayMillis / 1000 + " seconds...");
-                    Thread.sleep(delayMillis);
-                    delayMillis *= 2; // exponential backoff
+            } catch (com.google.genai.errors.ClientException e) {
+                if (e.getMessage().contains("429")) {
+                    System.out.println("Quota exceeded. Retrying in " + delayMillis/1000 + " seconds...");
+                    try {
+                        Thread.sleep(delayMillis);
+                        delayMillis *= 2; // Double the wait time for next attempt
+                    } catch (InterruptedException ie) {
+                        Thread.currentThread().interrupt();
+                    }
                 } else {
-                    throw e; // unrecoverable error or max retries reached
+                    throw e; // If it's not a 429, throw it
                 }
             }
         }
