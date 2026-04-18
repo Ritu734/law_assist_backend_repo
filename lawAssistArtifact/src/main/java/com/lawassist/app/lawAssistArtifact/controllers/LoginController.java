@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.Map;
 import java.util.HashMap;
 
-@RestController // Missing in your snippet
+@RestController
 public class LoginController {
 
     @Autowired
@@ -34,11 +34,12 @@ public class LoginController {
              AppUser user = userService.getOrCreateUser(uid, email, name);
 
             // Return a JSON object instead of a String so Flutter can parse it easily
-            Map<String, String> response = new HashMap<>();
+            Map<String, Object> response = new HashMap<>();
             response.put("uid", uid);
             response.put("email", email);
             response.put("displayName", name);
             response.put("photoUrl", photoUrl);
+            response.put("isPremium", user.getIsPremium());
             response.put("message", "Login successful");
 
             return ResponseEntity.ok(response);
@@ -48,3 +49,4 @@ public class LoginController {
         }
     }
 }
+

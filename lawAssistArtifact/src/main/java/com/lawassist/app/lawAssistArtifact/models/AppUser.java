@@ -15,6 +15,8 @@ public class AppUser {
     private String name;
     private LocalDateTime lastLogin;
 
+    private Boolean isPremium = false;
+
     public String getUid() {
         return uid;
     }
@@ -45,5 +47,13 @@ public class AppUser {
 
     public void setLastLogin(LocalDateTime lastLogin) {
         this.lastLogin = lastLogin;
+    }
+
+    public Boolean getIsPremium() {
+        return isPremium;
+    }
+
+    public void setIsPremium(Boolean isPremium) {
+        this.isPremium = isPremium;
     }
 }

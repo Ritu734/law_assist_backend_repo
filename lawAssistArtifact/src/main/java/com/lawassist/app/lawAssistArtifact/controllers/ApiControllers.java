@@ -7,21 +7,18 @@ import com.lawassist.app.lawAssistArtifact.aiService.OpenAiService;
 import com.lawassist.app.lawAssistArtifact.fileService.FileStorageService;
 import com.lawassist.app.lawAssistArtifact.models.Story;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 import java.io.FileWriter;
 import java.io.IOException;
 import java.nio.file.Files;
-import java.util.List;
+import java.util.*;
 
 import java.nio.file.Path;
 import java.nio.file.Paths;
-import java.util.HashMap;
 import java.time.Instant;
-import java.util.Map;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
 
 @RestController
 public class ApiControllers {
@@ -184,6 +181,62 @@ public class ApiControllers {
             return response;
         }
 
+    }
+
+    @GetMapping("/details")
+    public Map<String, String> getLegalDetails(@RequestParam String section) throws IOException, InterruptedException {
+        String cacheKey = normalizeSection(section);
+        Path cachePath = Paths.get("legal_cache", cacheKey + ".html");
+
+        Files.createDirectories(cachePath.getParent());
+
+        if (Files.exists(cachePath)) {
+            return Collections.singletonMap("content", Files.readString(cachePath));
+        }
+
+        // 4. If not in cache, call Gemini
+        String prompt = String.format(
+                "Assume that you are providing legal official source information from official sources in India, " +
+                        "information should be latest, be as descriptive as possible like an official source. " +
+                        "Explain %s in detail. Use high-quality HTML formatting. Use <h3> for the title, " +
+                        "<strong> for key terms, and <ul> with <li> for punishments and exceptions. " +
+                        "Return ONLY the HTML string, no markdown code blocks.", section);
+
+        String htmlResponse = new GeminiService().askGemini(prompt);
+
+        Files.writeString(cachePath, htmlResponse);
+        return Collections.singletonMap("content", htmlResponse);
+    }
+
+    private String normalizeSection(String input) {
+        if (input == null || input.isEmpty()) return "unknown";
+
+        String lowerInput = input.toLowerCase();
+        String type = "";
+        String sectionNumber = "";
+
+        // 1. Extract the Law Type (IPC, BNS, or BNC)
+        if (lowerInput.contains("ipc")) {
+            type = "ipc";
+        } else if (lowerInput.contains("bns") || lowerInput.contains("bnc")) {
+            type = "bns"; // Normalizing BNC to BNS for consistency
+        }
+
+        // 2. Extract only the digits (Section Number)
+        // This regex finds the first sequence of numbers in the string
+        Pattern digitPattern = Pattern.compile("\\d+");
+        Matcher matcher = digitPattern.matcher(lowerInput);
+        if (matcher.find()) {
+            sectionNumber = matcher.group();
+        }
+
+        // 3. Construct the strict key
+        if (!type.isEmpty() && !sectionNumber.isEmpty()) {
+            return type + "_" + sectionNumber; // Returns "ipc_302" or "bns_103"
+        }
+
+        // Fallback for non-standard queries (e.g., "Constitution Article 21")
+        return lowerInput.replaceAll("[^a-z0-9]", "_");
     }
 
     @GetMapping("/checkReset")

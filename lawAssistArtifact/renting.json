@@ -1,356 +1,362 @@
 [
   {
-    "title": "Tenant's Haven: Your Right to Peaceful Possession in a Rented Home",
-    "description": "Indian law safeguards a tenant's right to peaceful enjoyment of their rented property, free from landlord harassment or arbitrary interference. Landlords cannot illegally evict tenants or disrupt essential services without following due legal process. This fundamental right ensures security and prevents landlords from entering without proper notice, fostering a stable living environment for the duration of the lease.",
-    "url": "https://www.livelaw.in/landlord-tenant/tenancy-laws-india-tenant-rights-landlord-rights-217820",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(b)"
+    "title": "Tenant's Right to Peace: Landlords Can't Force Entry Without Notice",
+    "description": "Indian law protects a tenant's right to privacy and peaceful enjoyment of the rented property. Landlords are generally not permitted to enter the premises without prior notice to the tenant, except in emergencies. Unwarranted entry can be considered a violation of tenant rights and may lead to legal action against the landlord.",
+    "url": "https://www.livelaw.in/landlord-tenant-disputes/landlord-right-to-enter-tenants-premises-204104",
+    "ipc_section": "BNS s. 301"
   },
   {
-    "title": "Getting Your Security Deposit Back: A Tenant's Essential Right",
-    "description": "Indian tenancy laws mandate that landlords must refund the security deposit to tenants upon vacating the premises, provided there are no damages beyond normal wear and tear or pending dues. The landlord can deduct reasonable costs for repairs or unpaid rent, but this must be accounted for transparently. Timely refund is a crucial protection, preventing landlords from unjustly withholding funds.",
-    "url": "https://timesofindia.indiatimes.com/readersblog/readers-blogs/landlord-tenant-disputes-and-legal-rights-23652/",
-    "ipc_section": "Model Tenancy Act, 2021, Section 11"
+    "title": "Illegal Eviction is a Crime: Your Shield Against Unlawful Removal",
+    "description": "Tenants cannot be evicted arbitrarily or forcefully. Landlords must follow the legal eviction process, which typically involves a valid notice and, if necessary, a court order. Any attempt to forcibly remove a tenant or cut off essential services without due process is illegal and can result in severe penalties for the landlord.",
+    "url": "https://www.livelaw.in/news-updates/landlord-cannot-forcibly-evict-a-tenant-202283",
+    "ipc_section": "BNS s. 302"
   },
   {
-    "title": "Locked Out? Illegal Eviction Can Land Landlords in Criminal Trouble",
-    "description": "If a landlord forcibly evicts a tenant or takes possession of the property without following legal procedures, it can constitute a criminal offense, not just a civil breach. Actions like changing locks or disconnecting utilities might be construed as criminal trespass or wrongful restraint under the new laws. Tenants have recourse to police and courts to reclaim possession and hold landlords accountable for such unlawful acts.",
-    "url": "https://www.livelaw.in/top-stories/forcible-eviction-illegal-possession-of-property-criminal-trespass-punishable-offence-madras-high-court-235887",
-    "ipc_section": "Bharatiya Nyaya Sanhita, 2023, Section 348 (Criminal Trespass)"
+    "title": "Security Deposit Rules: Know Your Rights for Refund",
+    "description": "The Model Tenancy Act (MTA) and various state laws regulate security deposits. Landlords are generally required to refund the deposit within a stipulated period after the tenant vacates, deducting only for damages beyond normal wear and tear or unpaid rent. Unjustified retention can be legally challenged.",
+    "url": "https://www.livemint.com/money/personal-finance/model-tenancy-act-2021-know-rules-on-rent-security-deposit-and-other-obligations-of-landlord-and-tenant-11624029272828.html",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Essential Services: Your Right to Uninterrupted Water & Electricity",
-    "description": "Tenants have a legal right to essential services like water and electricity without disruption from the landlord, even if there's a rent dispute. Disconnecting these vital amenities to coerce a tenant is illegal and can lead to legal action against the landlord. This right ensures basic living standards are maintained, safeguarding tenants from undue pressure tactics.",
-    "url": "https://www.india.com/business/landlord-tenant-rights-everything-you-must-know-5750868/",
-    "ipc_section": "State Rent Control Acts (e.g., Delhi Rent Control Act, Section 24)"
+    "title": "Essential Services Cannot Be Cut: Landlords Beware!",
+    "description": "Landlords cannot disconnect essential services like water, electricity, or sanitation facilities to force a tenant to vacate or pay overdue rent. Such actions are considered harassment and are illegal. Tenants have the right to basic amenities, and legal remedies are available if these services are unlawfully disrupted.",
+    "url": "https://www.timesofindia.com/city/delhi/court-to-landlord-cutting-power-supply-to-tenant-is-illegal/articleshow/62629671.cms",
+    "ipc_section": "BNS s. 147"
   },
   {
-    "title": "Rent Increase Limits: How Much Can Your Landlord Hike the Rent?",
-    "description": "Tenancy laws often regulate the frequency and percentage by which landlords can increase rent. Landlords cannot arbitrarily raise rent without proper notice or beyond legally permissible limits, typically specified in state rent control acts or the Model Tenancy Act. This protects tenants from sudden, unreasonable hikes, ensuring predictable housing costs and preventing exploitation.",
-    "url": "https://timesofindia.indiatimes.com/readersblog/readers-blogs/landlord-tenant-disputes-and-legal-rights-23652/",
-    "ipc_section": "Model Tenancy Act, 2021, Section 9"
+    "title": "Rent Hikes Not Unlimited: Understand the Legal Limits",
+    "description": "While landlords can increase rent, they must adhere to specific legal provisions, often governed by state rent control acts or the Model Tenancy Act. Increases usually require prior notice and are subject to caps, preventing arbitrary hikes. Tenants should check their agreement and local laws for validity.",
+    "url": "https://www.moneycontrol.com/news/india/real-estate/model-tenancy-act-will-it-end-landlord-tenant-disputes-7164921.html",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Lease Agreement is Key: Why a Written Contract Protects Both Sides",
-    "description": "A written lease agreement is fundamental for both landlords and tenants, clearly outlining terms like rent, tenure, responsibilities, and notice periods. It serves as legal proof, preventing misunderstandings and disputes. Without a written agreement, enforcing rights or obligations becomes significantly harder, emphasizing its importance in securing a transparent and legally binding tenancy.",
-    "url": "https://www.moneycontrol.com/news/business/real-estate/model-tenancy-act-everything-you-need-to-know-about-the-new-law-10777591.html",
-    "ipc_section": "Registration Act, 1908, Section 17 (for leases over 1 year)"
+    "title": "Maintenance Responsibilities: Who Pays for What?",
+    "description": "Rental agreements clearly define maintenance responsibilities. Typically, structural repairs are the landlord's duty, while minor wear and tear are the tenant's. Clarifying these terms prevents disputes. The Model Tenancy Act provides guidelines to ensure fair distribution of repair costs.",
+    "url": "https://www.housing.com/news/maintenance-charges-in-rental-property/",
+    "ipc_section": "BNS s. 343"
   },
   {
-    "title": "Landlord Entry Rules: Your Privacy Rights as a Tenant",
-    "description": "Tenants have a right to privacy, meaning landlords generally cannot enter the rented property without prior notice and a valid reason. Most laws require a 24-hour notice period for entry, usually for repairs or inspections. Unwarranted entry infringes on tenant's privacy and peaceful possession rights, making adherence to these rules crucial for landlords.",
-    "url": "https://housing.com/news/10-things-renting-out-property-india/",
-    "ipc_section": "Model Tenancy Act, 2021, Section 19"
+    "title": "Registered Rent Agreement is Your Proof: Don't Skip This Step",
+    "description": "A registered rent agreement is crucial for both landlords and tenants. It legally validates the terms and conditions, providing concrete evidence in case of disputes. Unregistered agreements, though valid for less than a year, offer limited protection in court. Always insist on registration.",
+    "url": "https://www.livemint.com/money/personal-finance/registering-a-rent-agreement-why-it-is-important-and-how-to-do-it-11652431780442.html",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Tenant's Right to Maintenance: Who Pays for Repairs?",
-    "description": "Tenancy laws often delineate responsibilities for property maintenance. While tenants are typically responsible for minor repairs and general upkeep, structural repairs and major wear and tear are usually the landlord's duty. The lease agreement should clearly specify these roles. If a landlord neglects major repairs, tenants have recourse to enforce these obligations.",
-    "url": "https://www.proptiger.com/guide/post/know-your-rights-and-duties-as-a-tenant-in-india",
-    "ipc_section": "Model Tenancy Act, 2021, Section 14"
+    "title": "Tenant's Right to Sublet: When Can You Share Your Space?",
+    "description": "Subletting rights depend entirely on the rent agreement. Without the landlord's explicit permission, tenants cannot sublet the property. Doing so can lead to eviction. Always seek written consent to avoid legal complications and ensure all parties are aware of the arrangement.",
+    "url": "https://www.outlookindia.com/outlookmoney/legal/model-tenancy-act-who-is-a-landlord-who-is-a-tenant-is-sub-letting-allowed-4809",
+    "ipc_section": "BNS s. 301"
   },
   {
-    "title": "Subletting Rules: Can Your Tenant Rent Out a Part of Your Home?",
-    "description": "Subletting rights are usually determined by the lease agreement and local tenancy laws. Generally, tenants cannot sublet the property without the landlord's express written consent. Unauthorized subletting can be a ground for eviction. Both landlords and tenants must understand these clauses to avoid disputes and ensure compliance with the tenancy terms.",
-    "url": "https://www.99acres.com/articles/subletting-laws-in-india.html",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(j)"
+    "title": "Property Damage by Tenant: Understand Your Liability",
+    "description": "Tenants are responsible for any damage caused to the property beyond normal wear and tear. Landlords can deduct repair costs from the security deposit. Documenting property condition with photos at move-in and move-out is crucial for avoiding disputes over damage claims.",
+    "url": "https://www.indiafilings.com/learn/tenancy-laws-india/",
+    "ipc_section": "BNS s. 343"
   },
   {
-    "title": "Tenant Verification: Why Landlords Must Inform Police",
-    "description": "Landlords are legally obligated in many cities to conduct police verification of their tenants, especially in metro areas. This is a crucial security measure to prevent criminal activities and enhance public safety. Failing to comply can result in fines or even legal penalties for the landlord, underscoring the importance of responsible tenancy practices.",
-    "url": "https://timesofindia.indiatimes.com/city/mumbai/not-getting-police-verification-done-is-a-risk-for-landlords/articleshow/69661159.cms",
-    "ipc_section": "Bharatiya Nagarik Suraksha Sanhita, 2023, Section 175 (Reporting)"
+    "title": "Notice Period for Vacating: Follow the Rules for Smooth Exit",
+    "description": "Both landlords and tenants must adhere to the notice period specified in the rent agreement for vacating the premises. Typically, this is one month. Failing to provide adequate notice can lead to financial penalties, such as forfeiture of deposit or paying extra rent.",
+    "url": "https://www.99acres.com/articles/all-about-notice-period-in-rental-agreements.html",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Early Termination: Tenant's Right to End Lease with Notice",
-    "description": "Tenants often have the right to terminate a lease early, provided they give the landlord adequate notice as specified in the agreement or local laws, typically one or two months. While some leases might have lock-in periods or penalty clauses, a tenant's right to exit with proper notice is a common provision, ensuring flexibility in changing circumstances.",
-    "url": "https://www.livemint.com/money/personal-finance/know-your-rights-and-duties-as-a-tenant-in-india-11631433066440.html",
-    "ipc_section": "Transfer of Property Act, 1882, Section 106"
+    "title": "Forceful Eviction During Lockdown: Courts Offer Relief to Tenants",
+    "description": "During unprecedented times like lockdowns, courts have provided relief to tenants against forceful evictions. Landlords cannot take advantage of emergencies to unlawfully remove tenants, emphasizing adherence to legal procedures even under extraordinary circumstances, reinforcing tenant protection.",
+    "url": "https://www.business-standard.com/article/pti-stories/can-t-forcibly-evict-tenant-during-lockdown-delhi-hc-120042401662_1.html",
+    "ipc_section": "BNS s. 302"
   },
   {
-    "title": "Eviction Notice Rules: Landlord's Legal Obligation for Due Process",
-    "description": "Landlords cannot arbitrarily evict a tenant. They must serve a proper eviction notice, specifying the reason and giving a reasonable timeframe to vacate, usually 15 days to 2 months, depending on the grounds. Following due legal process is mandatory, preventing illegal evictions and protecting tenant's occupancy rights. Any deviation can render the eviction invalid.",
-    "url": "https://www.livelaw.in/landlord-tenant/tenancy-laws-india-tenant-rights-landlord-rights-217820",
-    "ipc_section": "Transfer of Property Act, 1882, Section 106"
+    "title": "Landlord Harassment: Know When to Seek Legal Help",
+    "description": "If a landlord repeatedly disturbs, intimidates, or creates an unbearable living situation for a tenant, it constitutes harassment. This can include frequent unannounced visits, verbal abuse, or cutting services. Tenants have legal recourse against such behavior, often through local rent authorities or courts.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-tenant-can-only-be-evicted-by-due-process-of-law-landlord-cannot-take-the-law-into-his-hands-236528",
+    "ipc_section": "BNS s. 147"
   },
   {
-    "title": "Rent Control Acts: State-Specific Protections for Tenants",
-    "description": "Many Indian states have Rent Control Acts designed to protect tenants from exploitation, control rent increases, and regulate eviction processes. These acts often cap rent, specify eviction grounds, and provide a forum for dispute resolution. Tenants should be aware of the specific act applicable in their state to understand their full range of rights and responsibilities.",
-    "url": "https://housing.com/news/rent-control-act-in-india/",
-    "ipc_section": "Specific State Rent Control Acts (e.g., Delhi Rent Control Act, 1995)"
+    "title": "Rent Control Acts: State Laws Protecting Tenants and Landlords",
+    "description": "Many Indian states have Rent Control Acts designed to protect both tenants and landlords by regulating rents, evictions, and other tenancy matters. These acts aim to prevent exploitation and ensure fair housing practices. Awareness of your state's specific act is vital for both parties.",
+    "url": "https://www.housing.com/news/rent-control-act-in-india/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Dispute Resolution: Legal Avenues for Landlord-Tenant Conflicts",
-    "description": "When disputes arise between landlords and tenants, various legal avenues are available, including mediation, arbitration, or approaching Rent Authorities/Courts. The Model Tenancy Act, for instance, proposes a three-tier dispute resolution mechanism. Understanding these processes helps parties resolve conflicts efficiently and legally, avoiding illegal actions and ensuring justice.",
-    "url": "https://www.moneycontrol.com/news/business/real-estate/model-tenancy-act-everything-you-need-to-know-about-the-new-law-10777591.html",
-    "ipc_section": "Model Tenancy Act, 2021, Sections 30-32"
+    "title": "Model Tenancy Act 2021: A Game Changer for Rental Housing",
+    "description": "The Model Tenancy Act (MTA) 2021 aims to streamline rental laws across India, promoting formal rental markets and balancing landlord-tenant rights. It sets clear rules for agreements, deposits, evictions, and dispute resolution, encouraging states to adopt its framework for a transparent system.",
+    "url": "https://www.thehindubusinessline.com/news/real-estate/model-tenancy-act-all-you-need-to-know/article34833299.ece",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Non-Discriminatory Renting: Your Right Against Bias",
-    "description": "While not explicitly covered in all tenancy laws, the spirit of Indian law discourages discrimination in renting based on religion, caste, gender, or other protected characteristics. Though enforcement can be challenging, tenants can report discriminatory practices. The Model Tenancy Act aims to promote equitable housing, encouraging fair treatment for all prospective renters.",
-    "url": "https://timesofindia.indiatimes.com/blogs/legal-perspective/tenancy-laws-an-overview-of-the-rights-and-duties-of-landlord-and-tenant-in-india/",
-    "ipc_section": "Constitution of India, Article 15 (General Non-Discrimination)"
+    "title": "Death of Landlord: What Happens to Your Tenancy?",
+    "description": "The death of a landlord does not automatically terminate a tenancy. The tenancy usually continues with the legal heirs of the deceased landlord. Tenants should ensure rent is paid to the rightful heirs and a new agreement is established to formalize the arrangement and avoid future disputes.",
+    "url": "https://www.timesofindia.indiatimes.com/readersblog/legal-notes/what-happens-to-the-property-when-the-landlord-dies-19106/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Tenant's Right to Receive Rent Receipts: Proof of Payment",
-    "description": "Tenants have a fundamental right to receive proper rent receipts from their landlords for every payment made. These receipts serve as crucial proof of payment, protecting tenants from false claims of non-payment. Insisting on receipts is vital for maintaining clear financial records and avoiding potential disputes regarding rent arrears or payment history.",
-    "url": "https://www.livemint.com/money/personal-finance/know-your-rights-and-duties-as-a-tenant-in-india-11631433066440.html",
-    "ipc_section": "General Principles of Contract Law/Evidence Act, 1872"
+    "title": "Renovation Rights: Can Your Landlord Force You Out for Repairs?",
+    "description": "Landlords generally cannot force a tenant to vacate for renovations unless specified in the agreement or if the property becomes uninhabitable. Major structural repairs might require temporary relocation or agreement termination, but tenants usually have rights to notice and compensation if inconvenienced.",
+    "url": "https://www.livelaw.in/news-updates/cannot-evict-tenant-for-minor-repairs-madras-hc-226848",
+    "ipc_section": "BNS s. 147"
   },
   {
-    "title": "Property Damage: Tenant's Liability vs. Normal Wear and Tear",
-    "description": "Tenants are generally liable for damages to the property caused by their negligence or misuse, beyond normal wear and tear. However, landlords cannot charge for normal depreciation. The lease agreement should define what constitutes damage and how it's assessed. This distinction is vital for fair deductions from the security deposit upon vacating.",
-    "url": "https://www.livelaw.in/know-the-law/landlord-tenant-rights-174825",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(m)"
+    "title": "Delay in Rent Payment: Consequences and Solutions",
+    "description": "Delaying rent payments can lead to penalties specified in the agreement, including late fees or even eviction proceedings. Tenants facing financial difficulties should communicate with their landlord to seek a temporary arrangement. Consistent delays can breach the tenancy contract.",
+    "url": "https://www.housing.com/news/what-happens-if-a-tenant-does-not-pay-rent/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Right to Information: Access to Lease Details and Rules",
-    "description": "Tenants have a right to full transparency regarding their lease agreement and any associated property rules. Before signing, all terms, conditions, and charges must be clearly explained. Post-signing, tenants are entitled to a copy of the registered agreement. This ensures informed consent and prevents landlords from imposing hidden clauses or unfair demands later.",
-    "url": "https://www.housing.com/news/10-things-renting-out-property-india/",
-    "ipc_section": "Indian Contract Act, 1872, Section 13 (Consent)"
+    "title": "Tenant Verification: Why It's Crucial for Safety",
+    "description": "Police verification of tenants is a legal requirement in many cities to ensure safety and prevent criminal activities. Landlords must submit tenant details to local police stations. Tenants should cooperate, as this process helps maintain a secure living environment for everyone.",
+    "url": "https://www.ndtv.com/delhi-news/delhi-police-makes-tenant-verification-compulsory-2401878",
+    "ipc_section": "BNS s. 147"
   },
   {
-    "title": "Rent Arrears: Landlord's Right to Claim Unpaid Rent",
-    "description": "Landlords have a legal right to claim unpaid rent from tenants. If a tenant defaults on rent payments, the landlord can issue a notice and, if non-payment persists, initiate legal proceedings for recovery or eviction. This right protects landlords' financial interests, ensuring they receive due compensation for the use of their property.",
-    "url": "https://www.livelaw.in/landlord-tenant/tenant-not-paying-rent-valid-ground-for-eviction-217820",
-    "ipc_section": "Transfer of Property Act, 1882, Section 111(e)"
+    "title": "Stamp Duty and Registration Fees: Rental Agreement Essentials",
+    "description": "Rental agreements for periods over 11 months must be registered and subject to stamp duty as per state laws. This legalizes the document and makes it admissible in court. Unregistered agreements, though valid, offer limited legal recourse in serious disputes, stressing registration's importance.",
+    "url": "https://www.housing.com/news/rent-agreement-and-registration-of-rent-agreement/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Illegal Withholding of Deposit: A Case for Legal Action",
-    "description": "If a landlord unjustly withholds the security deposit without proper justification or accounting for deductions, the tenant has the right to take legal action. This could involve filing a complaint with the Rent Authority or consumer forum. Such actions are crucial to protect tenants from unfair practices and ensure landlords comply with refund obligations.",
-    "url": "https://timesofindia.indiatimes.com/readersblog/readers-blogs/landlord-tenant-disputes-and-legal-rights-23652/",
-    "ipc_section": "Consumer Protection Act, 2019, Section 2(7) (Service Deficiency)"
+    "title": "Tenant's Right to Receive Rent Receipt: Demand Your Proof!",
+    "description": "Tenants have a legal right to receive a proper rent receipt from their landlord for every payment made. This serves as crucial proof of payment, especially important for HRA claims in income tax and in case of disputes. Always insist on a signed receipt.",
+    "url": "https://www.99acres.com/articles/what-is-rent-receipt-and-how-to-generate-it.html",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Possession After Lease End: Tenant's Obligation to Vacate",
-    "description": "Upon the expiry or termination of a lease agreement, tenants are legally obligated to vacate the property and hand over vacant possession to the landlord. Overstaying without consent makes the tenant an 'unauthorized occupant' or 'holdover tenant', allowing the landlord to initiate eviction proceedings. Adherence to this ensures smooth property transitions.",
-    "url": "https://www.livelaw.in/landlord-tenant/tenant-not-vacating-after-expiry-of-lease-217820",
-    "ipc_section": "Transfer of Property Act, 1882, Section 116"
+    "title": "Fixed-Term Tenancy: Understanding Your Agreement Duration",
+    "description": "Fixed-term tenancies have a specific end date, after which the agreement can be renewed or terminated. Landlords generally cannot evict tenants before this period expires without a valid reason (e.g., non-payment of rent) as per the agreement and law. Tenants must also adhere to the term.",
+    "url": "https://www.timesofindia.indiatimes.com/blogs/legal-ledger/model-tenancy-act-2021-how-it-could-impact-the-rental-market/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Landlord's Right to Inspect Property with Notice",
-    "description": "Landlords have a right to inspect their property periodically to ensure it's being maintained properly and to check for any damages. However, this right is conditional on providing reasonable prior notice to the tenant, typically 24 hours. This balances the landlord's interest in property upkeep with the tenant's right to privacy and peaceful enjoyment.",
-    "url": "https://housing.com/news/10-things-renting-out-property-india/",
-    "ipc_section": "Model Tenancy Act, 2021, Section 19(2)"
+    "title": "Tenant's Right to Quiet Enjoyment: Protect Your Peace",
+    "description": "Tenants have a fundamental right to quiet enjoyment of their rented property, meaning they should not be subjected to undue disturbance from the landlord or others. This includes preventing excessive noise, frequent visits, or any acts that disrupt the peaceful living environment.",
+    "url": "https://www.livelaw.in/landlord-tenant-disputes/landlord-right-to-enter-tenants-premises-204104",
+    "ipc_section": "BNS s. 147"
   },
   {
-    "title": "Stamp Duty and Registration: Ensuring Your Lease is Legally Sound",
-    "description": "For leases exceeding 11 months, registering the agreement and paying stamp duty is legally mandatory in India. This makes the agreement legally enforceable and admissible as evidence in court. Failing to register can render the agreement invalid, weakening the legal standing of both landlord and tenant in case of disputes, making it a critical step.",
-    "url": "https://www.moneycontrol.com/news/business/real-estate/how-to-register-a-rental-agreement-online-in-india-10332241.html",
-    "ipc_section": "Registration Act, 1908, Section 17"
+    "title": "Death of Tenant: Legal Heirs and Tenancy Continuation",
+    "description": "If a tenant dies, the tenancy usually passes on to their legal heirs or dependents residing with them, as per the rent agreement and local laws. Landlords cannot automatically evict the family. Proper communication and legal procedures are necessary to regularize the tenancy.",
+    "url": "https://www.timesofindia.indiatimes.com/readersblog/legal-notes/what-happens-to-the-property-when-the-landlord-dies-19106/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Force Majeure Clause: What Happens During Unforeseen Events?",
-    "description": "A force majeure clause in a lease agreement specifies what happens in unforeseen circumstances like natural disasters, pandemics, or government mandates that render the property uninhabitable or prevent fulfilling obligations. It dictates relief measures like rent waivers or temporary suspension of the agreement, protecting both parties from uncontrollable events.",
-    "url": "https://www.livemint.com/news/india/force-majeure-clause-in-lease-agreement-impact-of-covid-19-11586520556209.html",
-    "ipc_section": "Indian Contract Act, 1872, Section 56 (Frustration of Contract)"
+    "title": "Structural Defects: Landlord's Duty to Repair Major Issues",
+    "description": "Landlords are generally responsible for major structural repairs and ensuring the property is safe and habitable. Tenants should promptly inform the landlord in writing about any significant defects. If the landlord fails to act, tenants might have legal recourse or the right to deduct costs.",
+    "url": "https://www.housing.com/news/rights-and-duties-of-landlord-and-tenant-in-india/",
+    "ipc_section": "BNS s. 343"
   },
   {
-    "title": "Eviction for Bona Fide Need: Landlord's Right to Reclaim Property",
-    "description": "Landlords have a legal right to seek eviction of a tenant if they require the property for their own 'bona fide' (genuine) use, such as for personal residence, business, or for a family member. This is a common ground for eviction under rent control acts, but the landlord must prove the genuine need to the court.",
-    "url": "https://www.livelaw.in/news-updates/landlord-can-seek-eviction-if-he-requires-the-premises-for-his-bona-fide-need-sc-211475",
-    "ipc_section": "State Rent Control Acts (e.g., Delhi Rent Control Act, Section 14(1)(e))"
+    "title": "Pet Clauses in Rental Agreements: Know Before You Lease",
+    "description": "Rental agreements often include clauses regarding pets. Landlords have the right to prohibit pets or set specific conditions. Tenants must clarify pet policies upfront to avoid disputes and potential eviction. Violating a 'no-pet' clause can lead to agreement termination.",
+    "url": "https://www.indiafilings.com/learn/pet-laws-india/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Tenant's Right to Attach Fixtures and Remove Them",
-    "description": "As per property law, a tenant has the right to install fixtures (e.g., fans, air conditioners) for their convenience during the tenancy, provided they do not cause permanent damage to the property. They typically have the right to remove these fixtures when vacating, restoring the property to its original condition, unless the agreement states otherwise.",
-    "url": "https://www.proptiger.com/guide/post/know-your-rights-and-duties-as-a-tenant-in-india",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(H)"
+    "title": "Early Termination of Lease: Understanding Penalties",
+    "description": "Terminating a lease early can incur penalties, as specified in the rental agreement. This might include forfeiture of the security deposit or paying rent for the notice period. Tenants should review their agreement carefully before deciding to break a lease prematurely.",
+    "url": "https://www.99acres.com/articles/breaking-a-lease-what-you-need-to-know.html",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Illegal Lock-in Period: Tenant Protections Against Unfair Clauses",
-    "description": "While lock-in periods are common in lease agreements, excessively long or unfair lock-in clauses that impose huge penalties for early termination can sometimes be challenged. Tenants should carefully review these clauses. The Model Tenancy Act suggests more balanced approaches, protecting tenants from punitive financial burdens when needing to relocate.",
-    "url": "https://www.housing.com/news/10-things-renting-out-property-india/",
-    "ipc_section": "Indian Contract Act, 1872, Section 23 (Unlawful Agreements)"
+    "title": "Inventory Checklist: Your Guide to Deposit Protection",
+    "description": "Creating a detailed inventory checklist, with photos or videos, at the beginning and end of tenancy is crucial. It documents the condition of the property and its contents, helping to prevent disputes over damages and ensuring fair deductions from the security deposit.",
+    "url": "https://www.housing.com/news/rent-agreement-and-registration-of-rent-agreement/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Conversion of Residential to Commercial Property: Landlord's Duty",
-    "description": "If a rented residential property is converted for commercial use by the tenant without the landlord's consent, it can be a ground for eviction. Conversely, a landlord cannot unilaterally convert a residential property to commercial use, especially if it affects the existing tenancy. Such changes require mutual agreement and adherence to local zoning laws.",
-    "url": "https://www.india.com/business/landlord-tenant-rights-everything-you-must-know-5750868/",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(o)"
+    "title": "Tenant's Right to Modify Property: Seek Landlord's Consent",
+    "description": "Tenants generally cannot make structural changes or significant modifications to the rented property without the landlord's written consent. Unauthorized alterations can lead to breach of agreement, requiring restoration or deductions from the security deposit.",
+    "url": "https://www.indiainfoline.com/knowledge-centre/property/tenant-and-landlord-rights-and-responsibilities",
+    "ipc_section": "BNS s. 343"
   },
   {
-    "title": "Right to Re-Possess Property: Landlord's Legal Recourse for Eviction",
-    "description": "Landlords have a legal right to reclaim possession of their property under specific circumstances, such as non-payment of rent, expiry of lease, misuse of property, or bona fide personal need. They must follow strict legal procedures, including serving proper notices and obtaining a court order, to ensure a lawful and enforceable eviction.",
-    "url": "https://www.livelaw.in/landlord-tenant/tenant-not-vacating-after-expiry-of-lease-217820",
-    "ipc_section": "Transfer of Property Act, 1882, Section 111"
+    "title": "Police Complaint Against Landlord: When to Act",
+    "description": "If a landlord engages in criminal activities like harassment, extortion, or forceful entry, tenants can file a police complaint. While most rental disputes are civil, criminal acts during tenancy warrant immediate police intervention. Documenting incidents is key.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-tenant-can-only-be-evicted-by-due-process-of-law-landlord-cannot-take-the-law-into-his-hands-236528",
+    "ipc_section": "BNS s. 147"
   },
   {
-    "title": "Tenant's Right to Quiet Enjoyment: Beyond Peaceful Possession",
-    "description": "The right to quiet enjoyment goes beyond just physical possession; it encompasses the right to use the property without substantial interference from the landlord or anyone claiming under them. This includes protection from excessive noise, nuisance, or repeated, unwarranted intrusions. It's a key implied covenant in most tenancy agreements, ensuring a habitable living space.",
-    "url": "https://www.livelaw.in/know-the-law/landlord-tenant-rights-174825",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(b)"
+    "title": "Eviction Notice Validity: What Makes It Legal?",
+    "description": "An eviction notice must be legally valid, specifying the reason for eviction and allowing adequate time for the tenant to respond or vacate, as per the agreement and local laws. Invalid notices can be challenged in court, protecting tenants from hasty evictions.",
+    "url": "https://www.housing.com/news/how-to-write-a-legal-notice-for-eviction-in-india/",
+    "ipc_section": "BNS s. 302"
   },
   {
-    "title": "Rent Authority: A New Avenue for Dispute Resolution",
-    "description": "The Model Tenancy Act proposes establishing a 'Rent Authority' to resolve landlord-tenant disputes quickly and efficiently, aiming to reduce reliance on civil courts. This body would handle issues like rent increases, security deposit refunds, and eviction matters, offering a specialized and faster mechanism for justice, benefitting both parties in a tenancy conflict.",
-    "url": "https://www.moneycontrol.com/news/business/real-estate/model-tenancy-act-everything-you-need-to-know-about-the-new-law-10777591.html",
-    "ipc_section": "Model Tenancy Act, 2021, Sections 30-32"
+    "title": "Tenant's Grievance Redressal: Where to Complain?",
+    "description": "Tenants facing issues like harassment, illegal eviction attempts, or non-compliance by landlords can approach Rent Authorities established under the Model Tenancy Act or specific state rent control acts. Civil courts are also an option for dispute resolution.",
+    "url": "https://www.moneycontrol.com/news/india/real-estate/model-tenancy-act-will-it-end-landlord-tenant-disputes-7164921.html",
+    "ipc_section": "BNS s. 147"
   },
   {
-    "title": "Abandonment of Property: Landlord's Rights and Tenant's Liabilities",
-    "description": "If a tenant abandons the property without proper notice and ceases to pay rent, the landlord has rights to reclaim possession and recover dues. However, landlords must follow legal procedures before assuming abandonment, avoiding premature entry. Tenants remain liable for rent until the lease termination or re-letting, emphasizing the need for formal notice.",
-    "url": "https://www.housing.com/news/what-happens-if-a-tenant-leaves-a-property-without-notice-or-paying-rent/",
-    "ipc_section": "Transfer of Property Act, 1882, Section 111(d)"
+    "title": "Property Tax Payment: Who is Responsible?",
+    "description": "Property taxes are generally the landlord's responsibility, as they are the owner of the property. Tenants are not liable for property taxes unless explicitly stated and agreed upon in the rent agreement, which is rare. Clarify this to avoid confusion.",
+    "url": "https://www.housing.com/news/rights-and-duties-of-landlord-and-tenant-in-india/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Tenant's Obligation to Pay Rent: A Fundamental Duty",
-    "description": "The primary obligation of a tenant is to pay rent regularly and on time, as stipulated in the lease agreement. Failure to do so is a direct breach of contract and a common ground for eviction proceedings. This fundamental duty underpins the entire landlord-tenant relationship, ensuring the landlord receives consideration for the property's use.",
-    "url": "https://www.proptiger.com/guide/post/know-your-rights-and-duties-as-a-tenant-in-india",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(l)"
+    "title": "Utility Bills: Tenant's Duty to Pay",
+    "description": "Tenants are typically responsible for paying utility bills such as electricity, water, and gas, often based on meter readings. The rental agreement should clearly outline these responsibilities. Non-payment can lead to service disconnection and disputes with the landlord.",
+    "url": "https://www.indiainfoline.com/knowledge-centre/property/tenant-and-landlord-rights-and-responsibilities",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Misuse of Property: Landlord's Right to Evict",
-    "description": "Landlords have the right to evict tenants if they misuse the rented property for purposes other than those specified in the lease, or engage in illegal activities. This includes using a residential property for commercial operations without permission or causing nuisance. Such actions breach tenancy terms and threaten the property's integrity.",
-    "url": "https://www.livelaw.in/landlord-tenant/landlord-tenant-rights-eviction-grounds-217820",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(o)"
+    "title": "Access to Terrace/Common Areas: Tenant's Shared Rights",
+    "description": "Unless explicitly restricted in the rental agreement, tenants generally have the right to access common areas like the terrace, parking, or garden. Landlords cannot arbitrarily deny access to these shared facilities, provided they are used respectfully and as per rules.",
+    "url": "https://www.99acres.com/articles/landlord-and-tenant-rights-and-responsibilities.html",
+    "ipc_section": "BNS s. 441"
   },
   {
-    "title": "Right to Safe and Habitable Premises: Implied Warranty",
-    "description": "While not always explicitly stated, there's an implied warranty that the rented premises are safe and habitable. Landlords are generally responsible for ensuring basic structural soundness and essential utilities. If the property becomes uninhabitable due to landlord's negligence, tenants may have rights to withhold rent or terminate the lease, subject to legal protocols.",
-    "url": "https://www.india.com/business/landlord-tenant-rights-everything-you-must-know-5750868/",
-    "ipc_section": "Indian Contract Act, 1872 (Implied Conditions)"
+    "title": "Dispute Resolution Mechanisms: Beyond Court Battles",
+    "description": "The Model Tenancy Act proposes Rent Authorities and Rent Courts for speedy dispute resolution, offering alternatives to lengthy court battles. Landlords and tenants can approach these bodies for matters concerning rent, eviction, and property maintenance, streamlining justice.",
+    "url": "https://www.thehindubusinessline.com/news/real-estate/model-tenancy-act-all-you-need-to-know/article34833299.ece",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Notice Period for Vacating: Clear Rules for Both Sides",
-    "description": "Both landlords and tenants are typically required to provide a specific notice period before terminating a tenancy, as defined in the lease agreement or state laws. This period, usually one or two months, allows adequate time for the landlord to find new tenants or for the tenant to find a new home, ensuring smooth transitions and minimizing inconvenience.",
-    "url": "https://housing.com/news/10-things-renting-out-property-india/",
-    "ipc_section": "Transfer of Property Act, 1882, Section 106"
+    "title": "Lease Renewal: Your Right to Extend Tenancy",
+    "description": "While tenants don't have an automatic right to lease renewal, many agreements offer a renewal clause. Both parties can negotiate new terms. If no renewal clause exists, a new agreement must be drawn. Landlords cannot arbitrarily deny renewal if the tenant is compliant.",
+    "url": "https://www.housing.com/news/rent-agreement-and-registration-of-rent-agreement/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Tenant's Right to Structural Alterations (with consent)",
-    "description": "Tenants generally cannot make structural alterations to the rented property without the landlord's explicit written consent. Such changes can impact the property's value and integrity. However, if consent is obtained, tenants might be allowed to make modifications, often with the understanding that they will restore the property upon vacating, or as per agreement.",
-    "url": "https://www.proptiger.com/guide/post/know-your-rights-and-duties-as-a-tenant-in-india",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(p)"
+    "title": "Rent Agreement as Proof of Address: Your Legal Identity",
+    "description": "A registered rent agreement serves as a valid proof of address for various official purposes, including Aadhaar updates, passport applications, and banking services. It legally establishes your residency at the rented property, making it an important document for tenants.",
+    "url": "https://uidai.gov.in/en/update-your-aadhaar/update-aadhaar-data/update-address-in-aadhaar.html",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Criminal Intimidation by Landlord: A Serious Offense",
-    "description": "If a landlord resorts to threats, intimidation, or harassment to coerce a tenant into vacating or paying undue amounts, it can amount to criminal intimidation. Tenants have the right to file a police complaint. Such acts are serious offenses under criminal law, protecting tenants from coercion and ensuring their physical and mental safety.",
-    "url": "https://www.livelaw.in/news-updates/madras-high-court-forcible-eviction-illegal-possession-of-property-criminal-trespass-punishable-offence-235887",
-    "ipc_section": "Bharatiya Nyaya Sanhita, 2023, Section 351 (Criminal Intimidation)"
+    "title": "Tenant Union Rights: Collective Voice for Fair Housing",
+    "description": "While less formalized in India compared to some Western countries, tenants can form groups to collectively address common grievances with landlords or advocate for better housing policies. A unified voice often holds more sway in negotiating fair terms and conditions.",
+    "url": "https://www.thenewsminute.com/kerala/tenant-rights-what-indian-laws-say-and-what-you-need-know-about-rental-agreements-171549",
+    "ipc_section": "BNS s. 147"
   },
   {
-    "title": "Cheating by Landlord/Tenant: Legal Consequences",
-    "description": "If either a landlord or tenant engages in deceptive practices, such as misrepresenting facts about the property or payment, leading to financial loss, it could be construed as cheating. This includes providing false documents or promises. Such acts are serious criminal offenses with severe penalties, emphasizing the importance of honesty and transparency in tenancy agreements.",
-    "url": "https://www.business-standard.com/india-news/rs-1-17-cr-cheating-case-on-landlord-tenant-arrested-by-gurugram-police-123012100806_1.html",
-    "ipc_section": "Bharatiya Nyaya Sanhita, 2023, Section 318 (Cheating)"
+    "title": "Landlord's Right to Inspect: With Due Notice Only",
+    "description": "Landlords have a right to inspect their property to ensure it's well-maintained, but they must provide reasonable prior notice to the tenant, usually 24 hours. Inspections cannot be intrusive or frequent, respecting the tenant's privacy and right to quiet enjoyment.",
+    "url": "https://www.livelaw.in/landlord-tenant-disputes/landlord-right-to-enter-tenants-premises-204104",
+    "ipc_section": "BNS s. 301"
   },
   {
-    "title": "Tenant's Right to Pay Rent to Court in Disputes",
-    "description": "In cases of serious disputes where a landlord refuses to accept rent or the tenant is unsure whom to pay (e.g., property dispute), tenants might have the legal option to deposit the rent in a court or with a designated Rent Authority. This ensures the tenant isn't penalized for non-payment while the dispute is resolved.",
-    "url": "https://www.livelaw.in/know-the-law/landlord-tenant-rights-174825",
-    "ipc_section": "State Rent Control Acts (e.g., Delhi Rent Control Act, Section 27)"
+    "title": "Forced Eviction of Family Members: Court Intervention",
+    "description": "Family members of a tenant (e.g., spouse, children) cannot be forcibly evicted even if their name isn't on the rental agreement, especially if they are dependent. Courts often protect the right to residence, requiring proper legal process for eviction of all occupants.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-tenant-can-only-be-evicted-by-due-process-of-law-landlord-cannot-take-the-law-into-his-hands-236528",
+    "ipc_section": "BNS s. 302"
   },
   {
-    "title": "Transfer of Ownership: What Happens to Your Tenancy?",
-    "description": "If the rented property is sold or its ownership changes during your tenancy, your lease agreement generally remains valid, and the new owner steps into the shoes of the old landlord. Your rights and obligations under the existing lease continue, ensuring your tenancy isn't arbitrarily disturbed by a change in ownership.",
-    "url": "https://www.moneycontrol.com/news/real-estate/what-happens-to-your-rental-agreement-if-your-landlord-sells-the-house-7300481.html",
-    "ipc_section": "Transfer of Property Act, 1882, Section 109"
+    "title": "Rent Agreement Notarization vs. Registration: What's Best?",
+    "description": "Notarization of a rent agreement provides some legal standing but doesn't offer the same enforceability as registration. For agreements over 11 months, registration is mandatory and provides robust legal proof, making it fully admissible in court for stronger protection.",
+    "url": "https://www.housing.com/news/rent-agreement-and-registration-of-rent-agreement/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Mischief or Vandalism by Tenant: Landlord's Recourse",
-    "description": "If a tenant intentionally causes damage to the rented property (mischief or vandalism), the landlord has legal recourse. This can include claiming compensation for damages and potentially initiating criminal proceedings alongside eviction. This right protects landlords from malicious acts that diminish the value or usability of their property.",
-    "url": "https://www.livelaw.in/top-stories/forcible-eviction-illegal-possession-of-property-criminal-trespass-punishable-offence-madras-high-court-235887",
-    "ipc_section": "Bharatiya Nyaya Sanhita, 2023, Section 330 (Mischief)"
+    "title": "Tenant's Responsibility for Minor Repairs: Keep It Tidy",
+    "description": "Tenants are generally responsible for minor wear and tear and day-to-day maintenance of the property, such as changing lightbulbs, cleaning, or minor fixes. The rental agreement clarifies these duties to prevent disputes over maintenance costs.",
+    "url": "https://www.indiainfoline.com/knowledge-centre/property/tenant-and-landlord-rights-and-responsibilities",
+    "ipc_section": "BNS s. 343"
   },
   {
-    "title": "Death of Landlord/Tenant: Impact on Lease Agreement",
-    "description": "Generally, a lease agreement does not automatically terminate upon the death of either the landlord or the tenant. The rights and obligations typically pass to their legal heirs or representatives for the remainder of the lease term. The heirs of the deceased party are bound by the terms, ensuring continuity of the tenancy.",
-    "url": "https://www.proptiger.com/guide/post/what-happens-to-a-rental-agreement-after-the-death-of-the-landlord",
-    "ipc_section": "Transfer of Property Act, 1882, Section 109"
+    "title": "Rent Freeze During Calamity: Special Circumstances",
+    "description": "In specific situations like natural calamities or pandemics, governments may impose temporary rent freezes or eviction moratoriums to protect tenants. Such measures are extraordinary and aim to provide relief during crises, temporarily overriding standard clauses.",
+    "url": "https://www.business-standard.com/article/pti-stories/can-t-forcibly-evict-tenant-during-lockdown-delhi-hc-120042401662_1.html",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Tenant's Right to Withhold Rent for Uninhabitable Conditions",
-    "description": "In some jurisdictions, tenants may have a limited right to withhold rent if the property becomes truly uninhabitable due to the landlord's failure to perform essential repairs. However, this is a risky step and usually requires formal notice, legal advice, and sometimes court permission, as improper withholding can lead to eviction.",
-    "url": "https://www.livelaw.in/landlord-tenant/tenant-rights-landlord-duties-217820",
-    "ipc_section": "Implied warranty of habitability (Common Law Principle)"
+    "title": "Commercial vs. Residential Tenancy: Different Rules Apply",
+    "description": "Laws governing commercial tenancies differ significantly from residential ones. Commercial leases are often more complex, with fewer tenant protections and longer notice periods. Understanding the specific legal framework for each type is crucial for both parties.",
+    "url": "https://www.indiafilings.com/learn/commercial-lease-agreement/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Rent Agreement Renewal: Tenant's Preference or New Terms?",
-    "description": "Upon expiry, a lease can be renewed, often with updated terms. While a tenant may express a preference for renewal, the landlord is generally not obligated to renew on the old terms. Both parties should negotiate and sign a fresh agreement. The Model Tenancy Act encourages transparency in renewals, balancing tenant security with landlord's flexibility.",
-    "url": "https://housing.com/news/10-things-renting-out-property-india/",
-    "ipc_section": "Indian Contract Act, 1872 (Fresh Agreement)"
+    "title": "Arbitration Clause in Rent Agreements: Streamlining Disputes",
+    "description": "Some rent agreements include an arbitration clause, stipulating that disputes will be resolved through arbitration rather than court. This can offer a quicker, less formal, and often cost-effective method of resolution, provided both parties agree to it.",
+    "url": "https://www.livelaw.in/news-updates/arbitration-clause-in-rent-agreement-madras-high-court-235123",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Tenant's Duty to Inform Landlord of Damage",
-    "description": "Tenants have a duty to promptly inform the landlord of any significant damage to the property that requires repairs, especially structural issues or essential utility malfunctions. This allows the landlord to address problems swiftly, preventing further damage and ensuring the property remains in good condition, as per the lease terms.",
-    "url": "https://www.proptiger.com/guide/post/know-your-rights-and-duties-as-a-tenant-in-india",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(k)"
+    "title": "Tenant's Right to Use Common Facilities: Gym, Pool Access",
+    "description": "If common facilities like a gym, swimming pool, or community hall are part of the rented property's amenities, tenants generally have the right to use them. Any restrictions must be clearly stated in the agreement, and arbitrary denial of access is usually impermissible.",
+    "url": "https://www.99acres.com/articles/landlord-and-tenant-rights-and-responsibilities.html",
+    "ipc_section": "BNS s. 441"
   },
   {
-    "title": "Unregistered Lease Agreement: Its Validity and Limitations",
-    "description": "An unregistered lease agreement for a period exceeding 11 months, while not admissible as evidence of the tenancy's terms in court, can still be used to prove the fact of tenancy. It may be treated as a month-to-month tenancy. Registering is always advisable for full legal enforceability and protection of rights.",
-    "url": "https://www.moneycontrol.com/news/business/real-estate/unregistered-rental-agreement-is-it-valid-and-legally-binding-10492861.html",
-    "ipc_section": "Registration Act, 1908, Section 49"
+    "title": "Non-Compete Clauses: Can Landlords Restrict Your Business?",
+    "description": "In commercial rentals, non-compete clauses might restrict tenants from operating similar businesses within a certain radius. While often valid, these clauses must be reasonable. Tenants should scrutinize such terms carefully before signing to avoid business limitations.",
+    "url": "https://www.indiafilings.com/learn/commercial-lease-agreement/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Landlord's Right to Evict for Illegal Activity on Property",
-    "description": "Landlords have a strong legal right to evict tenants who use the rented premises for illegal or unlawful activities. This protects the property from forfeiture and the landlord from legal liabilities. Such activities constitute a serious breach of tenancy and public order, leading to immediate grounds for termination and eviction proceedings.",
-    "url": "https://www.livelaw.in/landlord-tenant/landlord-tenant-rights-eviction-grounds-217820",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(o)"
+    "title": "Rent Default and Eviction: Understanding the Process",
+    "description": "Non-payment of rent is a common ground for eviction. Landlords must issue a legal notice, typically giving the tenant a grace period to pay. If rent remains unpaid, the landlord can initiate eviction proceedings through the Rent Authority or court, following due process.",
+    "url": "https://www.housing.com/news/how-to-send-an-eviction-notice-to-a-tenant-in-india/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Payment of Property Taxes: Landlord's Responsibility",
-    "description": "Unless otherwise specified in a clear and registered lease agreement, the responsibility for paying property taxes typically rests with the landlord as the property owner. Tenants are usually only responsible for rent and utility charges. This distinction is crucial to avoid disputes over municipal liabilities and property ownership costs.",
-    "url": "https://www.proptiger.com/guide/post/know-your-rights-and-duties-as-a-landlord-in-india",
-    "ipc_section": "Municipal Laws / General Property Ownership Principles"
+    "title": "Landlord's Lien on Tenant's Property: Limited Rights",
+    "description": "Landlords generally do not have a right to seize a tenant's personal property for unpaid rent. Doing so can constitute a criminal act. While some state laws might have archaic provisions, modern interpretation usually requires legal avenues to recover dues, not property seizure.",
+    "url": "https://www.livelaw.in/news-updates/landlord-right-to-attach-tenant-property-202283",
+    "ipc_section": "BNS s. 165"
   },
   {
-    "title": "Tenant's Right to Get Property Inspected Before Moving In",
-    "description": "Tenants have a right to thoroughly inspect the property before signing the lease and moving in, documenting any existing damages or issues. This 'move-in inspection' is crucial to prevent being unfairly charged for pre-existing problems when moving out. It creates a baseline for the property's condition, protecting the security deposit.",
-    "url": "https://www.livemint.com/money/personal-finance/know-your-rights-and-duties-as-a-tenant-in-india-11631433066440.html",
-    "ipc_section": "Indian Contract Act, 1872 (Due Diligence)"
+    "title": "Property Misrepresentation by Landlord: Tenant's Recourse",
+    "description": "If a landlord misrepresents the property's condition or amenities, leading the tenant to sign an agreement under false pretenses, the tenant may have legal recourse. This could involve seeking damages or even termination of the agreement, often covered under contract law.",
+    "url": "https://www.indiafilings.com/learn/tenancy-laws-india/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "No Harassment: Landlord Cannot Force Eviction with Nuisance",
-    "description": "Landlords cannot use harassment tactics like creating a nuisance, frequent unannounced visits, or verbal abuse to compel a tenant to vacate. Such actions infringe on the tenant's right to peaceful possession and can lead to legal complaints. Tenants have protection against such coercive methods, ensuring their right to undisturbed living.",
-    "url": "https://www.india.com/business/landlord-tenant-rights-everything-you-must-know-5750868/",
-    "ipc_section": "Bharatiya Nyaya Sanhita, 2023, Section 326 (Wrongful Restraint)"
+    "title": "Rent Agreement Alterations: Both Parties Must Consent",
+    "description": "Any alterations or amendments to a registered rent agreement require the written consent of both the landlord and the tenant. Unilateral changes by either party are not legally binding and can lead to disputes. Always ensure amendments are properly documented.",
+    "url": "https://www.99acres.com/articles/all-about-rent-agreement.html",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Tenant's Right to Seek Specific Performance from Landlord",
-    "description": "If a landlord fails to uphold their contractual obligations, such as carrying out agreed-upon major repairs or providing essential services despite repeated requests, a tenant may have the right to seek 'specific performance' from a court. This means compelling the landlord to fulfill their duties as per the lease agreement.",
-    "url": "https://www.livelaw.in/landlord-tenant/specific-relief-act-landlord-tenant-disputes-217820",
-    "ipc_section": "Specific Relief Act, 1963, Section 10"
+    "title": "Tenant's Right to Guest Accommodation: No Arbitrary Restrictions",
+    "description": "Landlords generally cannot arbitrarily restrict tenants from having guests or visitors. However, reasonable restrictions on duration or nature of stay might be included in the agreement to prevent illegal sub-letting or nuisance. Extreme restrictions can be challenged.",
+    "url": "https://www.livelaw.in/landlord-tenant-disputes/tenant-guest-accommodation-rights-204104",
+    "ipc_section": "BNS s. 147"
   },
   {
-    "title": "Landlord's Right to Compensation for Property Damage",
-    "description": "Landlords have a right to receive compensation from tenants for any damage caused to the property beyond normal wear and tear. This is typically deducted from the security deposit or claimed through legal means. This right ensures landlords are not left financially burdened by tenant-induced damage.",
-    "url": "https://timesofindia.indiatimes.com/readersblog/readers-blogs/landlord-tenant-disputes-and-legal-rights-23652/",
-    "ipc_section": "Indian Contract Act, 1872, Section 73 (Compensation for breach)"
+    "title": "Lease Assignment: Transferring Tenancy Rights",
+    "description": "A tenant can assign their lease to another person only with the landlord's explicit written consent. Lease assignment transfers all tenancy rights and responsibilities. Without permission, it's a breach of contract and the original tenant remains liable.",
+    "url": "https://www.housing.com/news/all-you-need-to-know-about-assignment-of-lease/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Tenant's Duty to Maintain Property Cleanliness",
-    "description": "Tenants are generally responsible for keeping the rented premises clean and sanitary, adhering to reasonable standards of hygiene. This duty ensures the property remains in good condition, preventing pests, structural issues due to neglect, and ensuring habitability. Failure to do so can sometimes lead to breach of lease terms.",
-    "url": "https://www.proptiger.com/guide/post/know-your-rights-and-duties-as-a-tenant-in-india",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(k)"
+    "title": "Landlord's Right to Sell Property: What Happens to Tenant?",
+    "description": "A landlord has the right to sell the rented property. However, the sale does not automatically terminate the tenancy. The new owner generally inherits the existing lease agreement, and the tenant's rights are protected until the agreement expires or is legally terminated.",
+    "url": "https://www.indiafilings.com/learn/tenant-rights-when-landlord-sells-property/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Lease Assignment: Transferring Tenancy to Another Person",
-    "description": "A tenant's right to assign their lease (transfer it to another person) is usually subject to the landlord's explicit written consent. Most lease agreements prohibit assignment without permission. If permitted, the original tenant often remains liable for the lease terms unless a novation agreement is signed, releasing them from obligations.",
-    "url": "https://www.99acres.com/articles/all-about-assignment-of-lease-in-india.html",
-    "ipc_section": "Transfer of Property Act, 1882, Section 108(B)(j)"
+    "title": "Illegal Structures by Landlord: Tenant's Right to Safety",
+    "description": "Tenants have a right to a safe and legally compliant living environment. If a landlord constructs illegal structures or makes unauthorized additions that compromise safety or legality, tenants can report it to municipal authorities or seek legal intervention.",
+    "url": "https://www.timesofindia.indiatimes.com/city/delhi/illegal-constructions-a-growing-menace/articleshow/81231648.cms",
+    "ipc_section": "BNS s. 343"
   },
   {
-    "title": "Fixed-Term Tenancy: Understanding Its Expiry and Renewal",
-    "description": "A fixed-term tenancy automatically terminates upon the expiry of the specified period, unless renewed by mutual agreement. Neither party needs to give notice to terminate the tenancy at the end of the fixed term. However, if a tenant continues to pay rent and the landlord accepts it, it may convert to a month-to-month tenancy.",
-    "url": "https://www.livelaw.in/landlord-tenant/tenancy-laws-india-tenant-rights-landlord-rights-217820",
-    "ipc_section": "Transfer of Property Act, 1882, Section 111(a)"
+    "title": "Rent Agreement Renewal vs. Extension: Key Differences",
+    "description": "Renewal implies drawing up a new agreement, potentially with revised terms. Extension means continuing the existing agreement for a longer period under the same terms. Clarifying this distinction avoids confusion and ensures legal continuity of the tenancy.",
+    "url": "https://www.99acres.com/articles/all-about-rent-agreement.html",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Landlord's Right to Timely Utility Payments from Tenant",
-    "description": "While landlords are responsible for structural maintenance, tenants are typically obligated to pay for utility consumption (electricity, water, gas, internet) directly or reimburse the landlord, as per the lease agreement. Failure to pay utility bills can be a breach of contract and lead to disconnections, impacting the property's services.",
-    "url": "https://www.proptiger.com/guide/post/know-your-rights-and-duties-as-a-landlord-in-india",
-    "ipc_section": "Indian Contract Act, 1872 (Terms of Agreement)"
+    "title": "Tenant's Right to Dispute Unfair Clauses: Don't Blindly Sign",
+    "description": "Tenants have the right to negotiate and dispute unfair clauses in a rent agreement before signing. Clauses that are excessively restrictive, violate legal rights, or are disproportionately punitive can be challenged. Seek legal advice if unsure about terms.",
+    "url": "https://www.indiainfoline.com/knowledge-centre/property/tenant-and-landlord-rights-and-responsibilities",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Eviction for Nuisance: Landlord's Right Against Disruptive Tenants",
-    "description": "Landlords have a right to evict tenants who persistently cause a nuisance or annoyance to co-tenants or neighbors, or whose actions diminish the peaceful enjoyment of other residents. Such behavior breaches community standards and can be a valid ground for eviction, provided proper notice and legal procedures are followed.",
-    "url": "https://www.livelaw.in/landlord-tenant/landlord-tenant-rights-eviction-grounds-217820",
-    "ipc_section": "State Rent Control Acts (e.g., Delhi Rent Control Act, Section 14(1)(c))"
+    "title": "Verbal Rent Agreements: Legal But Risky",
+    "description": "Verbal rent agreements are legally valid for periods less than a year but are inherently risky due to lack of proof. Disputes become difficult to resolve without written terms. Always prefer a written, registered agreement for clarity and protection.",
+    "url": "https://www.housing.com/news/rent-agreement-and-registration-of-rent-agreement/",
+    "ipc_section": "BNS s. 318"
   },
   {
-    "title": "Tenant's Right to Receive No-Objection Certificate (NOC)",
-    "description": "Upon successful completion of the tenancy and clearance of all dues, a tenant may request a No-Objection Certificate (NOC) from the landlord. This document confirms that the tenant has fulfilled their obligations and left the property in good order, which can be useful for future rentals or official purposes.",
-    "url": "https://housing.com/news/all-about-no-objection-certificate-noc/",
-    "ipc_section": "General Commercial Practice / Good Faith Principle"
+    "title": "Tenant's Right to Water Quality: Safe Drinking Water",
+    "description": "Landlords are responsible for providing access to potable water. If the water quality becomes unsafe due to the landlord's negligence or property issues, tenants have the right to demand rectification and may seek remedies for health hazards.",
+    "url": "https://www.livelaw.in/news-updates/court-to-landlord-cutting-power-supply-to-tenant-is-illegal-202283",
+    "ipc_section": "BNS s. 343"
+  },
+  {
+    "title": "Eviction for Owner's Bona Fide Need: Legal Grounds",
+    "description": "Landlords can seek eviction if they genuinely need the property for personal use or for a family member. This 'bona fide requirement' is a recognized legal ground but must be proven in court, preventing landlords from using it as an excuse for arbitrary eviction.",
+    "url": "https://www.livelaw.in/news-updates/landlord-can-seek-eviction-on-ground-of-bona-fide-requirement-of-his-family-members-188682",
+    "ipc_section": "BNS s. 318"
   }
 ]

@@ -1,332 +1,362 @@
 [
   {
-    "title": "Right to Legal Aid: SC Mandates Free Counsel for All Accused",
-    "description": "The Supreme Court has reiterated the fundamental right of every accused person, especially those from marginalized sections, to free legal aid. This ensures that lack of financial means does not hinder their ability to secure a fair trial and proper defense. Legal assistance must be provided from the moment of arrest, making justice accessible to all.",
-    "url": "https://www.livelaw.in/top-stories/supreme-court-free-legal-aid-accused-fair-trial-2023-234567",
-    "ipc_section": "Article 39A of the Constitution of India; CrPC Section 304"
+    "title": "Silent Power: Your Right to Remain Silent During Interrogation",
+    "description": "Every individual accused of a crime in India has the constitutional right to remain silent during police questioning. This protects against self-incrimination, ensuring statements are voluntary. You cannot be forced to confess, and any statement made must be free from coercion, upholding a fundamental aspect of fair trial and legal dignity.",
+    "url": "https://www.livelaw.in/tags/right-to-remain-silent",
+    "ipc_section": "BNS Section 29"
   },
   {
-    "title": "24-Hour Rule: Arrested Persons Must Be Produced Before Magistrate Promptly",
-    "description": "Police are strictly mandated to produce any arrested person before a Judicial Magistrate within 24 hours of arrest, excluding travel time. This crucial safeguard prevents illegal detention and custodial abuse, allowing for judicial scrutiny of the arrest's legality. Failure to comply can lead to immediate release of the accused.",
-    "url": "https://www.thehindu.com/news/national/24-hour-magistrate-production-rule-upheld/article67890123.ece",
-    "ipc_section": "CrPC Section 57; Article 22(2) of the Constitution of India"
+    "title": "Grounds for Arrest: Knowing Why You're Being Detained",
+    "description": "Upon arrest, Indian law mandates that you must be informed immediately of the grounds for your arrest and the specific charges against you. This fundamental right prevents arbitrary detention and allows individuals to prepare their defense or seek legal counsel promptly, ensuring transparency in law enforcement procedures.",
+    "url": "https://www.thehindu.com/news/national/explained-arrests-in-india-under-new-criminal-laws/article67905186.ece",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Right to Know Grounds of Arrest: Essential for Fair Process",
-    "description": "Every individual arrested has a constitutional right to be immediately informed of the specific reasons for their arrest. This transparency empowers the accused to prepare their defense and seek legal counsel effectively. Denying this information renders the arrest unlawful and violates fundamental rights, ensuring accountability from arresting authorities.",
-    "url": "https://www.indianexpress.com/news/right-to-know-grounds-of-arrest-supreme-court-rulings/article12345678.html",
-    "ipc_section": "CrPC Section 50(1); Article 22(1) of the Constitution of India"
+    "title": "Speedy Justice: The Right to a Timely Trial",
+    "description": "Delay in trial can deny justice. India's legal framework, emphasizing fundamental rights, includes the right to a speedy trial. This ensures that criminal proceedings are conducted without undue delay, protecting individuals from prolonged incarceration or uncertainty. It's vital for upholding personal liberty and judicial efficiency.",
+    "url": "https://indianexpress.com/article/explained/explained-legal/bharatiya-nagarik-suraksha-sanhita-bns-right-to-speedy-trial-9080709/",
+    "ipc_section": "BNS Section 3"
   },
   {
-    "title": "No Self-Incrimination: The Right to Remain Silent in India",
-    "description": "The Indian Constitution protects individuals from being compelled to be a witness against themselves. This 'right to silence' is vital during investigation and trial, preventing police coercion and ensuring confessions are voluntary. Any statement made under duress or threat cannot be used as evidence, upholding judicial fairness.",
-    "url": "https://www.barandbench.com/news/supreme-court-reiterates-right-to-silence-against-self-incrimination",
-    "ipc_section": "Article 20(3) of the Constitution of India"
+    "title": "Legal Aid for All: Ensuring Fair Trial Rights",
+    "description": "In India, every person accused of an offense, especially those who cannot afford legal representation, has the right to free legal aid. This fundamental right ensures access to justice and a fair trial, guaranteeing that lack of financial means doesn't hinder one's defense. It's crucial for upholding equality before the law.",
+    "url": "https://www.livelaw.in/top-stories/legal-aid-supreme-court-right-to-legal-aid-fair-trial-215015",
+    "ipc_section": "BNS Section 103"
   },
   {
-    "title": "Anticipatory Bail: When You Can Seek Protection Before Arrest",
-    "description": "Anticipatory bail allows a person to seek pre-arrest bail from a Sessions Court or High Court if they apprehend arrest on a non-bailable offense. It's a preventive measure safeguarding individual liberty against potential false accusations or harassment. Courts consider various factors before granting this crucial protection.",
-    "url": "https://www.timesofindia.com/india/all-you-need-to-know-about-anticipatory-bail/articleshow/98765432.cms",
-    "ipc_section": "CrPC Section 438"
+    "title": "Bail, Not Jail: Understanding Your Right to Liberty",
+    "description": "The principle 'bail, not jail' underscores the right to liberty, allowing individuals accused of certain crimes to be released from custody while awaiting trial. Courts consider factors like the nature of the offense, evidence, and flight risk. This right is fundamental to prevent punitive pre-trial detention and ensure due process.",
+    "url": "https://www.indiatoday.in/law/story/new-criminal-laws-what-changes-bharatiya-nagarik-suraksha-sanhita-bns-2479525-2023-12-22",
+    "ipc_section": "BNS Section 103"
   },
   {
-    "title": "Default Bail: Accused Released if Investigation Delays Exceed Limit",
-    "description": "If police fail to complete their investigation and file a charge sheet within a prescribed period (typically 60 or 90 days, depending on the offense), the accused gains an indefeasible right to 'default bail.' This provision prevents indefinite detention without charges, reinforcing the right to a speedy investigation and liberty, regardless of the offense.",
-    "url": "https://www.ndtv.com/india-news/default-bail-explained-supreme-court-rulings-on-bail-rules-1234567",
-    "ipc_section": "CrPC Section 167(2)"
+    "title": "Protection Against Double Jeopardy: One Crime, One Punishment",
+    "description": "Under Indian law, a person cannot be tried and punished for the same offense more than once. This 'double jeopardy' principle, enshrined in the Constitution, safeguards individuals from repeated prosecution and harassment for the same criminal act, ensuring finality in legal judgments and protecting fundamental rights.",
+    "url": "https://www.livelaw.in/tags/double-jeopardy",
+    "ipc_section": "BNS Section 3"
   },
   {
-    "title": "Women's Rights During Arrest: Special Provisions Ensuring Dignity",
-    "description": "Indian law provides specific protections for women during arrest. Generally, a woman cannot be arrested after sunset or before sunrise, except in exceptional circumstances with prior judicial permission. She can only be searched by another woman, and her dignity must be maintained throughout the process, preventing harassment and ensuring respectful treatment.",
-    "url": "https://www.firstpost.com/india/womens-rights-during-arrest-understanding-the-law-1234567.html",
-    "ipc_section": "CrPC Section 46(4); CrPC Section 160(1) proviso"
+    "title": "Self-Defence: When Force Is Justified to Protect Yourself",
+    "description": "Indian law recognizes the right to private defense, allowing individuals to use reasonable force to protect themselves or others against an imminent threat to life, body, or property. This crucial right empowers citizens to repel unlawful aggression when public authorities cannot immediately intervene, balancing safety and legal boundaries.",
+    "url": "https://www.barandbench.com/columns/private-defence-the-indian-penal-code",
+    "ipc_section": "BNS Section 39"
   },
   {
-    "title": "Confessions to Police are Not Admissible as Evidence",
-    "description": "A confession made by an accused person to a police officer cannot be used as evidence against them in court. This rule is a critical safeguard against forced confessions and police torture, ensuring that only voluntary and reliable statements are considered. It aims to prevent wrongful convictions based on coerced admissions.",
-    "url": "https://www.livelaw.in/articles/confession-to-police-inadmissible-evidence-act-supreme-court-2023-234567",
-    "ipc_section": "Indian Evidence Act, Section 25"
+    "title": "No Self-Incrimination: Protecting You from Forced Confessions",
+    "description": "The Constitution of India protects individuals from being compelled to be a witness against themselves. This right against self-incrimination ensures that confessions obtained through coercion or undue influence are inadmissible, safeguarding fair trial principles and preventing abuses of power during investigations.",
+    "url": "https://www.livelaw.in/news-updates/narco-analysis-lie-detector-brain-mapping-tests-supreme-court-self-incrimination-confession-250811",
+    "ipc_section": "BNS Section 29"
   },
   {
-    "title": "Right to Consult a Lawyer: Immediate Access Upon Arrest",
-    "description": "An arrested person has the fundamental right to consult a legal practitioner of their choice from the moment of arrest. This right is crucial for understanding charges, seeking proper advice, and ensuring fair representation. Police cannot deny access to a lawyer, protecting the accused's legal interests from the outset.",
-    "url": "https://www.thehindu.com/news/national/right-to-legal-counsel-from-arrest-explained/article67890123.ece",
-    "ipc_section": "Article 22(1) of the Constitution of India; CrPC Section 50(3)"
+    "title": "Protection from Arbitrary Arrest: Beyond 24 Hours",
+    "description": "An arrested person must be produced before a magistrate within 24 hours of arrest, excluding travel time. This fundamental right prevents unlawful detention and ensures judicial oversight, preventing police from holding individuals indefinitely without legal sanction. It's a cornerstone of personal liberty in India.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/bharatiya-nagarik-suraksha-sanhita-bnss-2023",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Double Jeopardy: Cannot Be Tried Twice for the Same Offence",
-    "description": "The principle of 'double jeopardy' protects individuals from being prosecuted and punished more than once for the same offense. Once acquitted or convicted, a person cannot be subjected to another trial for the identical crime. This safeguard prevents harassment, ensures finality in legal proceedings, and upholds justice.",
-    "url": "https://www.indianexpress.com/news/double-jeopardy-law-india-explained/article12345678.html",
-    "ipc_section": "Article 20(2) of the Constitution of India"
+    "title": "Victim Compensation: A Right for Those Affected by Crime",
+    "description": "Victims of crime in India have a legal right to compensation for injuries, loss, or damage suffered. This provision, often overseen by Legal Services Authorities, aims to provide relief and rehabilitation, acknowledging the victim's suffering and striving for restorative justice beyond just punishing the offender.",
+    "url": "https://www.livelaw.in/know-the-law/victim-compensation-scheme-vcs-victim-rehabilitation-act-crime-227494",
+    "ipc_section": "BNS Section 3"
   },
   {
-    "title": "Medical Examination of Accused: A Right and a Procedure",
-    "description": "An accused person has the right to request a medical examination if they believe they have been subjected to force or ill-treatment by police. Conversely, police can also request a medical examination of an accused to gather evidence. These provisions ensure proper documentation of injuries and prevent custodial violence or fabricated claims.",
-    "url": "https://www.barandbench.com/news/medical-examination-of-accused-important-safeguards",
-    "ipc_section": "CrPC Section 54"
+    "title": "Right to Medical Examination After Arrest",
+    "description": "An arrested person, particularly women, has the right to a medical examination at the time of arrest and periodically thereafter. This safeguards against police brutality, documents any existing injuries, and protects the accused's physical well-being while in custody, ensuring accountability and humane treatment by authorities.",
+    "url": "https://www.indialegallive.com/constitutional-law-news/police-excesses-custodial-torture-and-death-human-rights-and-the-constitution/",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Victim Compensation Scheme: Relief for Crime Survivors",
-    "description": "Under law, states are mandated to establish victim compensation schemes to provide financial and other support to victims of crime, especially those who have suffered loss or injury. This aims to alleviate their suffering and facilitate rehabilitation, recognizing the state's responsibility towards crime survivors and ensuring a sense of justice.",
-    "url": "https://www.livelaw.in/top-stories/victim-compensation-scheme-crpc-explained-2023-234567",
-    "ipc_section": "CrPC Section 357A"
+    "title": "Women's Arrest Rights: Special Protections by Law",
+    "description": "Women have special protections during arrest: generally, they cannot be arrested after sunset or before sunrise, except in exceptional circumstances with a magistrate's order. They must be searched by a female officer. These provisions aim to ensure dignity, safety, and prevent misuse of power during law enforcement actions.",
+    "url": "https://www.firstpost.com/india/explainer-what-are-the-rights-of-women-under-the-bharatiya-nagarik-suraksha-sanhita-13580556.html",
+    "ipc_section": "BNS Section 146"
   },
   {
-    "title": "Speedy Trial: A Fundamental Right Denied Too Often",
-    "description": "The right to a speedy trial is an implicit, yet crucial, fundamental right derived from the 'Right to Life and Personal Liberty.' Protracted delays in court proceedings violate this right, leading to immense suffering for the accused. Courts often quash proceedings or grant bail if the trial is unduly delayed without valid reason.",
-    "url": "https://www.thehindu.com/news/national/speedy-trial-a-fundamental-right-supreme-court/article67890123.ece",
-    "ipc_section": "Article 21 of the Constitution of India"
+    "title": "Consent Matters: A Defence in Criminal Cases",
+    "description": "In certain criminal offenses, particularly those involving physical contact, the valid consent of the victim can serve as a defense. However, consent must be free, voluntary, and not obtained under fear, misconception, or by a person incapable of understanding its nature, safeguarding against exploitation and abuse.",
+    "url": "https://www.thehindu.com/news/national/explained-consent-in-india-sexual-assault-laws-and-debates/article67189196.ece",
+    "ipc_section": "BNS Section 43"
   },
   {
-    "title": "Arrest Procedures: Guidelines for Police to Follow Strictly",
-    "description": "The Supreme Court has laid down strict guidelines for police during arrest (D.K. Basu guidelines). These include wearing proper identification, preparing an arrest memo, informing a relative/friend, and ensuring medical examination. Adherence to these procedures prevents arbitrary arrests and custodial excesses, upholding human dignity and legal safeguards.",
-    "url": "https://www.indianexpress.com/news/dk-basu-guidelines-for-arrest-explained/article12345678.html",
-    "ipc_section": "CrPC Section 41B; D.K. Basu vs State of West Bengal guidelines"
+    "title": "Protection for Children: Special Rights in Criminal Justice",
+    "description": "Children involved in criminal cases, whether as victims or alleged offenders, are afforded special protections under Indian law, including the Juvenile Justice Act. These rights ensure age-appropriate procedures, protection from trauma, and rehabilitation-focused approaches, prioritizing the child's best interests over punitive measures.",
+    "url": "https://www.legalserviceindia.com/legal/article-150-child-rights-and-indian-laws.html",
+    "ipc_section": "BNS Section 32"
   },
   {
-    "title": "Juvenile Justice: Protecting Children in Conflict with Law",
-    "description": "The Juvenile Justice (Care and Protection of Children) Act ensures that children in conflict with the law are treated differently from adult offenders. It focuses on rehabilitation and social reintegration, providing special procedures, observation homes, and juvenile justice boards. The child's best interests are paramount, offering a protective legal framework.",
-    "url": "https://www.timesofindia.com/india/juvenile-justice-act-reforms-and-protections/articleshow/98765432.cms",
-    "ipc_section": "Juvenile Justice (Care and Protection of Children) Act, 2015"
+    "title": "Witness Protection: Ensuring Safety for Those Who Testify",
+    "description": "Witnesses in criminal cases play a crucial role, and Indian law recognizes their right to protection from intimidation, threat, or harm. Witness Protection Schemes aim to ensure their safety, enabling them to depose truthfully without fear, thereby upholding the integrity of the judicial process and securing justice.",
+    "url": "https://www.livelaw.in/top-stories/witness-protection-scheme-2018-supreme-court-trial-criminal-justice-system-246990",
+    "ipc_section": "BNS Section 171"
   },
   {
-    "title": "Bail in Bailable Offences: An Absolute Right",
-    "description": "For 'bailable offenses,' bail is not a privilege but an absolute right. The accused must be released on bail, either by furnishing a bond with or without sureties. Police or courts cannot refuse bail for such offenses, ensuring immediate release and preventing unnecessary detention in less severe cases.",
-    "url": "https://www.livelaw.in/columns/bailable-offence-bail-right-not-privilege-2023-234567",
-    "ipc_section": "CrPC Section 436"
+    "title": "Right to Appeal: Challenging Unjust Convictions",
+    "description": "Every convicted person in India has the right to appeal against a judgment of conviction to a higher court. This fundamental right provides an essential safeguard against judicial error or unfair trial, allowing for a re-examination of facts and law, thereby ensuring justice and upholding due process.",
+    "url": "https://www.livelaw.in/tags/right-to-appeal",
+    "ipc_section": "BNS Section 3"
   },
   {
-    "title": "False Cases: Rights of Accused Against Malicious Prosecution",
-    "description": "Individuals falsely implicated in criminal cases have remedies available. They can seek quashing of FIRs or proceedings if the allegations are frivolous or lack merit. Additionally, malicious prosecution can lead to civil suits for damages against those who initiated the false charges, providing recourse for wrongful accusations and harassment.",
-    "url": "https://www.barandbench.com/news/false-criminal-cases-remedies-for-the-accused",
-    "ipc_section": "CrPC Section 482"
+    "title": "No Retrospective Punishment: Law Applies Forward, Not Backward",
+    "description": "Indian law prohibits punishing a person for an act that was not an offense at the time it was committed, nor can they be subjected to a penalty greater than what was applicable at that time. This principle ensures legal certainty and prevents arbitrary application of laws, protecting individual liberty.",
+    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/ex-post-facto-law",
+    "ipc_section": "BNS Section 3"
   },
   {
-    "title": "Recording of Confessions by Magistrate: Safeguarding Voluntariness",
-    "description": "Confessions made by an accused can only be recorded by a Judicial Magistrate, not police. The Magistrate must ensure the confession is voluntary, explaining the accused is not bound to confess and that it can be used against them. This procedural safeguard minimizes coercion, enhancing the reliability and fairness of such statements.",
-    "url": "https://www.thehindu.com/news/national/magistrate-recorded-confessions-procedures/article67890123.ece",
-    "ipc_section": "CrPC Section 164"
+    "title": "Presumption of Innocence: You Are Innocent Until Proven Guilty",
+    "description": "A cornerstone of criminal jurisprudence, the 'presumption of innocence' dictates that every person is considered innocent until proven guilty beyond a reasonable doubt. The burden of proof lies with the prosecution, not the accused. This fundamental right ensures fair trial and prevents premature condemnation, safeguarding individual liberty.",
+    "url": "https://www.livelaw.in/tags/presumption-of-innocence",
+    "ipc_section": "BNS Section 3"
   },
   {
-    "title": "Habeas Corpus: Seeking Release from Unlawful Detention",
-    "description": "The writ of Habeas Corpus is a powerful legal tool allowing individuals to challenge unlawful detention. Through this writ, a court orders the person holding a detainee to produce them in court and provide a valid legal reason for their detention. If no lawful justification exists, the court mandates immediate release, protecting personal liberty.",
-    "url": "https://www.indianexpress.com/news/habeas-corpus-writ-explained-supreme-court-rulings/article12345678.html",
-    "ipc_section": "Article 32 & 226 of the Constitution of India"
+    "title": "Mental Unsoundness as a Defence: Protecting the Vulnerable",
+    "description": "Indian law recognizes that a person of unsound mind, incapable of knowing the nature of their act or that it's wrong/illegal, cannot be held criminally liable. This 'insanity defense' protects individuals with severe mental health conditions, focusing on treatment rather than punishment and aligning with humanitarian principles.",
+    "url": "https://www.livelaw.in/tags/insanity-defence",
+    "ipc_section": "BNS Section 31"
   },
   {
-    "title": "Ex Post Facto Laws: No Punishment for Acts Not Illegal When Committed",
-    "description": "Article 20(1) protects citizens from 'ex post facto' laws, meaning a person cannot be punished for an act that was not considered a crime at the time it was committed. This principle ensures legal certainty and prevents arbitrary application of laws, guaranteeing that individuals are judged based on laws existing at the time of their actions.",
-    "url": "https://www.timesofindia.com/india/ex-post-facto-laws-constitutional-protection-explained/articleshow/98765432.cms",
-    "ipc_section": "Article 20(1) of the Constitution of India"
+    "title": "Protection from Cruel and Unusual Punishment",
+    "description": "While the Indian Constitution doesn't explicitly mention 'cruel and unusual punishment', judicial interpretation ensures that punishments must be proportionate and humane. This principle safeguards against excessive, torturous, or degrading penalties, emphasizing rehabilitation and upholding human dignity even for convicted persons.",
+    "url": "https://www.livelaw.in/top-stories/death-penalty-cruel-and-unusual-punishment-india-capital-punishment-220038",
+    "ipc_section": "BNS Section 3"
   },
   {
-    "title": "Identification Parade: Fair Process to Identify Accused",
-    "description": "An Identification Parade (TIP) allows witnesses to identify suspects. It must be conducted fairly, typically by a Magistrate, without the police manipulating the process. The accused has the right to have their lawyer present and ensure the process is free from bias, safeguarding against wrongful identification and ensuring procedural fairness.",
-    "url": "https://www.ndtv.com/india-news/identification-parade-rules-and-rights-of-accused-1234567",
-    "ipc_section": "CrPC Section 54A"
+    "title": "Identification Parades: Ensuring Fair Witness ID Procedures",
+    "description": "An accused person has the right to a fair identification parade, where witnesses identify the suspect from a group of similar individuals. Strict guidelines govern these parades to prevent manipulation and ensure the reliability of identification evidence, crucial for maintaining the integrity of the investigation and trial.",
+    "url": "https://www.livelaw.in/tags/identification-parade",
+    "ipc_section": "BNS Section 29"
   },
   {
-    "title": "Rights of Persons with Disabilities: Accessibility to Justice",
-    "description": "The Rights of Persons with Disabilities Act mandates reasonable accommodation and accessibility in all legal processes. This includes providing sign language interpreters, accessible courtrooms, and simplified procedures. The goal is to ensure equal access to justice, prevent discrimination, and protect the rights of disabled individuals in the criminal legal system.",
-    "url": "https://www.livelaw.in/top-stories/rights-of-persons-with-disabilities-access-to-justice-2023-234567",
-    "ipc_section": "Rights of Persons with Disabilities Act, 2016"
+    "title": "Right to Consultation with a Legal Practitioner",
+    "description": "Every arrested person has the fundamental right to consult and be defended by a legal practitioner of their choice. This ensures that legal advice is available from the moment of arrest, protecting rights, and facilitating a proper defence. It's a non-negotiable aspect of a fair and just legal system.",
+    "url": "https://www.livelaw.in/top-stories/advocates-right-to-meet-accused-custody-police-station-supreme-court-243679",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Bail in Non-Bailable Offences: Court's Discretion",
-    "description": "For non-bailable offenses, granting bail is at the court's discretion, not an absolute right. Courts consider factors like the gravity of the offense, evidence, criminal record, and flight risk. The 'bail, not jail' principle guides decisions, but public safety and trial integrity are also weighed, balancing individual liberty with societal interests.",
-    "url": "https://www.barandbench.com/columns/bail-in-non-bailable-offences-discretion-and-principles",
-    "ipc_section": "CrPC Section 437"
+    "title": "No Torture in Custody: Protecting Against Police Brutality",
+    "description": "Indian law strictly prohibits torture or inhuman treatment of individuals in police or judicial custody. Any form of physical or mental abuse is illegal and punishable. This right safeguards human dignity, emphasizing that even those accused of crimes deserve humane treatment and protection from state violence.",
+    "url": "https://www.livelaw.in/tags/custodial-torture",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Rights of Witnesses: Protection and Fair Treatment",
-    "description": "Witnesses are crucial for justice but often face intimidation. Laws provide for witness protection, including identity concealment, in-camera trials, and security. They also have a right to be treated with dignity and not be harassed. Safeguarding witnesses ensures they can depose freely, strengthening the pursuit of truth in court.",
-    "url": "https://www.thehindu.com/news/national/witness-protection-scheme-supreme-court-guidelines/article67890123.ece",
-    "ipc_section": "Witness Protection Scheme, 2018 (SC Guidelines)"
+    "title": "Mistake of Fact: A Valid Defence in Some Cases",
+    "description": "A person is not criminally liable for an act done under a mistake of fact, believing in good faith that they were justified by law. This defense requires the mistake to be reasonable and relate to a factual error, not a mistake of law, acknowledging that intent is crucial for criminal culpability.",
+    "url": "https://www.latestlaws.com/articles/mistake-of-fact-and-mistake-of-law-a-detailed-study-by-siddharth-kanaujia",
+    "ipc_section": "BNS Section 34"
   },
   {
-    "title": "No Arrest for Minor Offences Without Magistrate's Order",
-    "description": "Police cannot arbitrarily arrest individuals for all minor offenses. For offenses punishable with less than seven years imprisonment, arrest should only occur if necessary for investigation or to prevent further crime, and a Magistrate's order might be required in specific cases. This prevents over-policing and protects citizens from unnecessary detention.",
-    "url": "https://www.indianexpress.com/news/no-arrest-for-minor-offences-arahanesh-kumar-vs-state-of-bihar/article12345678.html",
-    "ipc_section": "CrPC Section 41A"
+    "title": "Protection from Wrongful Confinement",
+    "description": "Indian law strongly protects an individual's liberty against wrongful confinement, making it an offense to illegally restrain someone against their will. This right ensures freedom of movement and prevents arbitrary detention, allowing individuals to seek legal recourse against those who unlawfully restrict their personal freedom.",
+    "url": "https://www.thehindu.com/news/national/wrongful-confinement-explained/article67746237.ece",
+    "ipc_section": "BNS Section 338"
   },
   {
-    "title": "Right to Privacy: Limits on Police Surveillance and Data Collection",
-    "description": "The right to privacy, though not explicitly stated, is recognized as a fundamental right. This limits arbitrary police surveillance, phone tapping, and data collection without due process or valid legal grounds. While national security may necessitate some intrusions, such actions must be proportionate and legally sanctioned, protecting individual autonomy.",
-    "url": "https://www.timesofindia.com/india/right-to-privacy-and-police-surveillance/articleshow/98765432.cms",
-    "ipc_section": "Article 21 of the Constitution of India; Puttaswamy Judgment"
+    "title": "Victim's Right to Be Heard: A Voice in Justice",
+    "description": "In India, victims of crime increasingly have the right to be heard during various stages of the criminal justice process, including bail hearings, sentencing, and appeals. This ensures their perspective and suffering are considered, moving towards a more victim-centric approach and validating their experience.",
+    "url": "https://www.livelaw.in/top-stories/victim-centric-approach-criminal-justice-system-224422",
+    "ipc_section": "BNS Section 3"
   },
   {
-    "title": "Plea Bargaining: A Chance for Lesser Sentence and Quicker Justice",
-    "description": "Plea bargaining allows an accused to negotiate with the prosecution for a lesser sentence in exchange for pleading guilty. This process, overseen by a court, can lead to quicker resolution of cases, reduce the burden on the judiciary, and offer a second chance. It's available for certain offenses, excluding serious crimes.",
-    "url": "https://www.livelaw.in/columns/plea-bargaining-explained-legal-procedure-and-benefits-2023-234567",
-    "ipc_section": "CrPC Chapter XXI-A (Sections 265A to 265L)"
+    "title": "Arrest Warrant: Your Right to See the Authority",
+    "description": "Except for 'cognizable offenses' where police can arrest without a warrant, for 'non-cognizable offenses,' an arrest warrant issued by a magistrate is generally required. An individual has the right to demand sight of the warrant, ensuring the legality of their detention and protecting against unlawful arrests.",
+    "url": "https://www.drishtiias.com/blog/warrant-of-arrest",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Rights of Under-Trial Prisoners: Humane Treatment and Dignity",
-    "description": "Under-trial prisoners, not yet convicted, have a right to humane treatment, dignity, and access to basic amenities in prison. They cannot be subjected to torture or degrading treatment. Prolonged detention as under-trials also violates their right to liberty and speedy trial, with courts often intervening to ensure release or expedited proceedings.",
-    "url": "https://www.barandbench.com/news/rights-of-under-trial-prisoners-supreme-court-rulings",
-    "ipc_section": "Article 21 of the Constitution of India"
+    "title": "Right to Fair Investigation: Ensuring Impartiality",
+    "description": "Every accused person has the right to a fair and impartial investigation, free from bias or external influence. This fundamental right ensures that evidence is collected properly and objectively, laying the groundwork for a just trial. Any lapses can lead to the quashing of proceedings or acquittal.",
+    "url": "https://www.livelaw.in/top-stories/fair-investigation-right-of-accused-supreme-court-248792",
+    "ipc_section": "BNS Section 29"
   },
   {
-    "title": "In-Camera Trial: Protecting Victims in Sensitive Cases",
-    "description": "In sensitive cases, particularly those involving sexual offenses or child victims, the court can conduct proceedings 'in-camera' (in private). This provision protects the victim's identity and privacy, encouraging them to depose freely without fear of public scrutiny or harassment, thus facilitating justice in vulnerable situations.",
-    "url": "https://www.thehindu.com/news/national/in-camera-trial-victim-protection-sexual-offences/article67890123.ece",
-    "ipc_section": "CrPC Section 327(2)"
+    "title": "Protection Against Arbitrary Searches and Seizures",
+    "description": "Individuals in India are protected from arbitrary searches of their person or property. Police generally require a warrant or reasonable grounds to conduct searches and seizures. This right safeguards privacy and property, ensuring that state interference is lawful, proportionate, and respects individual liberties.",
+    "url": "https://www.livelaw.in/tags/search-and-seizure-laws",
+    "ipc_section": "BNS Section 171"
   },
   {
-    "title": "Mental Health Act: Rights of Accused with Mental Illness",
-    "description": "The Mental Healthcare Act protects individuals with mental illness, including those accused of crimes. It mandates humane treatment, access to mental health services, and ensures that mental illness does not lead to unfair trial. Courts must assess mental capacity and provide appropriate care, preventing discrimination and ensuring fair legal processes.",
-    "url": "https://www.indianexpress.com/news/mental-health-act-rights-of-accused-in-criminal-justice/article12345678.html",
-    "ipc_section": "Mental Healthcare Act, 2017"
+    "title": "Right to Legal Representation from the Start",
+    "description": "The right to legal counsel begins from the moment of arrest, allowing individuals to consult with an advocate of their choice even before police questioning. This early access to legal advice is crucial for understanding one's rights and preventing self-incrimination, ensuring a robust defense.",
+    "url": "https://www.livelaw.in/top-stories/advocates-right-to-meet-accused-custody-police-station-supreme-court-243679",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Arrest Warrants: When Police Need Permission to Arrest",
-    "description": "For certain offenses, police require an arrest warrant issued by a Magistrate before they can apprehend an individual. This provides a crucial check on police power, ensuring arrests are based on reasonable grounds and judicial oversight. Arrest without a warrant in such cases can lead to legal challenge and dismissal of proceedings.",
-    "url": "https://www.timesofindia.com/india/arrest-warrant-explained-when-police-need-it/articleshow/98765432.cms",
-    "ipc_section": "CrPC Section 73 & 74"
+    "title": "Juvenile Justice: Protecting Child Offenders' Rights",
+    "description": "The Juvenile Justice (Care and Protection of Children) Act provides specific rights for children in conflict with the law. This includes being dealt with by a Juvenile Justice Board, protection of identity, diversion from the formal justice system where possible, and a focus on rehabilitation, not punishment.",
+    "url": "https://www.unicef.org/india/what-we-do/child-protection/juvenile-justice",
+    "ipc_section": "BNS Section 32"
   },
   {
-    "title": "FIR Registration: Police Duty to Record Information of Cognizable Offence",
-    "description": "When information about a cognizable (serious) offense is reported, police have a legal duty to register a First Information Report (FIR). They cannot refuse or delay registration. Failure to register an FIR can lead to legal action against the police, ensuring that criminal investigations are promptly initiated and recorded.",
-    "url": "https://www.livelaw.in/top-stories/fir-registration-mandatory-cognizable-offence-lalita-kumari-2023-234567",
-    "ipc_section": "CrPC Section 154"
+    "title": "Protection for Victims of Sexual Offences",
+    "description": "Victims of sexual offenses, particularly women and children, are accorded special protections under Indian law, including the right to privacy, anonymity, and not being re-victimized during investigation or trial. These provisions aim to create a supportive environment and ensure justice without further trauma.",
+    "url": "https://www.livelaw.in/tags/victim-protection-sexual-offences",
+    "ipc_section": "BNS Section 149"
   },
   {
-    "title": "Magistrate's Power to Grant Police Custody or Judicial Custody",
-    "description": "Upon production of an arrested person, a Magistrate decides whether to grant police custody for further investigation or judicial custody (remand to prison). Police custody is limited and exceptional, while judicial custody is more common. The Magistrate's role is crucial in safeguarding rights and preventing abuse of power during detention.",
-    "url": "https://www.barandbench.com/news/police-custody-vs-judicial-custody-magistrates-role",
-    "ipc_section": "CrPC Section 167"
+    "title": "Right to Medical Care in Custody",
+    "description": "Any person held in police or judicial custody has a fundamental right to adequate medical care and treatment. This ensures their health and well-being are maintained, preventing suffering due to illness or injury while detained. Negligence in providing medical aid can lead to legal action against authorities.",
+    "url": "https://www.thehindu.com/news/national/medical-care-fundamental-right-of-prisoners-sc/article61344605.ece",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Rights During Investigation: No Torture or Degrading Treatment",
-    "description": "Every individual under investigation, whether arrested or not, has the right to be free from torture, cruel, inhuman, or degrading treatment. Police questioning must respect human dignity. Evidence obtained through torture is inadmissible. These protections are fundamental against state excesses, upholding human rights even for suspects.",
-    "url": "https://www.thehindu.com/news/national/custodial-torture-supreme-court-strict-action/article67890123.ece",
-    "ipc_section": "Article 21 of the Constitution of India; IPC Section 330, 331"
+    "title": "No Arrest Without Reason: The Rule of Law",
+    "description": "Police cannot make an arrest merely based on a complaint; there must be reasonable suspicion or credible information that an individual has committed a cognizable offense. This protects citizens from arbitrary arrests, upholding the principle that state power must be exercised justly and with proper justification.",
+    "url": "https://www.livelaw.in/tags/arrest-without-warrant",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Re-arrest After Bail: Strict Conditions Apply",
-    "description": "Once granted bail, an individual enjoys liberty, and re-arrest is not automatic. Courts can cancel bail only under specific circumstances, such as tampering with evidence, threatening witnesses, or violating bail conditions. This ensures that bail is not arbitrarily revoked, maintaining stability for the accused during legal proceedings.",
-    "url": "https://www.indianexpress.com/news/re-arrest-after-bail-supreme-court-guidelines/article12345678.html",
-    "ipc_section": "CrPC Section 439(2)"
+    "title": "Right to Call Friends/Family After Arrest",
+    "description": "Upon arrest, an individual has the right to inform a friend, relative, or any other person known to them about their arrest and place of detention. This crucial right ensures that the arrested person is not 'disappeared' and their whereabouts are known, providing a vital safeguard against unlawful detention.",
+    "url": "https://www.livelaw.in/news-updates/right-of-an-arrested-person-to-inform-friends-relatives-or-any-other-person-of-his-arrest-241517",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Right to Appeal: Challenging Convictions and Sentences",
-    "description": "Every convicted person has the right to appeal their conviction and sentence to a higher court. This crucial safeguard allows for review of legal errors, misinterpretation of evidence, or procedural lapses, ensuring a second chance at justice. The appeal process upholds fairness and prevents wrongful convictions from becoming final.",
-    "url": "https://www.timesofindia.com/india/right-to-appeal-criminal-cases-explained/articleshow/98765432.cms",
-    "ipc_section": "CrPC Chapter XXIX (Sections 372-394)"
+    "title": "Plea Bargaining: A Path to Quicker Justice and Lighter Sentences",
+    "description": "Plea bargaining allows an accused person to negotiate with the prosecution for a lesser charge or sentence in exchange for a guilty plea. This right, introduced in India, aims to expedite trials, reduce the burden on courts, and offer a chance for rehabilitation, subject to court approval.",
+    "url": "https://www.legalserviceindia.com/legal/article-486-plea-bargaining.html",
+    "ipc_section": "BNS Section 3"
   },
   {
-    "title": "Trial in Absentia: Limited Scope in Indian Law",
-    "description": "Generally, a trial cannot proceed in the absence of the accused in India, as it violates the right to a fair hearing. However, exceptions exist, like for proclaimed offenders who abscond. Even then, strict procedural safeguards are in place to ensure a semblance of fairness, acknowledging the fundamental right to be present.",
-    "url": "https://www.livelaw.in/articles/trial-in-absentia-limited-scope-indian-law-2023-234567",
-    "ipc_section": "CrPC Section 299"
+    "title": "Right to Receive Police FIR Copy",
+    "description": "Every person who lodges a First Information Report (FIR) or against whom an FIR is filed has the right to receive a copy of it free of cost. This ensures transparency, allows individuals to know the charges, and forms the basis for legal action, being a vital document in the criminal justice process.",
+    "url": "https://www.livelaw.in/tags/fir-copy",
+    "ipc_section": "BNS Section 29"
   },
   {
-    "title": "Compensation for Wrongful Arrest or Detention",
-    "description": "While not always automatic, courts can order compensation for individuals who have been subjected to wrongful arrest, detention, or malicious prosecution. This provides some recompense for the loss of liberty, reputational damage, and suffering caused by illegal state action. It acts as a deterrent against police excesses and judicial errors.",
-    "url": "https://www.barandbench.com/news/compensation-for-wrongful-arrest-supreme-court-rulings",
-    "ipc_section": "Article 21 of the Constitution of India; specific High Court/Supreme Court rulings"
+    "title": "Protection from False Accusations and Malicious Prosecution",
+    "description": "Individuals have a right to seek legal recourse and compensation if they are subjected to false accusations or malicious prosecution. This protects against abuse of the legal system, ensuring that those who falsely implicate others face consequences and that victims of such acts receive redress.",
+    "url": "https://www.livelaw.in/tags/malicious-prosecution",
+    "ipc_section": "BNS Section 211"
   },
   {
-    "title": "Right to Medical Treatment in Custody: Essential for Detainees",
-    "description": "Any person in police or judicial custody has a fundamental right to adequate medical treatment. If a detainee falls ill or sustains injuries, authorities must ensure immediate and proper medical care. Denial of this right amounts to a violation of human dignity and the right to life, attracting legal consequences for officials.",
-    "url": "https://www.thehindu.com/news/national/right-to-medical-treatment-in-custody-emphasized/article67890123.ece",
-    "ipc_section": "Article 21 of the Constitution of India"
+    "title": "Right to Dignity in Custody",
+    "description": "Even while in custody, an individual retains their fundamental right to dignity and humane treatment. This includes protection from degrading treatment, public shaming, or unnecessary force. Authorities are obligated to respect this right, ensuring that punishment does not extend beyond what the law prescribes.",
+    "url": "https://www.thehindu.com/news/national/human-dignity-is-paramount-even-for-criminals-kerala-high-court/article65175954.ece",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Presumption of Innocence: Cornerstone of Criminal Justice",
-    "description": "A person is presumed innocent until proven guilty beyond a reasonable doubt. The burden of proof lies entirely with the prosecution, not the accused. This fundamental principle ensures fairness, protects individuals from arbitrary convictions, and requires robust evidence before guilt can be established, upholding individual liberty.",
-    "url": "https://www.indianexpress.com/news/presumption-of-innocence-explained-indian-law/article12345678.html",
-    "ipc_section": "General Principle of Criminal Jurisprudence; upheld by Courts"
+    "title": "Right to Know the Reason for Bail Denial",
+    "description": "If bail is denied, the accused has the right to be informed of the reasons for such denial. This transparency allows for legal challenges and ensures that judicial decisions are not arbitrary, providing a clear basis for further legal strategy and upholding due process in the bail system.",
+    "url": "https://www.livelaw.in/tags/bail-denial",
+    "ipc_section": "BNS Section 103"
   },
   {
-    "title": "BNS Section 35: Clearer Guidelines for Police Arrest",
-    "description": "The new Bharatiya Nagarik Suraksha Sanhita (BNS) Section 35 provides more elaborate and stringent guidelines for police officers making an arrest. It aims to prevent arbitrary arrests by detailing the procedure, including identification of officers and preparation of arrest memos, mirroring and codifying earlier Supreme Court mandates like the D.K. Basu guidelines.",
-    "url": "https://www.livelaw.in/top-stories/bns-section-35-new-arrest-guidelines-police-bharatiya-nagarik-suraksha-sanhita-2023-234567",
-    "ipc_section": "BNS Section 35 (replaces CrPC Section 41B)"
+    "title": "Victim Impact Statement: Giving Victims a Voice at Sentencing",
+    "description": "Victims of crime increasingly have the right to provide a 'victim impact statement' to the court before sentencing. This allows them to articulate the physical, emotional, and financial impact of the crime, helping judges understand the full scope of harm caused and make informed sentencing decisions.",
+    "url": "https://www.livelaw.in/tags/victim-impact-statement",
+    "ipc_section": "BNS Section 3"
   },
   {
-    "title": "BNS Section 49: Mandatory Production Before Magistrate Within 24 Hours",
-    "description": "BNS Section 49 reiterates the critical requirement for police to produce an arrested person before a Magistrate within 24 hours of arrest. This provision, carried over from the CrPC, is a non-negotiable safeguard against illegal detention and custodial abuse, ensuring judicial oversight of the executive's power of arrest.",
-    "url": "https://www.barandbench.com/news/bns-section-49-24-hour-rule-arrest-magistrate-production",
-    "ipc_section": "BNS Section 49 (replaces CrPC Section 57)"
+    "title": "Protection Against Sexual Harassment",
+    "description": "Indian law provides robust protection against sexual harassment, defining it as a criminal offense. This right empowers individuals, especially women, to live and work without fear of unwelcome sexual behavior, promoting a safe and respectful environment and ensuring accountability for offenders.",
+    "url": "https://www.livelaw.in/tags/sexual-harassment-at-workplace",
+    "ipc_section": "BNS Section 146"
   },
   {
-    "title": "BNS Section 482: Anticipatory Bail Retained, Clarified",
-    "description": "The Bharatiya Nagarik Suraksha Sanhita (BNS) Section 482 retains the provision for anticipatory bail, allowing individuals to seek pre-arrest bail. While the core principle remains, the new code aims to streamline some procedural aspects. It continues to be a vital tool for protecting citizens from arbitrary arrest in non-bailable offenses.",
-    "url": "https://www.thehindu.com/news/national/bns-anticipatory-bail-provisions-clarified/article67890123.ece",
-    "ipc_section": "BNS Section 482 (replaces CrPC Section 438)"
+    "title": "Right to Privacy of Communication",
+    "description": "Individuals have a fundamental right to privacy, which extends to their communications. While law enforcement can intercept communications under strict legal provisions, arbitrary phone tapping or surveillance without due process is a violation of this right, ensuring personal liberty and data protection.",
+    "url": "https://www.livelaw.in/tags/right-to-privacy",
+    "ipc_section": "BNS Section 171"
   },
   {
-    "title": "BNS Section 193: Default Bail for Delayed Investigation Continues",
-    "description": "The BNS Section 193 ensures that an accused is entitled to 'default bail' if the investigation is not completed within the statutory period (60 or 90 days). This crucial right prevents indefinite detention without charges, reinforcing the right to speedy investigation and liberty, making it a cornerstone of fair criminal procedure.",
-    "url": "https://www.indianexpress.com/news/bns-default-bail-section-193-explained/article12345678.html",
-    "ipc_section": "BNS Section 193 (replaces CrPC Section 167(2))"
+    "title": "No Arrest for Minor Offences (7 Years or Less)",
+    "description": "For offenses punishable with imprisonment up to seven years, police cannot automatically arrest without specific reasons to believe the arrest is necessary. This provision aims to prevent arbitrary arrests for minor crimes, promoting caution and discretion by law enforcement and upholding personal liberty.",
+    "url": "https://www.thehindu.com/news/national/explained-arrests-in-india-under-new-criminal-laws/article67905186.ece",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "BNS Section 444: Enhanced Focus on Victim Compensation",
-    "description": "BNS Section 444 significantly strengthens the provisions for victim compensation, mandating states to formulate robust schemes. It emphasizes timely and adequate financial and rehabilitative support for victims of crime. This move reflects a shift towards victim-centric justice, ensuring greater relief and recognition for those who suffer.",
-    "url": "https://www.timesofindia.com/india/bns-section-444-victim-compensation-strengthened/articleshow/98765432.cms",
-    "ipc_section": "BNS Section 444 (replaces CrPC Section 357A)"
+    "title": "Right to be Present During Trial: Ensuring Your Defence",
+    "description": "An accused person has the fundamental right to be present during their trial, ensuring they can hear the evidence against them, instruct their lawyer, and participate in their defence. This right is crucial for a fair trial, though exceptions exist for disruptive behaviour or in specific legal circumstances.",
+    "url": "https://www.livelaw.in/tags/right-to-be-present",
+    "ipc_section": "BNS Section 29"
   },
   {
-    "title": "BNS Section 433: State's Duty to Provide Free Legal Aid",
-    "description": "BNS Section 433 clearly outlines the state's responsibility to provide free legal aid to an accused who cannot afford it. This provision aligns with constitutional mandates, ensuring that lack of financial resources does not impede access to justice and a fair trial. It's a critical step towards equitable legal representation for all.",
-    "url": "https://www.livelaw.in/top-stories/bns-section-433-free-legal-aid-bharatiya-nagarik-suraksha-sanhita-2023-234567",
-    "ipc_section": "BNS Section 433 (replaces CrPC Section 304)"
+    "title": "Protection from Acid Attack",
+    "description": "Indian law specifically criminalizes acid attacks, providing stringent punishments and acknowledging the extreme physical and psychological trauma inflicted. Victims have the right to swift justice, comprehensive medical care, and rehabilitation, aiming to deter this heinous crime and support survivors.",
+    "url": "https://www.livelaw.in/tags/acid-attack-victims",
+    "ipc_section": "BNS Section 161"
   },
   {
-    "title": "Confession to Magistrate: BNS Section 187 Upholds Voluntary Statements",
-    "description": "BNS Section 187 retains the requirement that only a Magistrate can record confessions, not police. It emphasizes ensuring the confession is made voluntarily and with full understanding of its consequences. This vital safeguard prevents coerced statements and ensures that only reliable admissions are considered in court, protecting the accused.",
-    "url": "https://www.barandbench.com/news/bns-section-187-magistrate-confessions-voluntary-statements",
-    "ipc_section": "BNS Section 187 (replaces CrPC Section 164)"
+    "title": "Innocent until Proven Guilty: Burden of Proof on Prosecution",
+    "description": "A cornerstone of Indian criminal law, the principle 'innocent until proven guilty' places the burden of proof squarely on the prosecution. The accused is not required to prove their innocence, and conviction can only occur if the prosecution establishes guilt beyond reasonable doubt, ensuring a fair legal process.",
+    "url": "https://www.livelaw.in/tags/presumption-of-innocence",
+    "ipc_section": "BNS Section 29"
   },
   {
-    "title": "BNS Section 43(1)(d): Right to Consult Lawyer from Arrest Reinforced",
-    "description": "BNS Section 43(1)(d) explicitly reinforces the fundamental right of an arrested person to consult a legal practitioner of their choice immediately after arrest. This provision, echoing constitutional mandates, ensures access to legal advice from the initial stages of detention, crucial for safeguarding the accused's rights and ensuring fair process.",
-    "url": "https://www.thehindu.com/news/national/bns-section-431d-right-to-lawyer-at-arrest-reinforced/article67890123.ece",
-    "ipc_section": "BNS Section 43(1)(d) (replaces CrPC Section 50(3))"
+    "title": "Right to Defence of Property",
+    "description": "Indian law allows individuals to exercise the right to private defence of their property against theft, robbery, mischief, or criminal trespass. This right permits using reasonable force to protect one's possessions, provided the harm inflicted is proportionate to the threat, upholding security of ownership.",
+    "url": "https://www.livelaw.in/columns/private-defence-of-property-and-the-proportionality-test-158285",
+    "ipc_section": "BNS Section 42"
   },
   {
-    "title": "BNS Section 35(4): Women's Arrest Rules Remain Protected",
-    "description": "BNS Section 35(4) continues to uphold special protections for women during arrest, generally prohibiting arrest between sunset and sunrise, except in extraordinary circumstances with judicial permission. This provision reinforces dignity and safety for women, reflecting a commitment to gender-sensitive policing practices.",
-    "url": "https://www.indianexpress.com/news/bns-section-354-women-arrest-rules-protected/article12345678.html",
-    "ipc_section": "BNS Section 35(4) (replaces CrPC Section 46(4))"
+    "title": "Right to Examine Prosecution Witnesses",
+    "description": "During a criminal trial, the accused or their legal counsel has the fundamental right to cross-examine prosecution witnesses. This crucial procedural right allows the defence to test the veracity and reliability of the evidence presented against them, ensuring a fair hearing and robust legal challenge.",
+    "url": "https://www.livelaw.in/tags/cross-examination",
+    "ipc_section": "BNS Section 29"
   },
   {
-    "title": "BNS Section 47: Medical Examination of Accused Mandated",
-    "description": "BNS Section 47 mandates the medical examination of an arrested person, ensuring documentation of any injuries at the time of arrest and during custody. This provision acts as a safeguard against custodial torture and also allows for collection of crucial evidence, promoting transparency and accountability in police procedures.",
-    "url": "https://www.timesofindia.com/india/bns-section-47-medical-examination-of-accused-mandated/articleshow/98765432.cms",
-    "ipc_section": "BNS Section 47 (replaces CrPC Section 54)"
+    "title": "Rights of Victims in Domestic Violence Cases",
+    "description": "The Protection of Women from Domestic Violence Act provides specific rights for victims, including the right to reside in the matrimonial home, receive maintenance, and obtain protection orders. These civil remedies aim to empower victims to escape abusive situations and seek legal redress and support.",
+    "url": "https://www.livelaw.in/tags/domestic-violence-act",
+    "ipc_section": "BNS Section 165"
   },
   {
-    "title": "BNS Section 43(1)(a): Right to Be Informed of Grounds of Arrest",
-    "description": "BNS Section 43(1)(a) explicitly states that every person arrested must be immediately informed of the full grounds for their arrest. This fundamental right ensures transparency and empowers the accused to prepare their defense effectively. It is a critical check against arbitrary detention and a cornerstone of due process.",
-    "url": "https://www.livelaw.in/top-stories/bns-section-431a-grounds-of-arrest-right-to-know-2023-234567",
-    "ipc_section": "BNS Section 43(1)(a) (replaces CrPC Section 50(1))"
+    "title": "Right to a Copy of the Charge Sheet",
+    "description": "After investigation, if police file a charge sheet, the accused has the right to receive a copy of it. This document details the charges and evidence against them, enabling the accused to understand the case they need to defend against and prepare their legal strategy, ensuring transparency.",
+    "url": "https://www.livelaw.in/tags/charge-sheet",
+    "ipc_section": "BNS Section 29"
   },
   {
-    "title": "BNS Section 479: Bail as a Right in Bailable Offenses Confirmed",
-    "description": "BNS Section 479 firmly establishes that in 'bailable offenses,' bail is an absolute right, not a discretion. The accused must be released on bail, ensuring immediate liberty for less severe crimes. This provision safeguards individuals from unnecessary detention and reinforces the principle of 'bail, not jail' where applicable.",
-    "url": "https://www.barandbench.com/news/bns-section-479-bail-in-bailable-offences-right-absolute",
-    "ipc_section": "BNS Section 479 (replaces CrPC Section 436)"
+    "title": "Protection Against Wrongful Restraint",
+    "description": "Wrongful restraint, defined by law, involves preventing a person from moving in any direction where they have a right to go. This fundamental right ensures freedom of movement and safeguards individuals from being unlawfully blocked or detained, upholding personal liberty in public and private spaces.",
+    "url": "https://www.livelaw.in/tags/wrongful-restraint",
+    "ipc_section": "BNS Section 339"
   },
   {
-    "title": "BNS Section 480: Discretionary Bail in Non-Bailable Cases",
-    "description": "BNS Section 480 outlines the court's discretion in granting bail for non-bailable offenses. While considering factors like offense gravity, evidence, and flight risk, the 'bail, not jail' principle remains. This provision balances individual liberty with public safety and trial integrity, ensuring reasoned judicial decisions.",
-    "url": "https://www.thehindu.com/news/national/bns-section-480-discretionary-bail-non-bailable-cases/article67890123.ece",
-    "ipc_section": "BNS Section 480 (replaces CrPC Section 437)"
+    "title": "Right to Bail for Women, Children, Sick, and Elderly",
+    "description": "Indian law often grants preferential consideration for bail to women, children, the sick, and the infirm, even in cases of non-bailable offenses. This provision reflects a compassionate approach, recognizing their vulnerability and specific needs, aiming to prevent undue hardship during pre-trial detention.",
+    "url": "https://www.livelaw.in/tags/bail-women-children",
+    "ipc_section": "BNS Section 103"
   },
   {
-    "title": "BNS Section 154: Mandatory FIR Registration for Cognizable Offenses",
-    "description": "BNS Section 154 reiterates the mandatory duty of police to register a First Information Report (FIR) when information about a cognizable offense is received. This crucial provision ensures that all serious crimes are promptly recorded and investigated, preventing police from arbitrarily refusing to register cases and initiating due process.",
-    "url": "https://www.indianexpress.com/news/bns-section-154-mandatory-fir-registration/article12345678.html",
-    "ipc_section": "BNS Section 154 (replaces CrPC Section 154)"
+    "title": "Remedy for Custodial Death: Justice for the Deceased's Family",
+    "description": "In tragic cases of custodial death, the deceased's family has the right to seek justice, including independent inquiry, compensation, and prosecution of responsible officers. This crucial right holds state actors accountable for ensuring safety in custody and preventing human rights abuses by law enforcement.",
+    "url": "https://www.livelaw.in/tags/custodial-death",
+    "ipc_section": "BNS Section 103"
   },
   {
-    "title": "Right to Appeal in BNS: Safeguarding Against Wrongful Conviction",
-    "description": "The Bharatiya Nagarik Suraksha Sanhita (BNS) retains and clarifies the right to appeal convictions and sentences to higher courts. This essential legal safeguard allows for a review of judicial decisions, ensuring that individuals have avenues to challenge perceived injustices and rectify errors, upholding the principles of fairness and due process.",
-    "url": "https://www.timesofindia.com/india/bns-right-to-appeal-criminal-convictions-explained/articleshow/98765432.cms",
-    "ipc_section": "BNS Chapter 30 (replaces CrPC Chapter XXIX)"
+    "title": "No Public Shaming: Protection Against Media Trial",
+    "description": "Accused persons have a right to a fair trial, which includes protection from premature 'media trials' that can prejudice public opinion and influence judicial proceedings. This right aims to uphold the presumption of innocence and prevent irreparable damage to reputation before guilt is established legally.",
+    "url": "https://www.livelaw.in/tags/media-trial",
+    "ipc_section": "BNS Section 295"
+  },
+  {
+    "title": "Right to Fair Hearing by an Impartial Judge",
+    "description": "Every individual involved in a criminal case has the right to a fair hearing by an impartial and independent judge. This ensures that justice is administered without bias, prejudice, or external influence, upholding the integrity of the judiciary and guaranteeing equal protection under the law for all.",
+    "url": "https://www.livelaw.in/tags/fair-hearing",
+    "ipc_section": "BNS Section 29"
+  },
+  {
+    "title": "Protection Against Defamation",
+    "description": "Indian law provides a right to protect one's reputation from defamation, which involves making false statements that harm another's good name. While freedom of speech is protected, this right balances it with the need to prevent malicious falsehoods, allowing individuals to seek legal recourse for reputational damage.",
+    "url": "https://www.livelaw.in/tags/defamation-law",
+    "ipc_section": "BNS Section 295"
+  },
+  {
+    "title": "Immunity for Judicial Officers: Protecting Impartiality",
+    "description": "Judicial officers acting in their official capacity are protected from criminal liability for acts done in good faith. This immunity ensures that judges can perform their duties impartially and without fear of harassment or retaliation, upholding the independence and sanctity of the judicial system.",
+    "url": "https://www.livelaw.in/news-updates/judicial-officer-immunity-protection-malice-supreme-court-civil-judge-236592",
+    "ipc_section": "BNS Section 35"
+  },
+  {
+    "title": "Right to Production of Witnesses",
+    "description": "The accused has the right to produce their own witnesses in court to support their defence. This fundamental right ensures a fair opportunity to present evidence and challenge the prosecution's case, balancing the scales of justice and allowing for a comprehensive examination of facts.",
+    "url": "https://www.livelaw.in/tags/production-of-witness",
+    "ipc_section": "BNS Section 29"
+  },
+  {
+    "title": "Protection Against Harassment by Public Servant",
+    "description": "Indian law criminalizes acts of public servants who abuse their power, causing injury or harassment. Citizens have the right to protection from such arbitrary and illegal actions, empowering them to hold corrupt or abusive officials accountable and ensuring governance based on rule of law.",
+    "url": "https://www.livelaw.in/tags/public-servant-misconduct",
+    "ipc_section": "BNS Section 202"
   }
 ]

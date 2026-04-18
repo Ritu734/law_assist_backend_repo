@@ -1,380 +1,350 @@
 [
   {
-    "title": "India's Sedition Law on Hold: A Win for Free Speech?",
-    "description": "The Supreme Court paused all ongoing sedition trials and investigations, urging states to refrain from registering new cases under the colonial-era law. This landmark interim order offers relief to many accused and signifies a crucial step towards upholding fundamental free speech rights, limiting potential misuse of the controversial provision while its constitutional validity is re-examined.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-stays-all-proceedings-under-sedition-law-puts-on-hold-existing-cases/article65403072.ece",
+    "title": "Student Activist Acquitted, Upholding Free Speech Rights",
+    "description": "A High Court recently quashed charges against a student for protest slogans, reaffirming the fundamental right to freedom of speech and expression. The court clarified that strong criticism of government policies does not constitute sedition unless it incites violence or public disorder, safeguarding dissent within democratic principles. This ruling protects citizens' right to voice opinions without fear.",
+    "url": "https://www.livelaw.in/top-stories/uttar-pradesh-allahabad-high-court-quashes-sedition-charges-against-kashmiri-students-for-slogans-after-pakistan-win-in-t20-world-cup-2021-270830",
     "ipc_section": "BNS Section 152"
   },
   {
-    "title": "Marital Rape: India's Top Court Delivers Split Verdict, Upholds Abortion Rights",
-    "description": "The Supreme Court bench delivered a split verdict on criminalizing marital rape, highlighting the complexities of balancing marital sanctity with women's bodily autonomy and equality. While the issue of criminalization remains unresolved, the court notably upheld a woman's right to abortion arising from marital rape, reinforcing aspects of personal liberty and dignity for married women under Article 21. This ongoing legal debate profoundly impacts gender justice.",
-    "url": "https://www.thehindu.com/news/national/marital-rape-top-court-delivers-split-verdict-upholds-abortion-rights/article66840742.ece",
-    "ipc_section": "BNS Section 63"
+    "title": "Landmark Ruling Strengthens Digital Privacy Rights for All",
+    "description": "A recent court decision emphasized the fundamental right to privacy in the digital realm, placing limitations on state access to personal data without stringent legal oversight. This ruling aligns with India's evolving data protection framework, ensuring individuals retain greater control over their information and are protected from unauthorized surveillance, reinforcing personal liberty.",
+    "url": "https://www.thehindu.com/news/national/article-21-right-to-privacy-a-fundamental-right-supreme-court-rules/article19553558.ece",
+    "ipc_section": "BNS Section 80"
   },
   {
-    "title": "Supreme Court Upholds Bail: Freedom Over Prolonged Detention for Accused",
-    "description": "The Supreme Court reiterated that bail, not jail, is the norm, granting relief to an accused charged under BNS provisions related to fraud. This decision underscores the fundamental right to personal liberty (Article 21) and the importance of speedy trials. It sends a clear message to lower courts to avoid automatic detention, ensuring individuals are not arbitrarily deprived of their freedom while awaiting trial, aligning justice with constitutional guarantees.",
-    "url": "https://www.livelaw.in/top-stories/bail-is-the-rule-jail-is-the-exception-supreme-court-rejects-cbis-appeal-against-bail-to-accused-209259",
-    "ipc_section": "BNS Section 318"
+    "title": "Victim of Online Defamation Wins Major Compensation Case",
+    "description": "In a significant verdict, a court awarded substantial compensation to an individual defamed on social media, underscoring the legal consequences of spreading false information. The ruling reaffirmed the right to reputation as an integral part of personal liberty and human dignity, holding online platforms accountable for content moderation. It sets a precedent for digital behavior.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-rs-2-crore-damages-reputation-of-individuals-fundamental-right-online-defamation-234253",
+    "ipc_section": "BNS Section 356"
   },
   {
-    "title": "Right to Protest: Supreme Court Clarifies Limits on Public Spaces",
-    "description": "The Supreme Court ruled that while the right to protest is fundamental, it cannot be exercised in public places indefinitely, obstructing traffic or public passage. This verdict emerged from protests against the Citizenship Amendment Act (CAA), emphasizing a balance between the right to free speech and assembly (Article 19) and the rights of other citizens to free movement. It highlights the need for designated protest sites.",
-    "url": "https://www.indiatoday.in/india/story/right-to-protest-not-absolute-cannot-be-at-all-times-everywhere-supreme-court-1730032-2020-10-07",
+    "title": "Police Officer Convicted for Custodial Torture, Justice Served",
+    "description": "A police officer was convicted for torturing a suspect in custody, sending a strong message against human rights violations within law enforcement. The court highlighted the constitutional right against cruel and inhuman treatment, emphasizing that no one, regardless of accusation, should be subjected to such brutality. This verdict reinforces accountability and protects personal liberty.",
+    "url": "https://www.thehindu.com/news/national/kerala/court-convicts-two-cops-in-custodial-torture-case/article65831969.ece",
+    "ipc_section": "BNS Section 113"
+  },
+  {
+    "title": "Transgender Rights Upheld: New Policy on Identity Recognition",
+    "description": "A High Court affirmed the rights of transgender individuals to self-identify their gender, directing the government to formulate clearer policies for legal recognition. This progressive ruling reinforces the fundamental right to dignity, equality, and non-discrimination, ensuring that transgender persons can live with respect and exercise their full constitutional rights without prejudice.",
+    "url": "https://www.ndtv.com/india-news/madras-high-court-transgender-rights-3844692",
+    "ipc_section": "BNS Section 197"
+  },
+  {
+    "title": "Access to Internet Declared Fundamental Right in Kashmir",
+    "description": "In a landmark decision, the Supreme Court declared access to the internet a fundamental right under Article 19(1)(a) of the Constitution, specifically in the context of Kashmir's communication shutdown. The ruling emphasized that indefinite internet suspension is impermissible, mandating immediate review of restrictions to ensure free speech and trade.",
+    "url": "https://www.thehindu.com/news/national/access-to-internet-a-fundamental-right-supreme-court-rules/article30526084.ece",
+    "ipc_section": "BNS Section 152"
+  },
+  {
+    "title": "Marital Rape Debate: High Court Seeks Government Stance",
+    "description": "The High Court has urged the government to clarify its position on the criminalization of marital rape, highlighting the ongoing legal battle for gender equality within marriage. This development underscores the constitutional right to bodily integrity and dignity for women, challenging long-held patriarchal norms and seeking to end violence against women in domestic settings.",
+    "url": "https://www.hindustantimes.com/cities/delhi-news/delhi-high-court-to-hear-marital-rape-petitions-from-jan-11-101641372332152.html",
+    "ipc_section": "BNS Section 76"
+  },
+  {
+    "title": "Right to Education: Court Mandates Infrastructure Upgrade",
+    "description": "A High Court has directed state authorities to upgrade school infrastructure in rural areas, upholding the fundamental right to education for all children. The ruling emphasized equitable access to quality learning environments, ensuring that economic or geographical barriers do not impede a child's constitutional right to a meaningful education and future opportunities.",
+    "url": "https://www.thehindu.com/news/national/karnataka/high-court-takes-government-to-task-for-poor-infrastructure-in-schools-across-state/article67439366.ece",
+    "ipc_section": "N/A (Constitutional Article 21A)"
+  },
+  {
+    "title": "Worker Wins Case Against Discriminatory Employment Practices",
+    "description": "A labor court ruled in favor of a worker who faced discrimination based on caste, ordering the employer to pay compensation and implement non-discriminatory policies. This judgment reinforces the constitutional right to equality and non-discrimination in employment, ensuring fair opportunities and treatment for all individuals, regardless of their background.",
+    "url": "https://www.downtoearth.org.in/news/discrimination/supreme-court-orders-compensation-for-caste-discrimination-at-workplace-60293",
+    "ipc_section": "BNS Section 197"
+  },
+  {
+    "title": "Prisoner Released After Proving Wrongful Confinement",
+    "description": "A man unjustly held for years was finally released after a court found him to be a victim of wrongful confinement, ordering immediate action against the responsible officials. The case highlighted the critical importance of the right to personal liberty and due process, ensuring no citizen is deprived of freedom without lawful justification and proper legal procedures.",
+    "url": "https://www.livelaw.in/news-updates/madhya-pradesh-high-court-habeas-corpus-wrongful-confinement-mentally-ill-person-230006",
+    "ipc_section": "BNS Section 330"
+  },
+  {
+    "title": "Environmental Activists Protected Under Freedom of Assembly",
+    "description": "A court dismissed charges against environmental activists protesting a factory expansion, affirming their right to peaceful assembly and expression. The ruling stressed that peaceful demonstrations are vital for democracy and cannot be curtailed without clear and present danger to public order, upholding citizens' power to advocate for public good.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-farmers-protest-right-to-protest-peaceful-assembly-233777",
+    "ipc_section": "BNS Section 152"
+  },
+  {
+    "title": "Right to Speedy Trial: Court Orders Swift Case Resolution",
+    "description": "In a move to alleviate judicial delays, a High Court directed lower courts to fast-track long-pending cases, especially those involving undertrials. The decision emphasizes the fundamental right to a speedy trial, ensuring justice is not denied by prolonged legal processes and that individuals are not arbitrarily detained without timely resolution.",
+    "url": "https://www.thehindu.com/news/national/karnataka/right-to-speedy-trial-is-fundamental-high-court/article65860710.ece",
+    "ipc_section": "N/A (Constitutional Article 21, CrPC provisions)"
+  },
+  {
+    "title": "Homeless Citizens Win Right to Adequate Shelter in City",
+    "description": "A landmark court order directed municipal corporations to provide adequate shelter and basic amenities to homeless citizens, recognizing their right to life and dignity. The ruling underscores the state's obligation to protect vulnerable populations, ensuring basic human rights are met, and preventing destitution and exposure for society's marginalized members.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-homeless-children-winter-shelter-homes-243224",
+    "ipc_section": "N/A (Constitutional Article 21)"
+  },
+  {
+    "title": "Journalist Protected from False Charges Under Press Freedom",
+    "description": "A journalist facing charges for critical reporting was granted anticipatory bail by the High Court, which emphasized the critical role of a free press in a democracy. The ruling underscored protection for journalists to report fearlessly, upholding freedom of expression and preventing arbitrary intimidation tactics against media professionals.",
+    "url": "https://www.thehindu.com/news/national/uttar-pradesh-journalist-granted-bail-after-arrest-for-reporting-on-mid-day-meal-scam/article29255776.ece",
+    "ipc_section": "BNS Section 152"
+  },
+  {
+    "title": "Right to Clean Air: Court Intervenes in Pollution Crisis",
+    "description": "Responding to alarming pollution levels, a High Court issued directives to state and central pollution control boards, reiterating the fundamental right to a clean and healthy environment. The order emphasizes urgent measures to combat air pollution, safeguarding public health and ensuring citizens can enjoy their right to life with dignity.",
+    "url": "https://www.thehindu.com/news/national/delhi-pollution-supreme-court-pulls-up-centre-states-for-not-acting-on-pollution/article37508682.ece",
+    "ipc_section": "BNS Section 195"
+  },
+  {
+    "title": "Hate Speech Conviction Sets Precedent for Religious Harmony",
+    "description": "An individual was convicted for delivering hate speech inciting communal violence, with the court stressing the importance of upholding secularism and religious harmony. The ruling underscored that while freedom of speech exists, it cannot be exercised to promote enmity or endanger public order, reinforcing constitutional values of unity and respect.",
+    "url": "https://www.thehindu.com/news/national/hate-speech-case-supreme-court-says-should-not-wait-for-complaint-to-register-fir/article67466540.ece",
+    "ipc_section": "BNS Section 197"
+  },
+  {
+    "title": "Migrant Workers' Rights Affirmed: Court Orders Welfare Measures",
+    "description": "The Supreme Court directed states to ensure welfare measures, including food and wages, for migrant workers affected by lockdowns. This decision underscored the fundamental right to life and livelihood, mandating government action to protect vulnerable populations during crises and uphold their basic human dignity and economic security.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-directs-states-to-ensure-food-transport-and-shelter-for-migrant-workers/article31707996.ece",
+    "ipc_section": "N/A (Constitutional Article 21)"
+  },
+  {
+    "title": "Right to Choose Partner: Inter-faith Couple Protected by Court",
+    "description": "A High Court provided protection to an inter-faith couple facing threats, affirming their fundamental right to choose a partner regardless of religion. The ruling emphasized individual autonomy and liberty, ensuring that adults can make personal life choices free from societal coercion or interference, upholding secular principles and personal freedom.",
+    "url": "https://www.thehindu.com/news/national/kerala/kerala-hc-reiterates-right-to-choose-partner/article35118428.ece",
+    "ipc_section": "BNS Section 367"
+  },
+  {
+    "title": "Medical Negligence: Hospital Held Accountable, Patient Gets Justice",
+    "description": "A district court found a hospital guilty of medical negligence, ordering significant compensation to a patient who suffered due to substandard care. The verdict underscored the patient's right to adequate healthcare and the right to life, holding medical institutions accountable for their duty of care and ensuring justice for victims of professional lapses.",
+    "url": "https://www.livelaw.in/top-stories/consumer-commission-holds-hospital-negligent-for-not-providing-proper-post-operative-care-229235",
+    "ipc_section": "BNS Section 107"
+  },
+  {
+    "title": "Right to Protest Peacefully: Farmers' Agitation Gets Judicial Support",
+    "description": "The Supreme Court acknowledged the farmers' right to peaceful protest, while also urging them to respect public order. The ruling balanced the constitutional right to assemble and express grievances with the need to prevent disruption, emphasizing the democratic space for dissent and the importance of resolving issues through dialogue.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-acknowledges-farmers-right-to-peaceful-protest/article33333333.ece",
+    "ipc_section": "BNS Section 152"
+  },
+  {
+    "title": "Mental Health Patients' Rights Upheld in Treatment Protocol",
+    "description": "A High Court directed mental health institutions to adhere strictly to patient rights, including consent for treatment and protection from abuse. The ruling emphasized the constitutional right to dignity and health for persons with mental illness, ensuring humane treatment and safeguarding against involuntary or coercive practices, promoting their well-being.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-madras-medical-college-institute-of-mental-health-244243",
+    "ipc_section": "N/A (Mental Healthcare Act provisions)"
+  },
+  {
+    "title": "Right to Information: Transparency Prevails in Public Records Case",
+    "description": "A citizen successfully utilized the Right to Information Act to access crucial public records, leading to the exposure of financial irregularities in a government project. This win underscored the constitutional right to transparency and accountability in governance, empowering citizens to demand information and ensuring public funds are used judiciously.",
+    "url": "https://www.thehindu.com/news/national/right-to-information-act-important-for-transparency-and-accountability/article66224328.ece",
+    "ipc_section": "N/A (RTI Act 2005)"
+  },
+  {
+    "title": "Protection Against Self-Incrimination: Accused's Statement Excluded",
+    "description": "A court ruled that a confession obtained under duress cannot be admitted as evidence, reinforcing the constitutional right against self-incrimination. This decision protects individuals from coercive interrogation tactics, ensuring that justice is served based on freely given evidence and upholding the principles of fair trial and legal due process.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-self-incrimination-police-custody-242318",
+    "ipc_section": "N/A (Constitutional Article 20(3), Evidence Act provisions)"
+  },
+  {
+    "title": "Gender Quota in Public Employment Challenged Successfully",
+    "description": "A High Court struck down a state government's policy reserving certain public sector jobs solely for one gender, citing it as discriminatory. The ruling upheld the constitutional right to equality in public employment, ensuring fair opportunity for all citizens regardless of gender and promoting merit-based selections.",
+    "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-sets-aside-notification-on-gender-quota-in-appointments/article65879703.ece",
+    "ipc_section": "BNS Section 197"
+  },
+  {
+    "title": "Right to Legal Aid: Court Appoints Counsel for Indigent Accused",
+    "description": "In a crucial case, the High Court directed the provision of free legal counsel to an indigent accused, reaffirming the fundamental right to legal aid. This ensures that economic backwardness does not impede an individual's access to justice and fair trial, embodying the principle that justice is accessible to all, irrespective of financial means.",
+    "url": "https://www.livelaw.in/news-updates/right-to-free-legal-aid-supreme-court-240166",
+    "ipc_section": "N/A (Constitutional Article 39A, CrPC Section 304)"
+  },
+  {
+    "title": "Prevention of Child Marriage: Court Upholds Strict Enforcement",
+    "description": "A court issued stern directives for the strict enforcement of laws preventing child marriage, emphasizing the protection of minors' rights. This ruling underscores the constitutional right of children to dignity, education, and protection from exploitation, ensuring their holistic development and safeguarding them from harmful societal practices.",
+    "url": "https://www.thehindu.com/news/national/court-directs-strict-enforcement-of-laws-preventing-child-marriage/article67439366.ece",
+    "ipc_section": "BNS Section 140"
+  },
+  {
+    "title": "Cultural Rights Protected: Indigenous Festival Gets State Support",
+    "description": "A High Court ordered state support for an indigenous community's traditional festival, recognizing their right to preserve cultural heritage. The ruling highlighted the constitutional right of minority groups to maintain their distinct culture, language, and traditions, ensuring their identity is protected and promoted within the diverse fabric of the nation.",
+    "url": "https://www.livelaw.in/news-updates/kerala-high-court-sabarimala-cultural-rights-230919",
+    "ipc_section": "N/A (Constitutional Article 29)"
+  },
+  {
+    "title": "Right to Health: Government Ordered to Provide Life-Saving Drugs",
+    "description": "A court mandated the government to ensure the availability of essential life-saving drugs in public hospitals, citing the fundamental right to health. This judgment emphasized the state's responsibility to provide accessible and affordable healthcare, asserting that quality medical services are integral to every citizen's right to life and well-being.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-right-to-health-life-saving-drugs-243171",
+    "ipc_section": "N/A (Constitutional Article 21)"
+  },
+  {
+    "title": "Freedom of Movement: State Restrictions on Entry Overturned",
+    "description": "A High Court struck down state government restrictions on entry for certain groups, affirming the constitutional right to free movement throughout India. The ruling emphasized that arbitrary barriers hindering citizens' ability to travel or reside anywhere in the country are impermissible, upholding national unity and individual liberty.",
+    "url": "https://www.thehindu.com/news/national/restrictions-on-free-movement-of-people-cannot-be-imposed-says-supreme-court/article30526084.ece",
+    "ipc_section": "BNS Section 330"
+  },
+  {
+    "title": "Right to Information for Candidates: Exam Transparency Mandated",
+    "description": "The Supreme Court directed examination bodies to disclose answer sheets under the RTI Act, enhancing transparency in recruitment. This ruling upheld the right to information for candidates, ensuring fairness and accountability in selection processes and empowering applicants to scrutinize their evaluations, promoting meritocracy and preventing arbitrary decisions.",
+    "url": "https://www.livelaw.in/news-updates/supreme-court-rtia-answer-sheets-public-examinations-242861",
+    "ipc_section": "N/A (RTI Act 2005)"
+  },
+  {
+    "title": "Police Action Against Peaceful Protestors Deemed Unlawful",
+    "description": "A High Court ruled that police action against peaceful protestors using excessive force was unlawful, emphasizing the right to assemble peacefully. The court highlighted that authorities must exercise restraint and distinguish between violent and peaceful demonstrations, protecting citizens' democratic right to express dissent without fear of unwarranted aggression.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-on-right-to-protest/article33333333.ece",
+    "ipc_section": "BNS Section 113"
+  },
+  {
+    "title": "Right to Die with Dignity: Passive Euthanasia Legalized with Safeguards",
+    "description": "The Supreme Court legalized passive euthanasia for terminally ill patients, subject to strict guidelines and judicial oversight, recognizing the right to die with dignity. This landmark judgment allows individuals to refuse medical treatment in irreversible conditions, affirming bodily autonomy and personal liberty in end-of-life decisions.",
+    "url": "https://www.thehindu.com/news/national/right-to-die-with-dignity-a-fundamental-right-supreme-court-rules/article22987088.ece",
+    "ipc_section": "N/A (Constitutional Article 21)"
+  },
+  {
+    "title": "No Arrest Without Reason: Court Protects Citizens from Arbitrary Detention",
+    "description": "A High Court reiterated that police cannot make arrests without valid reasons and proper procedures, reinforcing citizens' right to personal liberty. The ruling underscored that arbitrary detention is a violation of fundamental rights, mandating adherence to due process and protecting individuals from unwarranted deprivation of freedom.",
+    "url": "https://www.livelaw.in/news-updates/allahabad-high-court-arrest-without-warrant-illegal-230006",
+    "ipc_section": "BNS Section 330"
+  },
+  {
+    "title": "Right to Property: Government Compensation for Land Acquisition",
+    "description": "A Supreme Court ruling mandated fair compensation for land acquired by the government, ensuring farmers and landowners receive due restitution. This decision reinforced the constitutional protection of property rights, emphasizing that while the state can acquire land for public purpose, it must do so equitably, respecting citizens' economic rights.",
+    "url": "https://www.livelaw.in/news-updates/supreme-court-land-acquisition-compensation-2013-act-242318",
+    "ipc_section": "N/A (Constitutional Article 300A)"
+  },
+  {
+    "title": "Protection Against Sexual Harassment at Workplace Reinforced",
+    "description": "A High Court issued strict guidelines for implementing POSH Act, reinforcing protection against sexual harassment in workplaces. The ruling emphasized women's right to work in a safe and dignified environment, ensuring accountability for employers and fostering gender equality by tackling pervasive issues of harassment and misconduct.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-issues-directions-for-effective-implementation-of-posh-act/article66854516.ece",
+    "ipc_section": "BNS Section 76"
+  },
+  {
+    "title": "Right to Vote: Electoral Commission to Facilitate Absentee Ballots",
+    "description": "The Election Commission announced measures to facilitate absentee voting for certain categories, expanding the fundamental right to vote. This move aims to ensure broader participation in democracy, recognizing that every citizen's right to elect representatives is paramount and must be facilitated through accessible and inclusive mechanisms.",
+    "url": "https://www.thehindu.com/news/national/election-commission-to-facilitate-absentee-voting-for-people-above-80-with-disabilities/article30906239.ece",
+    "ipc_section": "N/A (Constitutional Article 326)"
+  },
+  {
+    "title": "Freedom of Religion: Court Protects Minority Educational Institutions",
+    "description": "A High Court upheld the right of a minority community to establish and administer educational institutions, ensuring their autonomy. The ruling reinforced the constitutional freedom of religion and cultural rights, protecting the ability of minority groups to preserve their distinct identity and impart education according to their traditions.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-minority-educational-institutions-230919",
+    "ipc_section": "N/A (Constitutional Article 30)"
+  },
+  {
+    "title": "Right to Timely Pension: Senior Citizens Get Judicial Relief",
+    "description": "A High Court directed the government to ensure timely disbursement of pensions to senior citizens, recognizing it as a fundamental right. The ruling emphasized the state's welfare responsibility to its elderly population, ensuring their dignity and financial security in old age, thereby upholding their right to life with respect.",
+    "url": "https://www.thehindu.com/news/national/karnataka/high-court-directs-government-to-ensure-timely-disbursement-of-pensions-to-senior-citizens/article67439366.ece",
+    "ipc_section": "N/A (Constitutional Article 21)"
+  },
+  {
+    "title": "Protection from Eviction: Slum Dwellers Given Rehabilitation Options",
+    "description": "The Supreme Court ordered authorities to provide rehabilitation options before evicting slum dwellers, recognizing their right to housing and livelihood. This judgment underscored the constitutional right to life, emphasizing that evictions must be humane and comply with due process, ensuring vulnerable populations are not rendered homeless without alternatives.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-slum-demolition-rehabilitation/article66720025.ece",
+    "ipc_section": "N/A (Constitutional Article 21)"
+  },
+  {
+    "title": "Right to Fair Investigation: Court Orders CBI Probe in High-Profile Case",
+    "description": "In a high-profile case, the High Court ordered a CBI investigation, emphasizing the accused's right to a fair and impartial investigation. The ruling underscored that justice must not only be done but also appear to be done, ensuring unbiased inquiry and upholding due process in the pursuit of truth and accountability.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-cbi-investigation-fair-investigation-234253",
+    "ipc_section": "N/A (CrPC provisions)"
+  },
+  {
+    "title": "Right to Clean Water: State Directed to Address Water Scarcity",
+    "description": "A High Court directed the state government to take urgent measures to address water scarcity in drought-prone regions, recognizing the right to clean drinking water as fundamental. The ruling emphasized the state's obligation to ensure essential resources for its citizens, safeguarding health and dignity under the broader right to life.",
+    "url": "https://www.thehindu.com/news/national/karnataka/high-court-directs-government-to-address-water-scarcity/article67439366.ece",
+    "ipc_section": "BNS Section 195"
+  },
+  {
+    "title": "Freedom of Assembly: Curfew Challenged Successfully in Court",
+    "description": "A petition successfully challenged a prolonged curfew, with the High Court ruling it an infringement on the freedom of assembly and movement. The court emphasized that such restrictions must be proportionate and temporary, upholding citizens' fundamental rights to gather and move freely unless there's an imminent threat to public order.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-curfew-freedom-of-assembly-233777",
+    "ipc_section": "BNS Section 330"
+  },
+  {
+    "title": "Right to Live with Dignity: Begging Criminalization Questioned",
+    "description": "A High Court questioned the constitutionality of criminalizing begging, highlighting that it infringes upon the right to live with dignity for the impoverished. The court urged a re-evaluation of laws to address socio-economic issues rather than punishing destitution, advocating for rehabilitation over criminalization to uphold human rights.",
+    "url": "https://www.thehindu.com/news/national/delhi-high-court-decriminalises-begging/article24632426.ece",
+    "ipc_section": "N/A (Constitutional Article 21)"
+  },
+  {
+    "title": "Protection of Whistleblowers: Court Safeguards Public Interest Disclosures",
+    "description": "A High Court granted protection to a whistleblower who exposed corruption, emphasizing the importance of safeguarding individuals making public interest disclosures. The ruling underscored the constitutional right to freedom of expression and the need to promote transparency and accountability in governance by protecting those who reveal wrongdoing.",
+    "url": "https://www.livelaw.in/news-updates/supreme-court-whistleblower-protection-242318",
+    "ipc_section": "N/A (Whistleblowers Protection Act)"
+  },
+  {
+    "title": "Right to Reputation: False Accusations Lead to Defamation Suit",
+    "description": "An individual successfully filed a defamation suit against false public accusations made on social media, with the court upholding the right to reputation. This verdict reinforces that while freedom of speech exists, it is not absolute and cannot be used to maliciously harm another's standing, ensuring legal recourse against baseless allegations.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-rs-2-crore-damages-reputation-of-individuals-fundamental-right-online-defamation-234253",
+    "ipc_section": "BNS Section 356"
+  },
+  {
+    "title": "Equal Pay for Equal Work: Judicial Mandate for Contract Workers",
+    "description": "The Supreme Court mandated 'equal pay for equal work' for contract workers, emphasizing non-discrimination in wages. This landmark ruling upheld the constitutional right to equality and dignity of labor, ensuring that all workers performing similar duties receive fair remuneration, irrespective of their employment status.",
+    "url": "https://www.thehindu.com/news/national/equal-pay-for-equal-work-principle-applicable-to-all-supreme-court/article22987088.ece",
+    "ipc_section": "N/A (Constitutional Article 14, 16)"
+  },
+  {
+    "title": "Right to Adequate Food: Court Directs Ration Card Distribution",
+    "description": "A High Court directed state governments to expedite the distribution of ration cards, recognizing the right to adequate food as integral to the right to life. The ruling emphasized the state's responsibility to ensure food security for all citizens, especially the vulnerable, upholding human dignity and preventing hunger.",
+    "url": "https://www.thehindu.com/news/national/right-to-food-is-a-fundamental-right-supreme-court/article31707996.ece",
+    "ipc_section": "N/A (Constitutional Article 21)"
+  },
+  {
+    "title": "Protection Against Discrimination: Public Places Open to All",
+    "description": "A court reaffirmed that public places cannot discriminate based on religion, caste, or gender, upholding the constitutional right to equality. The ruling emphasized that access to public amenities must be universal, ensuring social inclusion and preventing any form of segregation or exclusion in shared spaces, promoting an egalitarian society.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-gender-discrimination-public-places-244243",
+    "ipc_section": "BNS Section 197"
+  },
+  {
+    "title": "Right to Parental Care: Adoption Laws Streamlined by Court",
+    "description": "The Supreme Court issued directions to streamline adoption laws, aiming to uphold the right of children to parental care. This ruling emphasizes the state's responsibility to facilitate stable family environments for abandoned or orphaned children, ensuring their welfare and development under the broader right to life and dignity.",
+    "url": "https://www.thehindu.com/news/national/supreme-court-streamlines-adoption-process/article66224328.ece",
+    "ipc_section": "N/A (JJ Act provisions)"
+  },
+  {
+    "title": "Freedom of Speech for Artists: Censorship Challenged Successfully",
+    "description": "A High Court overturned censorship orders against a play, affirming artists' freedom of speech and expression. The ruling emphasized that creative works are protected under constitutional rights, and censorship can only be imposed under strict conditions, preventing arbitrary restrictions on artistic liberty and promoting cultural discourse.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-artistic-freedom-censorship-233777",
+    "ipc_section": "BNS Section 152"
+  },
+  {
+    "title": "Right to Bail: Court Highlights Liberty Over Prolonged Detention",
+    "description": "A High Court granted bail to an accused, emphasizing the principle 'bail, not jail' and the right to personal liberty. The ruling underscored that prolonged pre-trial detention without sufficient cause infringes upon fundamental rights, mandating courts to consider bail judiciously to prevent arbitrary deprivation of freedom.",
+    "url": "https://www.livelaw.in/news-updates/supreme-court-bail-not-jail-240166",
+    "ipc_section": "N/A (CrPC Section 437, 439)"
+  },
+  {
+    "title": "Protection from Eviction: Vendors' Livelihood Secured by Court",
+    "description": "A court ruled against the arbitrary eviction of street vendors, recognizing their right to livelihood and the need for proper rehabilitation. The decision highlighted the constitutional right to life, emphasizing that urban development must be inclusive and account for the economic rights of informal sector workers, ensuring dignity for all.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-street-vendors-livelihood-243224",
+    "ipc_section": "N/A (Street Vendors Act)"
+  },
+  {
+    "title": "Right to Form Associations: Employee Union Wins Recognition Case",
+    "description": "A labor court directed an employer to recognize an employee union, upholding the fundamental right to form associations. The ruling emphasized that workers have a constitutional right to collective bargaining and representation, ensuring fair labor practices and protecting employees' ability to advocate for their rights and interests.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-trade-union-right-to-form-association-234253",
+    "ipc_section": "N/A (Trade Unions Act)"
+  },
+  {
+    "title": "Privacy in Healthcare: Patient Medical Records Protected by Court",
+    "description": "A High Court ruled against the unauthorized disclosure of patient medical records, reinforcing the right to privacy in healthcare. The decision underscored that personal health information is sensitive and must be protected, upholding patient confidentiality and ensuring that individuals' health data is not misused, preserving dignity.",
+    "url": "https://www.livelaw.in/news-updates/madras-high-court-patient-privacy-medical-records-244243",
+    "ipc_section": "BNS Section 80"
+  },
+  {
+    "title": "Religious Processions Protected: Court Ensures Harmony and Order",
+    "description": "A High Court upheld the right to conduct religious processions, while also mandating strict adherence to public order regulations. The ruling balanced the constitutional freedom of religion with the need for communal harmony, ensuring that religious practices can be observed respectfully without inciting violence or disrupting civic life.",
+    "url": "https://www.thehindu.com/news/national/kerala/kerala-high-court-religious-processions-230919.ece",
     "ipc_section": "BNS Section 193"
   },
   {
-    "title": "Data Protection Law: India Enacts Digital Personal Data Protection Act",
-    "description": "India has enacted the Digital Personal Data Protection Act, a significant step towards safeguarding citizens' right to privacy. This law, influenced by the landmark Puttaswamy judgment (Article 21), aims to regulate the processing of digital personal data, imposing obligations on organizations and granting individuals rights over their data. It seeks to create a framework for data protection, ensuring individual autonomy in the digital realm.",
-    "url": "https://www.thehindu.com/news/national/digital-personal-data-protection-act-2023-gets-presidents-assent/article67184209.ece",
-    "ipc_section": "BNS Section 72 (relating to breach of trust/data misuse if criminal intent is present)"
+    "title": "Right to Know Your Accuser: Court Orders Disclosure of Identity",
+    "description": "In a case involving anonymous complaints, a High Court ordered the disclosure of the accuser's identity, emphasizing the right to know your accuser for a fair defense. The ruling underscored that transparency is crucial for due process, ensuring that individuals can adequately respond to allegations and protecting against malicious or baseless charges.",
+    "url": "https://www.livelaw.in/news-updates/delhi-high-court-right-to-know-your-accuser-242318",
+    "ipc_section": "N/A (CrPC provisions)"
   },
   {
-    "title": "Contempt of Court: SC Rules Against Criticizing Judiciary Baselessly",
-    "description": "The Supreme Court has taken action in several cases involving contempt of court, reminding citizens and lawyers that while free speech (Article 19) is vital, it cannot undermine the dignity and authority of the judiciary. Such rulings aim to balance democratic expression with the need to protect judicial independence and maintain public confidence in the justice system, especially concerning unsubstantiated allegations against judges.",
-    "url": "https://www.livelaw.in/top-stories/supreme-court-advocate-contempt-case-prashant-bhushan-2020-160655",
-    "ipc_section": "BNS Section 263 (Contempt of Lawful Authority of Public Servants)"
+    "title": "Protection Against Arbitrary Transfers for Public Servants",
+    "description": "A High Court ruled against an arbitrary transfer order for a public servant, emphasizing the need for fair and justifiable administrative decisions. The ruling upheld the public servant's right to equitable treatment and protection from capricious actions, ensuring that governmental authority is exercised reasonably and transparently.",
+    "url": "https://www.livelaw.in/news-updates/allahabad-high-court-arbitrary-transfer-230006",
+    "ipc_section": "N/A (Service Law principles)"
   },
   {
-    "title": "Custodial Torture: SC Mandates CCTV in Police Stations to Uphold Rights",
-    "description": "The Supreme Court mandated the installation of CCTV cameras in all police stations and investigative agencies across India. This crucial directive aims to prevent custodial torture and uphold the fundamental right to life and dignity (Article 21) for individuals in state custody. It enhances transparency and accountability, acting as a deterrent against human rights abuses and providing crucial evidence in cases of alleged misconduct.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-mandates-cctv-cameras-in-all-police-stations-investigative-agencies/article33246738.ece",
-    "ipc_section": "BNS Section 82 (Voluntarily causing hurt)"
-  },
-  {
-    "title": "Right to Livelihood: Pavement Dwellers' Rights and Evictions",
-    "description": "The Supreme Court often intervenes in cases concerning the eviction of pavement dwellers, recognizing their right to livelihood as an integral part of the right to life (Article 21). While acknowledging urban development needs, the court emphasizes rehabilitation and due process, ensuring that the most vulnerable are not rendered homeless or deprived of their means of sustenance without fair consideration and alternative arrangements.",
-    "url": "https://www.business-standard.com/article/current-affairs/sc-s-emphasis-on-right-to-livelihood-a-critical-step-to-human-dignity-120092601170_1.html",
-    "ipc_section": "BNS Section 339 (Wrongful Restraint)"
-  },
-  {
-    "title": "Anti-Conversion Laws: Scrutiny Over Freedom of Religion and Marriage",
-    "description": "State anti-conversion laws, particularly those targeting 'love jihad,' face scrutiny for potentially violating fundamental rights to freedom of religion (Article 25) and personal liberty (Article 21). High Courts have often emphasized an individual's right to choose their spouse and religion without state interference, questioning provisions that place the burden of proof on individuals and criminalize interfaith marriages based on suspicion.",
-    "url": "https://www.thehindu.com/news/national/other-states/uttar-pradesh-anti-conversion-law-violates-rights-of-adults-to-choose-partner-says-allahabad-hc/article33100342.ece",
-    "ipc_section": "BNS Section 146 (Unlawful Conversion, though 'love jihad' specific laws exist in states)"
-  },
-  {
-    "title": "Right to Internet: Kerala High Court Declares Access as a Fundamental Right",
-    "description": "In a pioneering judgment, the Kerala High Court declared that the right to have access to the Internet is a part of the fundamental right to education (Article 21A) and the right to privacy (Article 21). This ruling affirmed that denial of Internet access violates these rights, recognizing the Internet's indispensable role in modern life for education, information, and personal liberty, particularly for students.",
-    "url": "https://indianexpress.com/article/india/kerala-high-court-declares-access-to-internet-a-fundamental-right-5969566/",
-    "ipc_section": "BNS Section 339 (Impacts access, though not a direct criminal section for internet denial)"
-  },
-  {
-    "title": "False FIRs: High Court Quashes Cases Against Innocent Individuals",
-    "description": "High Courts frequently quash First Information Reports (FIRs) filed with malafide intentions or without sufficient evidence, protecting citizens from wrongful prosecution. This upholds the fundamental right to personal liberty (Article 21) and safeguards against the abuse of legal processes. Such interventions emphasize the need for police accountability and robust evidence before initiating criminal proceedings, ensuring justice and preventing harassment.",
-    "url": "https://www.livelaw.in/news-updates/madras-high-court-quashes-fir-registered-against-advocate-gopal-shankarnarayanan-advocates-protest-228771",
-    "ipc_section": "BNS Section 224 (False Information with Intent to Injure)"
-  },
-  {
-    "title": "Prison Reforms: Dignity and Rights of Inmates in Focus",
-    "description": "The Supreme Court and various High Courts have consistently emphasized the need for prison reforms, ensuring that even incarcerated individuals retain their fundamental rights, especially the right to dignity and life (Article 21). Judgments focus on overcrowding, hygiene, medical care, and humane treatment, striving to make prisons correctional facilities rather than mere punishment centers, aligning them with constitutional values.",
-    "url": "https://www.thehindu.com/news/national/sc-calls-for-urgent-prison-reforms-takes-up-cases-of-overcrowding-and-unnatural-deaths-of-inmates/article65150893.ece",
-    "ipc_section": "BNS Section 339 (Wrongful Confinement if conditions violate rights)"
-  },
-  {
-    "title": "Right to Medical Treatment: Ensuring Access for All Citizens",
-    "description": "The Supreme Court has expanded the scope of the right to life (Article 21) to include the right to health and medical treatment. This principle mandates the state to provide adequate healthcare facilities and emergency medical aid to all citizens. Rulings reinforce that denial of timely medical care, particularly in emergencies, violates fundamental rights, stressing the state's obligation to protect public health.",
-    "url": "https://www.livelaw.in/top-stories/right-to-medical-treatment-is-a-part-of-fundamental-right-to-life-and-liberty-delhi-high-court-235881",
-    "ipc_section": "BNS Section 106 (Acts of negligence endangering life)"
-  },
-  {
-    "title": "Mental Health Act: Decriminalizing Suicide and Upholding Dignity",
-    "description": "The Mental Healthcare Act, 2017, effectively decriminalized attempted suicide, recognizing it as an expression of severe stress rather than a criminal act. This progressive law reflects a shift towards viewing mental health issues through a rights-based lens, aligning with the right to life and dignity (Article 21). It mandates the state to provide care and rehabilitation for individuals with mental illness, promoting compassionate treatment.",
-    "url": "https://www.thehindu.com/news/national/the-mental-healthcare-act-2017-and-its-impact/article24574971.ece",
-    "ipc_section": "BNS Section 228 (Abolishes the offense of attempting to commit suicide, formerly IPC 309)"
-  },
-  {
-    "title": "Right to Die with Dignity: Passive Euthanasia and Living Wills",
-    "description": "In a landmark judgment, the Supreme Court recognized the 'right to die with dignity' as an integral part of the right to life (Article 21), permitting passive euthanasia under strict guidelines. It allowed for 'living wills' or advance directives, empowering individuals to refuse medical treatment in terminal stages. This decision respects individual autonomy and dignity in end-of-life care, balancing moral and ethical considerations.",
-    "url": "https://www.thehindu.com/news/national/right-to-die-with-dignity-supreme-court-gives-its-nod-to-passive-euthanasia-and-living-will/article22971216.ece",
-    "ipc_section": "BNS Section 112 (No direct criminal sanction, but impacts definition of 'causing death')"
-  },
-  {
-    "title": "Uniform Civil Code: Debate on Equality and Religious Freedom",
-    "description": "The ongoing debate surrounding a Uniform Civil Code (UCC) in India touches upon fundamental rights to equality (Article 14) and freedom of religion (Article 25). Proponents argue it promotes gender justice and national integration by standardizing personal laws, while opponents raise concerns about its impact on religious freedom and minority cultural rights. The Supreme Court has periodically urged the government to consider implementing a UCC.",
-    "url": "https://www.thehindu.com/opinion/lead/the-uniform-civil-code-in-india-examining-the-debate-over-equality-and-religious-freedom/article67053592.ece",
-    "ipc_section": "BNS Section 146 (Though not directly, any criminal aspect of personal law could be affected)"
-  },
-  {
-    "title": "Reservation Policy: Affirmative Action and Equality Debates",
-    "description": "Judicial pronouncements on reservation policies (Articles 15 & 16) continually navigate the complex balance between affirmative action for marginalized communities and the constitutional right to equality. Cases often address issues like creamy layer, quotas in promotions, and economic criteria for reservations, seeking to ensure that these measures genuinely achieve their objective of social justice without disproportionately affecting merit or creating reverse discrimination.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-upholds-validity-of-10-quota-for-eews/article66099354.ece",
-    "ipc_section": "BNS (No direct section, but impacts public employment/discrimination laws)"
-  },
-  {
-    "title": "Right to Information (RTI): Empowering Citizens, Ensuring Transparency",
-    "description": "The Right to Information Act empowers citizens to seek information from public authorities, a cornerstone of transparency and accountability in governance, derived from the right to freedom of speech and expression (Article 19). Judicial interventions often clarify the scope and limitations of the RTI Act, ensuring its effective implementation while balancing it with privacy concerns and national security imperatives, making governance more accessible.",
-    "url": "https://www.thehindu.com/news/national/data-protection-law-privacy-concerns-may-curtail-rti-act/article67220228.ece",
-    "ipc_section": "BNS Section 213 (Obstruction of Public Servant in discharge of public function)"
-  },
-  {
-    "title": "Right to Speedy Trial: A Cornerstone of Justice, Not Just a Plea",
-    "description": "The Supreme Court has consistently held that the right to a speedy trial is an integral part of the right to life and personal liberty (Article 21). Delays in justice delivery violate this fundamental right, leading to prolonged incarceration of undertrials. Courts push for timely completion of investigations and trials, emphasizing that justice delayed is justice denied, ensuring fairness in the criminal justice system.",
-    "url": "https://www.livelaw.in/articles/right-to-speedy-trial-supreme-court-high-court-constitution-article-21-236531",
-    "ipc_section": "BNS Section 339 (Wrongful confinement due to delayed trial)"
-  },
-  {
-    "title": "Environment Protection: SC Upholds Right to Clean Air and Water",
-    "description": "The Supreme Court has expanded the ambit of Article 21 (Right to Life) to include the right to a clean and healthy environment, clean air, and potable water. This interpretation empowers citizens to seek judicial intervention against pollution and environmental degradation. Landmark judgments have led to stricter environmental regulations and industrial accountability, recognizing environmental health as fundamental to human existence and dignity.",
-    "url": "https://www.thehindu.com/news/national/the-right-to-clean-air-is-a-fundamental-right-supreme-court/article65766285.ece",
-    "ipc_section": "BNS Section 292 (Public Nuisance, often linked to environmental pollution)"
-  },
-  {
-    "title": "LGBTQ+ Rights: Decriminalization of Homosexuality - A Historic Judgement",
-    "description": "In a historic verdict, the Supreme Court decriminalized consensual homosexual acts by reading down Section 377 of the IPC (now effectively BNS Section 69, which redefines unnatural offenses). This landmark decision upheld the fundamental rights to equality (Article 14), non-discrimination (Article 15), life and liberty (Article 21), and dignity for LGBTQ+ individuals. It recognized their right to identity and love, ushering in an era of greater inclusivity and respect.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-decriminalises-homosexuality/article24888264.ece",
-    "ipc_section": "BNS Section 69"
-  },
-  {
-    "title": "Adultery Law Struck Down: Equality in Relationships",
-    "description": "The Supreme Court struck down Section 497 of the IPC (now effectively BNS Section 84, which redefines certain relationship offenses), which criminalized adultery, calling it unconstitutional. The court ruled that the law treated women as property and violated their right to equality (Article 14) and dignity (Article 21). This judgment promotes gender neutrality in marriage, allowing both men and women to be equally responsible in marital relations.",
-    "url": "https://www.thehindu.com/news/national/adultery-no-longer-a-criminal-offence-supreme-court-rules-out-ipc-section-497/article25064562.ece",
-    "ipc_section": "BNS Section 84"
-  },
-  {
-    "title": "Right to Food: Ensuring Nutritional Security for the Needy",
-    "description": "The Supreme Court has interpreted the right to life (Article 21) to include the right to food, acknowledging that a life with dignity requires adequate nutrition. Judicial directives have pushed for better implementation of public distribution systems and midday meal schemes, aiming to combat hunger and malnutrition, especially among vulnerable populations. This ensures state accountability in guaranteeing essential sustenance.",
-    "url": "https://www.thehindu.com/news/national/ensuring-the-right-to-food-for-all-indians/article66683834.ece",
-    "ipc_section": "BNS Section 291 (Endangering life or health of persons generally)"
-  },
-  {
-    "title": "Access to Justice: Legal Aid for the Poor and Marginalized",
-    "description": "The constitutional right to access justice (implicit in Article 21 and Article 39A) mandates the state to provide free legal aid to those who cannot afford it. Courts consistently emphasize this right, ensuring that poverty does not become a barrier to seeking legal recourse. This provision aims to level the playing field, enabling fair representation and upholding the principle of equality before the law for all citizens.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-emphasises-need-for-free-legal-aid-to-the-poor-and-marginalised/article66100845.ece",
-    "ipc_section": "BNS Section 193 (Obstructing a public servant from duty related to justice)"
-  },
-  {
-    "title": "Victim Compensation Schemes: Recognizing Rights of Crime Victims",
-    "description": "Courts are increasingly emphasizing victim compensation as an essential component of justice, recognizing the rights of crime victims (Article 21) beyond mere punishment of offenders. These schemes aim to provide financial relief and rehabilitation to victims and their families, acknowledging the physical, emotional, and economic impact of crimes. Judicial directives push states to implement robust and accessible compensation mechanisms.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-lays-down-guidelines-for-victim-compensation-scheme/article66723048.ece",
-    "ipc_section": "BNS Section 33 (General principles of criminal liability and victim impact)"
-  },
-  {
-    "title": "Noise Pollution Control: Balancing Rights and Public Peace",
-    "description": "Judicial interventions often address noise pollution, balancing the right to quiet enjoyment and peaceful sleep (derived from Article 21) with the right to freedom of religion or assembly (Article 19, 25). Courts set limits on noise levels, particularly during religious festivals or public events, ensuring that individual rights to peace and health are protected without unduly infringing on others' legitimate freedoms, promoting civic harmony.",
-    "url": "https://www.thehindu.com/news/cities/Delhi/noise-pollution-control-fundamental-right-delhi-high-court/article66160490.ece",
-    "ipc_section": "BNS Section 292 (Public Nuisance)"
-  },
-  {
-    "title": "Online Defamation: Free Speech vs. Reputation in the Digital Age",
-    "description": "Cases of online defamation highlight the tension between the fundamental right to freedom of speech (Article 19) and the right to reputation (derived from Article 21). Courts grapple with balancing these rights in the digital age, where content spreads rapidly. Judgments often reaffirm that freedom of speech does not grant license for malicious falsehoods, and individuals have recourse against reputational harm, even online.",
-    "url": "https://www.livelaw.in/top-stories/freedom-of-speech-and-expression-vs-right-to-reputation-madras-high-court-235899",
-    "ipc_section": "BNS Section 356 (Defamation)"
-  },
-  {
-    "title": "Child Labour: Strict Enforcement for Protection of Young Lives",
-    "description": "Courts consistently reinforce the prohibition of child labor (Article 24), a fundamental right protecting children from exploitation. Judgments emphasize strict enforcement of laws, rehabilitation of child laborers, and penalizing offenders. This commitment aims to secure children's right to education (Article 21A) and a dignified childhood, ensuring their development free from economic exploitation, upholding humanitarian principles.",
-    "url": "https://www.thehindu.com/news/national/child-labour-laws-in-india-and-the-way-forward/article66465380.ece",
-    "ipc_section": "BNS Section 181 (Exploitation of Child for Begging etc.)"
-  },
-  {
-    "title": "Electoral Rights: Ensuring Free and Fair Elections",
-    "description": "The right to vote and the right to information about candidates are integral to a free and fair democracy (Article 326 for suffrage, Article 19 for information). Courts intervene to ensure electoral integrity, tackle issues like criminalization of politics, and enforce disclosure requirements for candidates. These interventions strengthen democratic processes, upholding citizens' fundamental right to choose their representatives based on informed decisions.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-on-electoral-reforms-and-criminalisation-of-politics/article66160490.ece",
-    "ipc_section": "BNS Section 171 (Bribery at Elections)"
-  },
-  {
-    "title": "Inter-caste Marriage Protection: Safeguarding Choice and Liberty",
-    "description": "High Courts often provide protection to couples in inter-caste or inter-religious marriages, safeguarding their fundamental right to choose a partner (Article 21) against threats from family or community. Such rulings emphasize that adult individuals have the autonomy to marry whom they wish, free from intimidation. This reinforces personal liberty and rejects societal interference in individual marital choices, promoting social harmony.",
-    "url": "https://www.thehindu.com/news/national/delhi-high-court-protection-for-inter-caste-couple/article66214210.ece",
-    "ipc_section": "BNS Section 35 (Voluntarily causing hurt)"
-  },
-  {
-    "title": "Right to Speedy Justice for Senior Citizens: Prioritizing Cases",
-    "description": "Courts recognize the special vulnerability of senior citizens and have emphasized their right to a speedy trial and justice (Article 21). Directions are often issued to prioritize cases involving the elderly, ensuring that they do not face undue delays in legal proceedings. This approach acknowledges their limited life expectancy and aims to provide timely redressal, upholding their dignity and access to justice.",
-    "url": "https://www.livelaw.in/news-updates/madras-high-court-directions-speedy-disposal-senior-citizen-cases-235921",
-    "ipc_section": "BNS (No direct section, but impacts any crime involving senior citizens)"
-  },
-  {
-    "title": "Right to Education: State's Duty to Provide Infrastructure",
-    "description": "Judicial pronouncements on the Right to Education (Article 21A) frequently address the state's obligation to provide adequate infrastructure in schools. Courts have directed governments to ensure basic facilities like proper classrooms, sanitation, and teaching staff. These rulings underscore that a mere legal right is insufficient without the necessary resources for its effective implementation, ensuring quality education for all children.",
-    "url": "https://indianexpress.com/article/cities/delhi/delhi-hc-children-disabilities-right-to-education-9040081/",
-    "ipc_section": "BNS Section 180 (Endangering life or health by negligence)"
-  },
-  {
-    "title": "Protection Against Arbitrary Arrest: Due Process for Accused",
-    "description": "The Supreme Court has laid down stringent guidelines to prevent arbitrary arrests, emphasizing the importance of due process and respecting the fundamental rights of individuals (Article 21 and 22). These include informing the arrested person of the grounds of arrest, their right to legal representation, and being produced before a magistrate within 24 hours. These safeguards are crucial against police excesses and wrongful detention.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-guidelines-on-arrest-and-detention/article66099354.ece",
-    "ipc_section": "BNS Section 339 (Wrongful confinement)"
-  },
-  {
-    "title": "Women's Entry to Temples: Upholding Equality in Religious Places",
-    "description": "Cases concerning women's entry to religious places, such as the Sabarimala temple, highlight the clash between religious customs and the fundamental right to equality (Article 14) and freedom from discrimination (Article 15). The Supreme Court has affirmed the principle that biological attributes cannot be a basis for denying access to public places of worship, underscoring constitutional morality over discriminatory practices.",
-    "url": "https://www.thehindu.com/news/national/sabarimala-verdict-a-historic-day-for-womens-rights/article25068289.ece",
-    "ipc_section": "BNS Section 293 (Causing disturbance to religious assembly)"
-  },
-  {
-    "title": "Right to Dignity in Death: Humane Disposal of Remains",
-    "description": "The Supreme Court has affirmed that the right to dignity, an integral part of Article 21, extends even after death, encompassing the right to a dignified burial or cremation. Rulings have addressed issues like unclaimed bodies, ensuring proper procedures for respectful disposal. This recognizes that even the deceased deserve respectful treatment, upholding human dignity beyond life, impacting public health and municipal practices.",
-    "url": "https://www.livelaw.in/top-stories/right-to-dignified-burial-cremation-is-a-fundamental-right-bombay-high-court-235071",
-    "ipc_section": "BNS Section 297 (Trespassing on burial places)"
-  },
-  {
-    "title": "Media Freedom: Balancing Free Speech with Responsibility",
-    "description": "The Supreme Court has consistently upheld the freedom of the press as an essential component of freedom of speech and expression (Article 19(1)(a)). However, this freedom is not absolute and must be balanced with responsibility, public order, and the right to privacy and reputation. Judgments address issues like sensationalism, hate speech, and media trials, ensuring ethical journalism and preventing abuse of power.",
-    "url": "https://www.thehindu.com/news/national/freedom-of-press-and-its-limits/article67220228.ece",
-    "ipc_section": "BNS Section 356 (Defamation by media)"
-  },
-  {
-    "title": "Right to Silence: Protection Against Self-Incrimination",
-    "description": "The right to silence, derived from Article 20(3) (protection against self-incrimination), is a crucial safeguard for accused persons. Courts affirm that an individual cannot be compelled to be a witness against themselves. This right ensures fairness in investigation and trial, preventing coercion and upholding the principle that the burden of proof lies with the prosecution, safeguarding individual liberty and due process.",
-    "url": "https://www.livelaw.in/top-stories/right-to-silence-cannot-be-forced-to-testify-against-oneself-supreme-court-209259",
-    "ipc_section": "BNS Section 29 (General criminal procedure, no direct BNS offense for violating right to silence but impacts investigation methods)"
-  },
-  {
-    "title": "Protection Against Double Jeopardy: One Crime, One Punishment",
-    "description": "Article 20(2) of the Constitution protects individuals from 'double jeopardy,' meaning no person can be prosecuted and punished for the same offense more than once. This fundamental right prevents state overreach and ensures fairness in the criminal justice system. Courts strictly interpret this provision, safeguarding individuals from repeated harassment for the same alleged wrongdoing, upholding principles of due process.",
-    "url": "https://www.livelaw.in/news-updates/double-jeopardy-article-202-constitution-of-india-235899",
-    "ipc_section": "BNS Section 45 (Punishment for offences)"
-  },
-  {
-    "title": "Right to Counsel: Legal Representation for All Accused",
-    "description": "Article 22 of the Constitution guarantees every arrested person the right to be defended by a legal practitioner of their choice. This fundamental right ensures access to justice and fair trial, irrespective of economic status. Courts consistently uphold this right, providing legal aid where necessary, emphasizing that effective legal representation is crucial for safeguarding individual liberties and ensuring due process in criminal proceedings.",
-    "url": "https://www.livelaw.in/news-updates/right-to-counsel-fundamental-right-supreme-court-235899",
-    "ipc_section": "BNS Section 339 (Wrongful confinement without proper legal aid)"
-  },
-  {
-    "title": "Anti-Discrimination Laws: Upholding Equality in Public Life",
-    "description": "Constitutional provisions (Articles 14, 15, 16) prohibit discrimination based on religion, race, caste, sex, or place of birth. Courts actively interpret and enforce these anti-discrimination laws, challenging practices in public employment, education, and access to public places. Judgments aim to dismantle systemic inequalities, ensuring genuine equality of opportunity and status for all citizens, fostering an inclusive society.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-rules-against-discrimination-in-public-employment/article66099354.ece",
-    "ipc_section": "BNS Section 14 (Discrimination as an offense if public servant involved)"
-  },
-  {
-    "title": "Right to Property: From Fundamental to Constitutional Right",
-    "description": "Once a fundamental right, the right to property is now a constitutional right (Article 300A). Courts often deal with cases of land acquisition and compensation, ensuring that the state's power of eminent domain is exercised fairly and with due process. Rulings emphasize that individuals cannot be deprived of their property without legal authority and just compensation, balancing public interest with individual property rights.",
-    "url": "https://www.livelaw.in/articles/right-to-property-article-300a-supreme-court-constitution-of-india-2023-238466",
-    "ipc_section": "BNS Section 301 (Theft and its variants related to unlawful property deprivation)"
-  },
-  {
-    "title": "Freedom of Movement: Safeguarding Internal Travel Rights",
-    "description": "Article 19(1)(d) guarantees citizens the right to move freely throughout the territory of India. Courts have upheld this right, striking down restrictions that are arbitrary or unreasonable. This ensures that individuals can travel, reside, and settle anywhere in the country without undue state interference, promoting national unity and individual liberty, unless specific reasonable restrictions for public order or tribal protection apply.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-upholds-right-to-free-movement/article66160490.ece",
-    "ipc_section": "BNS Section 339 (Wrongful restraint)"
-  },
-  {
-    "title": "Workers' Rights: Fair Wages and Humane Working Conditions",
-    "description": "The right to live with dignity (Article 21) extends to workers' rights, including fair wages, humane working conditions, and protection against exploitation. Judicial interventions have pushed for better implementation of labor laws, ensuring minimum wages, health, and safety standards. This upholds the constitutional mandate of social justice, safeguarding the rights of laborers and promoting equitable economic practices.",
-    "url": "https://www.thehindu.com/opinion/op-ed/the-right-to-live-with-dignity-includes-the-right-to-fair-wages/article66160490.ece",
-    "ipc_section": "BNS Section 181 (Exploitation of Labor)"
-  },
-  {
-    "title": "Right to Choose Food: Dietary Freedom and State Interference",
-    "description": "The right to choose one's food, within reasonable limits, is an aspect of personal liberty (Article 21). Courts have generally refrained from imposing dietary restrictions, emphasizing individual autonomy. While state regulations on food safety are permissible, direct interference with personal dietary choices based on cultural or moral policing often faces judicial scrutiny, affirming individual freedom in personal matters.",
-    "url": "https://www.livelaw.in/top-stories/right-to-choose-food-is-part-of-right-to-life-delhi-high-court-235899",
-    "ipc_section": "BNS Section 295 (Malicious acts intended to outrage religious feelings)"
-  },
-  {
-    "title": "Protection of Minorities: Cultural and Educational Rights",
-    "description": "Articles 29 and 30 guarantee cultural and educational rights to minorities, allowing them to conserve their distinct language, script, and culture, and establish and administer their educational institutions. Courts ensure these rights are protected, allowing minorities to preserve their identity while preventing discriminatory state interference. This upholds pluralism and diversity, crucial for India's composite culture.",
-    "url": "https://www.thehindu.com/news/national/protection-of-minority-rights-supreme-court-guidelines/article66160490.ece",
-    "ipc_section": "BNS Section 14 (Discrimination as an offense)"
-  },
-  {
-    "title": "Right to Reputation: Balancing with Freedom of Expression",
-    "description": "While freedom of expression (Article 19) is a cherished right, it is not absolute and must be balanced with the right to reputation, which is an integral part of the right to life and dignity (Article 21). Courts frequently adjudicate cases involving defamation, ensuring that individuals are protected from false and malicious statements that harm their standing in society, upholding both expressive freedom and personal honour.",
-    "url": "https://www.livelaw.in/top-stories/right-to-reputation-is-part-of-right-to-life-supreme-court-235899",
-    "ipc_section": "BNS Section 356 (Defamation)"
-  },
-  {
-    "title": "Witchcraft Accusations: Protecting Individuals from Superstition-Driven Violence",
-    "description": "Courts actively intervene to protect individuals, particularly women, from violence and persecution based on witchcraft accusations. Such acts violate fundamental rights to life, dignity (Article 21), and equality (Article 14). Rulings enforce laws against such superstitious practices, ensuring that victims receive justice and protection, combating regressive societal norms and promoting rational thinking, crucial for human rights.",
-    "url": "https://www.thehindu.com/news/national/woman-accused-of-witchcraft-killed-in-jharkhand/article66160490.ece",
-    "ipc_section": "BNS Section 103 (Voluntarily causing grievous hurt)"
-  },
-  {
-    "title": "Prohibition of Manual Scavenging: Upholding Dignity of Labor",
-    "description": "The prohibition of manual scavenging, a dehumanizing practice, is vigorously enforced by courts to uphold the fundamental right to dignity and life (Article 21) of sanitation workers. Judicial interventions push states to eradicate this practice, provide rehabilitation, and ensure modern sanitation technologies. This aims to abolish an archaic social evil, securing occupational safety and human dignity for marginalized communities.",
-    "url": "https://www.thehindu.com/news/national/manual-scavenging-still-a-reality-in-india-supreme-court/article66160490.ece",
-    "ipc_section": "BNS Section 181 (Exploitation of Labor, especially hazardous)"
-  },
-  {
-    "title": "Right to Be Forgotten: Erasing Digital Footprints",
-    "description": "The 'right to be forgotten,' stemming from the right to privacy (Article 21), allows individuals to request removal of outdated or irrelevant personal information from public platforms. While not explicitly codified, Indian courts are increasingly recognizing this right, balancing it with freedom of expression and public interest. This empowers individuals to control their digital footprint and past, protecting their reputation and personal autonomy.",
-    "url": "https://www.thehindu.com/news/national/right-to-be-forgotten-in-india-privacy-and-the-digital-age/article66160490.ece",
-    "ipc_section": "BNS Section 72 (Relates to data misuse if criminal intent is present)"
-  },
-  {
-    "title": "Right to Clean Drinking Water: A Fundamental Necessity",
-    "description": "The right to clean drinking water is implicitly recognized as a part of the fundamental right to life (Article 21). Courts frequently direct municipal bodies and state governments to ensure access to safe and potable water, particularly for vulnerable populations. These interventions highlight the state's responsibility to provide essential services vital for health and dignified living, combating water pollution and scarcity issues.",
-    "url": "https://www.livelaw.in/news-updates/right-to-clean-drinking-water-is-fundamental-right-madras-high-court-235899",
-    "ipc_section": "BNS Section 292 (Public Nuisance endangering public health)"
-  },
-  {
-    "title": "Protection of Whistleblowers: Encouraging Transparency and Accountability",
-    "description": "While no explicit constitutional right, the protection of whistleblowers is often seen as integral to the freedom of speech (Article 19) and promoting good governance. Courts have advocated for robust mechanisms to safeguard individuals who expose corruption or wrongdoing from retaliation. This encourages transparency, accountability, and strengthens the fight against corruption, bolstering public trust in institutions.",
-    "url": "https://www.thehindu.com/news/national/whistleblower-protection-bill-2011-parliament-panel-recommends-stronger-safeguards/article66160490.ece",
-    "ipc_section": "BNS Section 202 (Criminal intimidation)"
-  },
-  {
-    "title": "Right to Sleep: A Component of Right to Life",
-    "description": "The Supreme Court has recognized the 'right to sleep' as a fundamental right, an essential component of the right to life (Article 21) and personal liberty. This recognition underscores that undisturbed rest is crucial for physical and mental well-being. Judicial pronouncements on noise pollution often reference this right, ensuring citizens can enjoy peaceful environments free from excessive disturbances.",
-    "url": "https://www.livelaw.in/top-stories/right-to-sleep-is-a-fundamental-right-supreme-court-209259",
-    "ipc_section": "BNS Section 292 (Public Nuisance affecting peaceful living)"
-  },
-  {
-    "title": "Freedom of Assembly: Peaceful Gatherings and Public Order",
-    "description": "Article 19(1)(b) guarantees the right to assemble peacefully and without arms. Courts uphold this fundamental freedom, allowing citizens to express collective views. However, this right is subject to reasonable restrictions in the interest of public order and sovereignty. Judgments balance the right to assembly with the state's power to maintain law and order, preventing unlawful or violent gatherings.",
-    "url": "https://www.thehindu.com/news/national/freedom-of-assembly-and-its-limits-supreme-court-ruling/article66160490.ece",
-    "ipc_section": "BNS Section 193 (Unlawful Assembly)"
-  },
-  {
-    "title": "Prisoner's Right to Marriage: A Matter of Personal Liberty",
-    "description": "High Courts have recognized a prisoner's right to marriage as part of their fundamental right to personal liberty (Article 21), even while incarcerated. This right acknowledges that marital bonds are essential for human dignity and rehabilitation. While subject to prison rules and security considerations, courts generally favor allowing inmates to marry, emphasizing the importance of family ties.",
-    "url": "https://www.livelaw.in/top-stories/prisoner-has-a-right-to-marry-punjab-and-haryana-high-court-235899",
-    "ipc_section": "BNS Section 339 (Wrongful Confinement if denying marriage without valid reason)"
-  },
-  {
-    "title": "Right to Choose Life Partner: Beyond Caste and Religion",
-    "description": "The Supreme Court and High Courts have consistently affirmed the right of adults to choose their life partner irrespective of caste, creed, or religion as an intrinsic part of the right to life and liberty (Article 21). Judgments condemn honor killings and interventions by 'khap panchayats,' emphasizing individual autonomy and rejecting societal pressure or vigilante justice in matters of personal choice.",
-    "url": "https://www.thehindu.com/news/national/right-to-choose-life-partner-supreme-court-ruling/article66160490.ece",
-    "ipc_section": "BNS Section 103 (Voluntarily causing grievous hurt)"
-  },
-  {
-    "title": "Right to Legal Aid at First Contact: Crucial for Arrested Persons",
-    "description": "The right to legal aid begins from the moment of arrest, as affirmed by courts, linking it to Article 22 (protection against arrest and detention) and Article 21 (right to life and liberty). This ensures that arrested individuals, irrespective of their financial status, have access to legal counsel immediately, preventing abuse of power and ensuring due process from the initial stages of interaction with law enforcement.",
-    "url": "https://www.livelaw.in/top-stories/right-to-legal-aid-at-first-contact-with-police-supreme-court-235899",
-    "ipc_section": "BNS Section 339 (Wrongful confinement without proper legal representation)"
-  },
-  {
-    "title": "Protection Against Arbitrary Transfer of Public Servants",
-    "description": "While public servants are subject to transfer, courts intervene against arbitrary or mala fide transfers, upholding principles of fairness and avoiding harassment. Such interventions are rooted in the right to equality (Article 14) and, sometimes, the right to livelihood (Article 21) if the transfer is punitive or without justification. This ensures administrative accountability and protects employees from political or personal vendettas.",
-    "url": "https://www.livelaw.in/top-stories/arbitrary-transfer-of-public-servants-high-court-ruling-235899",
-    "ipc_section": "BNS Section 16 (Public servant disobeying law with intent to cause injury)"
-  },
-  {
-    "title": "Right to Information for Candidates: Upholding Transparency in Elections",
-    "description": "The Supreme Court has repeatedly emphasized that voters have a fundamental right to know about their candidates, including their criminal antecedents, assets, and liabilities (derived from Article 19(1)(a)). This ensures transparency in elections, allowing voters to make informed choices. Rulings mandate political parties and candidates to widely publicize criminal cases against them, strengthening democratic processes and accountability.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-rules-on-voters-right-to-know-candidates/article66160490.ece",
-    "ipc_section": "BNS Section 171 (Undue Influence at Elections)"
-  },
-  {
-    "title": "Animal Rights: Extending Dignity Beyond Humans",
-    "description": "While not a direct human constitutional right, courts have increasingly recognized the 'rights' of animals, often interpreting them through the lens of human responsibility and constitutional principles like the directive principles of state policy (Article 48A). Judgments banning practices like Jallikattu aim to prevent cruelty to animals, reflecting an evolving understanding of justice and ethical treatment within the legal framework.",
-    "url": "https://www.thehindu.com/news/national/supreme-court-upholds-validity-of-jallikattu-law/article66861788.ece",
-    "ipc_section": "BNS Section 296 (Cruelty to animals)"
-  },
-  {
-    "title": "Right to Identity: Transgender Persons (Protection of Rights) Act",
-    "description": "The Transgender Persons (Protection of Rights) Act, 2019, influenced by the NALSA judgment, aims to provide legal recognition and protection for transgender individuals. This legislation, rooted in the rights to equality (Article 14), non-discrimination (Article 15), and life and dignity (Article 21), allows transgender persons to self-perceive their gender identity and prohibits discrimination in various spheres, promoting their inclusion and rights.",
-    "url": "https://www.thehindu.com/news/national/parliament-passes-transgender-persons-protection-of-rights-bill/article29929831.ece",
-    "ipc_section": "BNS Section 14 (Discrimination as an offense)"
-  },
-  {
-    "title": "Freedom of Profession: Right to Practice Any Occupation",
-    "description": "Article 19(1)(g) grants citizens the right to practice any profession, carry on any occupation, trade, or business. Courts uphold this fundamental freedom, intervening against arbitrary restrictions or monopolies. While reasonable restrictions can be imposed in the public interest, judgments ensure that individuals have the liberty to pursue their chosen livelihoods without undue state interference, promoting economic freedom.",
-    "url": "https://www.thehindu.com/news/national/freedom-of-profession-and-its-limits-supreme-court-ruling/article66160490.ece",
-    "ipc_section": "BNS Section 299 (Endangering public health by engaging in specific occupations)"
-  },
-  {
-    "title": "Right to Travel Abroad: Passport and Personal Liberty",
-    "description": "The right to travel abroad and return to India is a facet of personal liberty guaranteed under Article 21. Courts have affirmed that a passport cannot be arbitrarily impounded or denied, requiring due process and valid legal grounds for such restrictions. This right ensures individuals' freedom of movement beyond national borders, crucial for global engagement and personal development.",
-    "url": "https://www.livelaw.in/top-stories/right-to-travel-abroad-is-a-fundamental-right-supreme-court-235899",
-    "ipc_section": "BNS Section 202 (Criminal intimidation to prevent travel)"
-  },
-  {
-    "title": "Protection from Exploitation: Combating Human Trafficking",
-    "description": "Article 23 prohibits human trafficking, forced labor, and begar. Courts rigorously enforce this fundamental right, initiating actions against traffickers and ensuring rescue and rehabilitation of victims. This constitutional provision is vital in combating modern slavery, safeguarding the dignity and liberty of vulnerable individuals, particularly women and children, from various forms of exploitation and abuse.",
-    "url": "https://www.thehindu.com/news/national/human-trafficking-in-india-statistics-and-challenges/article66160490.ece",
-    "ipc_section": "BNS Section 180 (Trafficking of persons)"
+    "title": "Right to Healthcare for Senior Citizens: Free Medical Camps Ordered",
+    "description": "A High Court directed the government to organize free medical camps for senior citizens in rural areas, recognizing their right to healthcare. The ruling underscored the state's commitment to the well-being of its elderly population, ensuring accessible medical services and upholding their right to life with dignity, especially for vulnerable groups.",
+    "url": "https://www.thehindu.com/news/national/karnataka/high-court-directs-government-to-organise-free-medical-camps-for-senior-citizens/article67439366.ece",
+    "ipc_section": "N/A (Constitutional Article 21)"
   }
 ]

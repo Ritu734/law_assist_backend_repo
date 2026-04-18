@@ -1,350 +1,416 @@
 [
   {
-    "title": "Marital Rape Debate: SC Grapples with Criminalization",
-    "description": "The Supreme Court is deliberating on petitions challenging the marital rape exception, which currently exempts a husband from being prosecuted for rape if he forces himself on his wife. Advocates argue this exception violates a woman's fundamental rights to dignity and bodily autonomy, pushing for its removal to ensure equal protection under the law.",
-    "url": "https://indianexpress.com/article/explained/explained-legal/marital-rape-legal-challenge-supreme-court-8583492/",
-    "ipc_section": "BNS Section 63 (related to sexual assault)"
+    "title": "Sedition Law Replaced: BNS Aims for Clearer Definition of Anti-National Acts",
+    "description": "India's controversial sedition law (IPC Section 124A) has been repealed and replaced by BNS Section 152. The new provision addresses acts endangering India's sovereignty and integrity, aiming for clearer definitions and stricter safeguards against misuse. It focuses on incitement to violence or armed rebellion, moving away from broad interpretations that previously stifled dissent and ensuring a more precise legal framework.",
+    "url": "https://www.livelaw.in/top-stories/bharatiya-nyaya-sanhita-bns-sedition-law-ipc-section-124a-242861",
+    "ipc_section": "BNS Section 152"
   },
   {
-    "title": "Abortion Rights for Unmarried Women: Landmark Expansion of MTP Act",
-    "description": "The Supreme Court significantly expanded abortion access, allowing unmarried women to seek abortion up to 24 weeks under the Medical Termination of Pregnancy (MTP) Act. This ruling ensures reproductive autonomy and equality, recognizing that a woman's marital status should not be a barrier to exercising her right to choose regarding her body.",
-    "url": "https://www.thehindu.com/news/national/unmarried-women-can-also-undergo-abortion-up-to-24-weeks-sc-says/article65955054.ece",
-    "ipc_section": "The Medical Termination of Pregnancy Act, 1971 & 2021 Amendment"
+    "title": "Mob Lynching Now Distinct Offense: BNS Introduces Tougher Penalties",
+    "description": "In a significant move, the Bharatiya Nyaya Sanhita (BNS) for the first time explicitly criminalizes mob lynching as an aggravated form of murder. BNS Section 101(2) stipulates severe penalties, including life imprisonment or even death, for murders committed by a group of five or more persons based on caste, community, sex, or other similar grounds. This aims to deter communal violence and provide specific legal recourse.",
+    "url": "https://www.livelaw.in/top-stories/bharatiya-nyaya-sanhita-bns-2023-mob-lynching-death-penalty-240974",
+    "ipc_section": "BNS Section 101(2)"
   },
   {
-    "title": "Same-Sex Marriage: Supreme Court's Crucial Verdict Awaited",
-    "description": "The Supreme Court is currently hearing pleas for legal recognition of same-sex marriage, a landmark case challenging existing marriage laws. Proponents argue for equality, dignity, and the right to marry a partner of one's choice, asserting that denying this right is discriminatory and violates fundamental constitutional guarantees.",
-    "url": "https://indianexpress.com/article/explained/explained-legal/same-sex-marriage-case-supreme-court-live-9051888/",
-    "ipc_section": "No direct BNS/IPC section; primarily a matter of personal laws and Article 14, 21"
+    "title": "Combating Fake News: BNS Strengthens Laws Against False Information",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) addresses the growing menace of fake news and misinformation by strengthening provisions against circulating false statements. BNS Section 171, replacing IPC Section 505, criminalizes statements causing fear or alarm, inciting offenses against the state, or disrupting public tranquility. This aims to curb the spread of disinformation that can destabilize social harmony and public order effectively.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-ipc-section-505-statements-conducing-to-public-mischief-241517",
+    "ipc_section": "BNS Section 171"
   },
   {
-    "title": "Data Protection Law: India Enacts DPDP Act 2023",
-    "description": "India has enacted the Digital Personal Data Protection Act, 2023, a significant step towards safeguarding citizens' privacy online. This law grants individuals greater control over their personal data, imposes strict obligations on data fiduciaries, and establishes a Data Protection Board to ensure compliance, marking a new era for digital rights.",
-    "url": "https://prsindia.org/billtrack/the-digital-personal-data-protection-bill-2023",
-    "ipc_section": "The Digital Personal Data Protection Act, 2023"
+    "title": "Sexual Harassment at Workplace: BNS Updates Protections for Women",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) updates and retains robust provisions against sexual harassment, replacing sections like IPC 354A. BNS Section 74 specifically criminalizes physical contact, unwelcome advances, or demand for sexual favours. It strengthens legal safeguards for women against harassment in various settings, including workplaces. The updated law aims to ensure safer environments and faster justice for victims of such offenses.",
+    "url": "https://www.livelaw.in/top-stories/bharatiya-nyaya-sanhita-bns-2023-sexual-offences-rape-consent-ipc-241088",
+    "ipc_section": "BNS Section 74"
   },
   {
-    "title": "Right to Clean Air: A Fundamental Right Under Article 21",
-    "description": "The judiciary consistently reiterates the right to clean air as an integral part of the fundamental right to life under Article 21. This trending legal right holds authorities accountable for air pollution, leading to various directives on vehicle emissions, industrial pollution, and crop burning to ensure a healthy environment for citizens.",
-    "url": "https://www.downtoearth.org.in/news/pollution/right-to-clean-air-is-a-fundamental-right-supreme-court-of-india-82172",
-    "ipc_section": "BNS Section 288 (related to public nuisance affecting health)"
+    "title": "Rape Definition Clarified: BNS Emphasizes Consent in Sexual Assault Laws",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) has updated the definition of rape and related sexual offenses, replacing IPC Section 375 and 376. BNS Section 63 focuses clearly on consent, emphasizing that the absence of free and voluntary agreement is paramount, not physical resistance. This aims to clarify ambiguous areas, align with evolving international jurisprudence, and strengthen protections for victims by adopting a more victim-centric approach to sexual autonomy.",
+    "url": "https://www.livelaw.in/top-stories/bharatiya-nyaya-sanhita-bns-2023-sexual-offences-rape-consent-ipc-241088",
+    "ipc_section": "BNS Section 63"
   },
   {
-    "title": "Gig Worker Rights: Push for Social Security and Fair Treatment",
-    "description": "The legal landscape for gig workers is evolving, with increasing demands and judicial observations on their right to social security and fair working conditions. States like Rajasthan have introduced legislation, and courts are pressing for a framework to protect these workers, who often lack traditional employee benefits and protections.",
-    "url": "https://www.livemint.com/industry/human-resource/gig-workers-and-the-future-of-labour-in-india-11689258284534.html",
-    "ipc_section": "No direct BNS/IPC section; primarily a matter of labour law and social security"
+    "title": "Marital Cruelty Protections: BNS Retains Safeguards Against Domestic Abuse",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains stringent provisions against cruelty by a husband or his relatives towards a married woman, replacing IPC Section 498A. BNS Section 84 ensures that women subjected to physical or mental harassment, or unlawful demands for dowry, continue to have strong legal recourse. This continuity underscores India's commitment to combating domestic violence and protecting women's dignity and safety within marriage.",
+    "url": "https://www.livelaw.in/columns/bharatiya-nyaya-sanhita-bns-2023-domestic-violence-ipc-498a-241516",
+    "ipc_section": "BNS Section 84"
   },
   {
-    "title": "Online Harassment & Cyberstalking: Strengthening Protection for Women",
-    "description": "With the rise of digital platforms, online harassment and cyberstalking have become prevalent. Legal amendments and judicial interpretations are strengthening protections, emphasizing swift action against those who use technology to intimidate, defame, or stalk individuals, especially women, under relevant sections of BNS and IT Act.",
-    "url": "https://timesofindia.indiatimes.com/blogs/legal-ease/cyber-stalking-in-india-new-trends-and-the-need-for-a-stronger-legal-framework/",
-    "ipc_section": "BNS Section 71 (related to sexual harassment by electronic means), BNS Section 356 (defamation)"
+    "title": "Dowry Death Laws: BNS Continues Strong Stance Against Horrific Crime",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) maintains robust legal provisions against dowry death, replacing IPC Section 304B. BNS Section 80 criminalizes the death of a woman caused by burns or bodily injury, or occurring otherwise than under normal circumstances, within seven years of her marriage, if she was subjected to cruelty for dowry. This ensures continued protection for women and accountability for perpetrators of this heinous crime.",
+    "url": "https://www.livelaw.in/columns/bharatiya-nyaya-sanhita-bns-2023-domestic-violence-ipc-498a-241516",
+    "ipc_section": "BNS Section 80"
   },
   {
-    "title": "Right to Choose Partner: Protecting Inter-Faith/Caste Relationships",
-    "description": "Courts are consistently upholding an individual's right to choose their life partner, irrespective of religion or caste, reaffirming personal liberty under Article 21. This trend counters societal pressures and challenges 'love jihad' narratives, ensuring adults can make autonomous decisions about marriage and relationships without state or societal interference.",
-    "url": "https://www.thehindu.com/news/national/no-one-can-interfere-if-two-adults-decide-to-marry-up-says-supreme-court/article66687483.ece",
-    "ipc_section": "No direct BNS/IPC section; primarily Article 21"
+    "title": "Online Cheating and Fraud: BNS Strengthens Laws Against Digital Deception",
+    "description": "With the rise of cybercrimes, the Bharatiya Nyaya Sanhita (BNS) strengthens provisions against cheating and fraud, which now comprehensively cover online deception. BNS Section 318, replacing IPC Section 420, addresses fraudulent inducement to deliver property or cause damage. This updated law provides a broader scope to prosecute various forms of digital fraud, including phishing, online scams, and identity theft leading to financial loss, ensuring better consumer protection.",
+    "url": "https://www.business-standard.com/india-news/bharatiya-nyaya-sanhita-key-changes-to-ipc-sections-on-theft-fraud-123081100342_1.html",
+    "ipc_section": "BNS Section 318"
   },
   {
-    "title": "Consumer Protection in E-commerce: New Rules for Online Buyers",
-    "description": "The Consumer Protection Act, 2019, along with its e-commerce rules, empowers online shoppers by addressing issues like misleading advertisements, product quality, and unfair trade practices by e-commerce entities. This aims to create a level playing field and ensure robust protection for consumers in the digital marketplace.",
-    "url": "https://www.business-standard.com/podcast/economy-policy/consumer-protection-e-commerce-rules-what-are-they-and-why-do-they-matter-120072800088_1.html",
-    "ipc_section": "The Consumer Protection Act, 2019"
+    "title": "Right to Privacy Violations: BNS Addresses Voyeurism and Insult to Modesty",
+    "description": "While the right to privacy is constitutional, its violations often manifest as criminal offenses. The Bharatiya Nyaya Sanhita (BNS) directly addresses these through sections like BNS Section 76 for voyeurism and BNS Section 78 for insulting the modesty of a woman. These provisions criminalize acts like capturing or sharing private images without consent, or using words/gestures to insult, thereby offering legal recourse against privacy intrusions, especially in digital spaces.",
+    "url": "https://www.livelaw.in/top-stories/bharatiya-nyaya-sanhita-bns-2023-sexual-offences-rape-consent-ipc-241088",
+    "ipc_section": "BNS Section 76, 78"
   },
   {
-    "title": "Transgender Persons' Rights: Ensuring Dignity and Non-Discrimination",
-    "description": "The Transgender Persons (Protection of Rights) Act, 2019, and various court pronouncements aim to secure the rights of transgender individuals, including self-identification of gender, protection against discrimination, and access to education, employment, and healthcare. This seeks to integrate them fully into society with dignity and equality.",
-    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/transgender-persons-protection-of-rights-act-2019",
-    "ipc_section": "The Transgender Persons (Protection of Rights) Act, 2019. BNS sections against assault or discrimination could apply if violated."
+    "title": "Protesting Rights & Public Order: BNS Clarifies Unlawful Assembly Laws",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) has updated provisions concerning unlawful assembly and rioting, replacing IPC sections like 144, 147, and 149. BNS Section 187 defines unlawful assembly and sets conditions for its criminalization, aiming to balance public order with citizens' fundamental right to peaceful assembly. The new law strives for clearer definitions, focusing on acts involving violence or serious disruption, though concerns about its implementation persist.",
+    "url": "https://www.barandbench.com/columns/how-bharatiya-nyaya-sanhita-2023-deals-with-unlawful-assembly-and-rioting",
+    "ipc_section": "BNS Section 187"
   },
   {
-    "title": "Right to Protest: Balancing Freedom of Expression with Public Order",
-    "description": "The right to peaceful protest is a cornerstone of democracy, affirmed by Article 19. However, courts are increasingly defining its limits, distinguishing between legitimate protest and actions that cause public nuisance or endanger public safety. This seeks to balance citizens' freedom of expression with the maintenance of public order.",
-    "url": "https://www.thehindu.com/news/national/right-to-protest-cannot-be-exercised-everywhere-and-always-sc/article32791539.ece",
-    "ipc_section": "BNS Section 187 (related to unlawful assembly and rioting)"
+    "title": "Hate Speech & Promoting Enmity: BNS Strengthens Penalties Against Division",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) strengthens laws against hate speech and acts promoting enmity between different groups. BNS Sections 194 and 195, replacing IPC 153A and 505, criminalize words, signs, or representations that intentionally promote discord, ill-will, or hatred on grounds of religion, race, place of birth, residence, language, caste, or community. This aims to curb divisive rhetoric and maintain social harmony, with increased penalties.",
+    "url": "https://www.livelaw.in/columns/bharatiya-nyaya-sanhita-bns-2023-hate-speech-ipc-153a-505-241679",
+    "ipc_section": "BNS Section 194, 195"
   },
   {
-    "title": "Victim Compensation Scheme: Ensuring Justice for Crime Survivors",
-    "description": "India's legal framework increasingly emphasizes victim compensation, ensuring financial assistance and rehabilitation for those who suffer harm due to crime. This right, enshrined in BNS (replacing CrPC provisions), aims to alleviate suffering and facilitate recovery, recognizing victims as central to the justice system rather than mere witnesses.",
-    "url": "https://www.thehindu.com/news/national/victim-compensation-schemes-must-be-implemented-effectively-high-courts/article66854580.ece",
-    "ipc_section": "BNS Section 389 (related to victim compensation, replacing CrPC S. 357B)"
+    "title": "Organized Crime Defined: BNS Introduces Specific Offense for Syndicates",
+    "description": "A significant addition to India's criminal law is the explicit recognition and criminalization of organized crime under the Bharatiya Nyaya Sanhita (BNS). BNS Section 109 introduces comprehensive provisions targeting syndicated criminal activities, including financial crimes, drug trafficking, and human trafficking, carried out for economic gain. This new framework aims to dismantle organized crime networks more effectively, offering stronger tools for law enforcement and ensuring better public safety.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-organized-crime-bns-2023-241724",
+    "ipc_section": "BNS Section 109"
   },
   {
-    "title": "Defamation Laws: Balancing Free Speech and Reputation",
-    "description": "The law of defamation, now under BNS Section 356, continues to be a trending right, balancing an individual's right to reputation against freedom of speech and expression. Recent cases often involve online content, prompting courts to navigate the complexities of digital speech and its impact on personal and professional standing.",
-    "url": "https://www.business-standard.com/india-news/defamation-laws-in-india-what-it-is-all-about-and-its-current-status-123112700813_1.html",
-    "ipc_section": "BNS Section 356 (replacing IPC Section 499/500)"
+    "title": "Terrorism Defined Under BNS: Expanding Anti-Terror Framework",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) introduces a specific definition for 'terrorist act' under BNS Section 113, expanding India's anti-terror framework. While other laws like UAPA exist, BNS now includes provisions for acts intended to threaten India's unity, integrity, and security, or to strike terror in people. This inclusion aims to provide a more consolidated legal approach to combating terrorism, ensuring broader prosecutorial powers and stricter punishments for such grave offenses.",
+    "url": "https://www.livelaw.in/columns/bharatiya-nyaya-sanhita-bns-2023-terrorism-uapa-241944",
+    "ipc_section": "BNS Section 113"
   },
   {
-    "title": "Right to Information (RTI): Transparency and Accountability",
-    "description": "The Right to Information Act remains a powerful tool for citizens to demand transparency and accountability from public authorities. Trending cases involve access to government records, details of policy decisions, and scrutiny of public spending, reinforcing the public's right to know and empowering them to participate in governance.",
-    "url": "https://www.thehindu.com/news/national/rti-act-still-relevant-to-hold-power-to-account-say-experts/article67406894.ece",
-    "ipc_section": "The Right to Information Act, 2005"
+    "title": "Snatching as a Separate Offense: BNS Addresses Petty Street Crimes",
+    "description": "In a notable update, the Bharatiya Nyaya Sanhita (BNS) introduces 'snatching' as a distinct criminal offense, addressing a prevalent street crime that was previously often prosecuted under theft. BNS Section 306 criminalizes the act of forcibly taking away property from a person's possession directly. This new provision aims to provide a more specific and effective legal tool to combat snatching, ensuring appropriate penalties and deterring such common street offenses.",
+    "url": "https://www.livelaw.in/news-updates/bharatiya-nyaya-sanhita-bns-theft-snatching-2023-241708",
+    "ipc_section": "BNS Section 306"
   },
   {
-    "title": "Protection Against Domestic Violence: Empowering Survivors",
-    "description": "The Protection of Women from Domestic Violence Act, 2005, continues to be a vital legal right for women facing abuse. Recent trends include broader interpretations of 'domestic violence' to include economic and emotional abuse, and quicker relief mechanisms, aiming to provide immediate protection and support to survivors.",
-    "url": "https://indianexpress.com/article/explained/explained-legal/domestic-violence-cases-women-courts-judgments-8469854/",
-    "ipc_section": "The Protection of Women from Domestic Violence Act, 2005. BNS Section 86 (related to cruelty by husband or relatives) can also apply."
+    "title": "Defamation Laws: BNS Retains Offense, With Nuances for Public Discourse",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains defamation as a criminal offense, replacing IPC Sections 499 and 500. BNS Section 356 criminalizes statements or publications harming a person's reputation, with similar exceptions for public good. Recent trends highlight its use in online spaces and political discourse, sparking debates about freedom of speech versus reputational protection. The continuity ensures legal recourse for reputational harm while navigating free expression.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-defamation-ipc-section-499-section-500-241477",
+    "ipc_section": "BNS Section 356"
   },
   {
-    "title": "POCSO Act: Strengthening Child Protection Against Sexual Offences",
-    "description": "The Protection of Children from Sexual Offences (POCSO) Act, 2012, is constantly refined to ensure robust protection for children. Trending discussions revolve around age of consent, digital evidence, and rehabilitation of child victims, aiming to create a safer environment and deliver swift justice against child sexual abuse.",
-    "url": "https://www.hindustantimes.com/india-news/parliament-passes-bill-to-strengthen-pocso-act-101565171735160.html",
-    "ipc_section": "The Protection of Children from Sexual Offences Act, 2012"
+    "title": "Police Misconduct & Abuse of Power: BNS Strengthens Public Servant Accountability",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) strengthens provisions relating to offenses by public servants, including police. Sections like BNS 178-185 (replacing IPC Chapter IX) hold public servants accountable for official misconduct, including misusing authority, obstructing public duty, or acting corruptly. These updates are crucial for ensuring the rule of law, protecting citizens from state excesses, and promoting greater transparency and accountability within public service, particularly law enforcement.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-public-servants-ipc-241775",
+    "ipc_section": "BNS Sections 178-185"
   },
   {
-    "title": "Right to Education (RTE Act): Ensuring Inclusive Learning",
-    "description": "The Right to Education Act, 2009, guarantees free and compulsory education for children aged 6-14. Trending discussions focus on its implementation challenges, especially ensuring quality education, inclusion of children with disabilities, and equitable access in private schools, striving to achieve universal elementary education.",
-    "url": "https://www.thehindu.com/education/explained-what-is-the-right-to-education-act-2009/article67185078.ece",
-    "ipc_section": "The Right of Children to Free and Compulsory Education Act, 2009"
+    "title": "Criminal Intimidation: BNS Retains Protections Against Threats",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains robust provisions against criminal intimidation, replacing IPC Section 506. BNS Section 359 criminalizes threatening another person with injury to their person, reputation, or property, or to the person or reputation of someone they care about, with intent to cause alarm or compel an act. This ensures continued legal protection against threats that undermine personal safety and peace of mind.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-criminal-intimidation-ipc-section-506-241725",
+    "ipc_section": "BNS Section 359"
   },
   {
-    "title": "Rights of Persons with Disabilities (RPwD Act): Promoting Equality",
-    "description": "The Rights of Persons with Disabilities Act, 2016, aims to empower individuals with disabilities, ensuring their equal participation in society. Trending issues include accessibility in public spaces, inclusive employment policies, and non-discrimination in education, pushing for a truly inclusive India where everyone can thrive.",
-    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/rights-of-persons-with-disabilities-act-2016-rpwd-act",
-    "ipc_section": "The Rights of Persons with Disabilities Act, 2016"
+    "title": "Stalking as a Crime: BNS Reinforces Women's Safety Online and Offline",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) reinforces laws against stalking, replacing IPC Section 354D. BNS Section 77 explicitly criminalizes acts of following, contacting, or monitoring a person, or attempting to foster personal interaction repeatedly, despite clear indication of disinterest. This provision offers crucial protection for individuals, especially women, against persistent and unwelcome attention, both in physical spaces and through digital means, ensuring their right to safety and peace.",
+    "url": "https://www.livelaw.in/top-stories/bharatiya-nyaya-sanhita-bns-2023-sexual-offences-rape-consent-ipc-241088",
+    "ipc_section": "BNS Section 77"
   },
   {
-    "title": "Right to Speedy Trial: Battling Judicial Delays",
-    "description": "The right to a speedy trial is a fundamental aspect of justice, recognized under Article 21. Ongoing legal discourse and judicial pronouncements emphasize reducing pendency and ensuring timely disposal of cases, particularly for undertrials, to prevent prolonged incarceration without conviction and uphold human rights.",
-    "url": "https://indianexpress.com/article/explained/a-look-at-the-right-to-speedy-trial-and-the-many-obstacles-8120668/",
-    "ipc_section": "BNS sections related to criminal procedure, implicitly Article 21"
+    "title": "Voyeurism Criminalized: BNS Protects Privacy from Secret Surveillance",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) strengthens the law against voyeurism, replacing IPC Section 354C. BNS Section 76 criminalizes capturing, or circulating images of a person engaging in a private act where they would expect privacy, without their consent. This law is crucial in the digital age, protecting individuals from non-consensual image sharing and secret surveillance, especially in private spaces, ensuring their right to privacy and dignity.",
+    "url": "https://www.livelaw.in/top-stories/bharatiya-nyaya-sanhita-bns-2023-sexual-offences-rape-consent-ipc-241088",
+    "ipc_section": "BNS Section 76"
   },
   {
-    "title": "Intermediary Liability: Holding Social Media Accountable",
-    "description": "The Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, govern the liability of social media intermediaries for user-generated content. This trending legal area debates how to balance free speech, user privacy, and platform accountability, especially concerning hate speech, misinformation, and illegal content.",
-    "url": "https://www.mondaq.com/india/privacy-data-protection/1381650/intermediary-liability-in-india-revisiting-the-2021-it-rules",
-    "ipc_section": "The Information Technology Act, 2000 and Rules thereunder"
+    "title": "Assault on Women: BNS Retains Strong Protections Against Force",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains robust provisions against assaulting or using criminal force on a woman with intent to outrage her modesty, replacing IPC Section 354. BNS Section 73 criminalizes such acts, ensuring women's physical and emotional safety. This fundamental protection continues to be a cornerstone against gender-based violence, affirming a woman's right to live without fear of harassment or unwarranted physical contact.",
+    "url": "https://www.livelaw.in/top-stories/bharatiya-nyaya-sanhita-bns-2023-sexual-offences-rape-consent-ipc-241088",
+    "ipc_section": "BNS Section 73"
   },
   {
-    "title": "Right to be Forgotten: Erasing Digital Footprints",
-    "description": "The 'right to be forgotten' is an emerging legal concept in India, allowing individuals to request the removal of outdated, irrelevant, or sensitive personal information from public digital platforms. Courts are increasingly recognizing this right, especially in the context of privacy, reputation, and the digital footprint's long-term impact on lives.",
-    "url": "https://timesofindia.indiatimes.com/blogs/legal-ease/delhi-high-court-recognises-the-right-to-be-forgotten-a-significant-step-towards-safeguarding-individual-privacy/",
-    "ipc_section": "The Digital Personal Data Protection Act, 2023. BNS Section 356 (defamation) could apply if content is false/malicious."
+    "title": "Kidnapping & Abduction: BNS Strengthens Laws Protecting Vulnerable Individuals",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) comprehensively updates and strengthens laws against kidnapping and abduction, replacing IPC Sections 359-366. BNS Sections 133, 134, and 135 specify various forms of kidnapping and abduction, including from lawful guardianship, for ransom, or to compel marriage. These provisions are crucial for protecting children and vulnerable individuals from unlawful removal, ensuring their safety and liberty, and imposing severe penalties on perpetrators.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-kidnapping-abduction-ipc-241695",
+    "ipc_section": "BNS Section 133, 134, 135"
   },
   {
-    "title": "Maternity Benefits: Ensuring Support for Working Mothers",
-    "description": "The Maternity Benefit Act, 1961, provides for paid maternity leave and other benefits for working women. Current trends focus on expanding its scope to include adoptive and commissioning mothers, ensuring adequate childcare facilities at workplaces, and combating discrimination against pregnant employees to support women's participation in the workforce.",
-    "url": "https://www.indialegallive.com/constitutional-law-news/maternity-benefit-act-india-explained-working-women/",
-    "ipc_section": "The Maternity Benefit Act, 1961"
+    "title": "Robbery & Dacoity Laws: BNS Updates Punishments for Violent Theft",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) updates and consolidates laws against robbery and dacoity, replacing IPC Sections 390 and 395. BNS Sections 309 and 310 define these offenses, which involve theft with an element of force or threat, and emphasize collective commission for dacoity. These provisions are vital for prosecuting violent property crimes, ensuring public safety and security by deterring and punishing individuals involved in such serious offenses.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-robbery-dacoity-ipc-241804",
+    "ipc_section": "BNS Section 309, 310"
   },
   {
-    "title": "Sexual Harassment at Workplace (POSH Act): Strengthening Protections",
-    "description": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, remains a crucial tool for ensuring safe working environments. Recent discussions focus on improving Internal Complaints Committee (ICC) effectiveness, addressing digital harassment, and expanding the definition of 'workplace' to cover remote work, enhancing women's safety.",
-    "url": "https://www.business-standard.com/podcast/economy-policy/posh-act-10-years-on-how-has-it-fared-and-what-more-needs-to-be-done-123121500072_1.html",
-    "ipc_section": "The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013. BNS Section 69 (related to sexual harassment) could also apply."
+    "title": "Extortion Laws: BNS Clarifies Threats to Obtain Property",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) clarifies and retains the offense of extortion, replacing IPC Section 384. BNS Section 308 criminalizes the act of intentionally putting a person in fear of injury to compel them to deliver property or valuable security. This provision is crucial for protecting individuals and businesses from threats aimed at extracting money or assets, ensuring legal recourse against coercive tactics and economic crimes.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-extortion-ipc-section-384-241804",
+    "ipc_section": "BNS Section 308"
   },
   {
-    "title": "Right to Health: Access to Healthcare as a Fundamental Right",
-    "description": "The right to health is implicitly recognized as part of Article 21, translating into demands for accessible, affordable, and quality healthcare. Recent judicial interventions emphasize state responsibility in providing emergency medical aid, ensuring adequate public health infrastructure, and regulating private healthcare to protect citizens' well-being.",
-    "url": "https://www.thehindu.com/news/national/explained-the-right-to-health/article67198592.ece",
-    "ipc_section": "No direct BNS/IPC section; primarily Article 21. BNS sections related to causing hurt (BNS 101) or negligence (BNS 102/103) could apply in cases of medical malpractice leading to criminal culpability."
+    "title": "Causing Hurt and Grievous Hurt: BNS Updates Assault Penalties",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) updates the definitions and penalties for causing hurt and grievous hurt, replacing IPC Sections 323 and 326. BNS Sections 116 and 118 outline various forms of harm, from simple injury to severe bodily damage. These provisions are fundamental for prosecuting physical assaults, ensuring victims receive justice, and deterring violence, with specific aggravations for dangerous weapons or acid attacks, reflecting societal concerns.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-grievous-hurt-ipc-241829",
+    "ipc_section": "BNS Section 116, 118"
   },
   {
-    "title": "Environmental Damage: Polluter Pays Principle in Action",
-    "description": "The 'Polluter Pays Principle' is a trending legal right, holding those who cause environmental damage financially responsible for remediation and compensation. The National Green Tribunal (NGT) frequently invokes this principle, imposing penalties on industries and individuals, thereby strengthening environmental protection and deterrence against pollution.",
-    "url": "https://www.downtoearth.org.in/news/environment/the-polluter-pays-principle-will-it-work-74893",
-    "ipc_section": "BNS Section 288 (related to public nuisance affecting environment)"
+    "title": "Human Trafficking: BNS Strengthens Laws Against Modern Slavery",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) strengthens laws against human trafficking, replacing IPC Section 370. BNS Sections 136 and 137 criminalize the recruitment, transportation, harboring, transfer, or receipt of persons by means of threat, force, or deception for exploitation. This update aims to provide a more robust legal framework to combat modern slavery, ensuring comprehensive protection for victims and harsher penalties for traffickers, aligning with international anti-trafficking efforts.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-human-trafficking-ipc-section-370-241773",
+    "ipc_section": "BNS Section 136, 137"
   },
   {
-    "title": "Right to Die with Dignity: Euthanasia and Living Wills",
-    "description": "The Supreme Court has recognized the 'right to die with dignity' as a fundamental right under Article 21, permitting passive euthanasia for terminally ill patients through 'living wills' or advance medical directives. This empowers individuals to make choices about their end-of-life care, ensuring autonomy and alleviating suffering.",
-    "url": "https://indianexpress.com/article/explained/explained-judiciary/passive-euthanasia-living-will-supreme-court-directive-9134914/",
-    "ipc_section": "No direct BNS/IPC section; primarily Article 21. Suicide (BNS Sec. 106) and Abetment of suicide (BNS Sec. 107) are criminal offenses."
+    "title": "Cyberstalking Addressed: BNS Extends Stalking Protections to Digital Realm",
+    "description": "With the rise of digital interactions, cyberstalking has become a significant concern. The Bharatiya Nyaya Sanhita (BNS) addresses this by extending the scope of stalking provisions (BNS Section 77, replacing IPC 354D) to explicitly include electronic, internet-based, or other digital forms of communication. This ensures that persistent and unwelcome monitoring or interaction through digital means is also criminalized, safeguarding individuals from online harassment and ensuring their digital safety.",
+    "url": "https://www.livelaw.in/top-stories/bharatiya-nyaya-sanhita-bns-2023-sexual-offences-rape-consent-ipc-241088",
+    "ipc_section": "BNS Section 77"
   },
   {
-    "title": "Tenant Rights: Balancing Landlord-Tenant Interests",
-    "description": "The Model Tenancy Act, 2021, and various state-level tenancy laws aim to balance the rights of landlords and tenants, promoting formal renting agreements and grievance redressal mechanisms. Trending issues include fair rent, protection against arbitrary eviction, and clear responsibilities, aiming for a more equitable rental housing market.",
-    "url": "https://www.thehindubusinessline.com/news/all-you-need-to-know-about-the-model-tenancy-act-2021/article65578796.ece",
-    "ipc_section": "No direct BNS/IPC section; primarily civil law. BNS sections for criminal trespass (BNS 332) or mischief (BNS 327) could apply in cases of illegal eviction/damage."
+    "title": "Animal Cruelty: BNS Reinforces Protections Against Harm to Animals",
+    "description": "While the Prevention of Cruelty to Animals Act is primary, the Bharatiya Nyaya Sanhita (BNS) also includes provisions against harming animals under 'mischief.' BNS Section 303(1)(xii) criminalizes mischief by killing or maiming any animal of the value of fifty rupees or upwards, or any animal of any value if it is a cattle, elephant, camel, horse, mule, donkey, or dog. This provides general criminal recourse against severe harm to animals.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-mischief-ipc-section-425-241865",
+    "ipc_section": "BNS Section 303(1)(xii)"
   },
   {
-    "title": "Rights of Undertrials: Humane Treatment and Bail Reforms",
-    "description": "The rights of undertrials, including the right to humane treatment, legal aid, and timely bail, are a constant focus of judicial scrutiny. Courts are pushing for bail reforms, especially for minor offenses, to reduce prison overcrowding and uphold the presumption of innocence, ensuring justice even before conviction.",
-    "url": "https://indianexpress.com/article/explained/a-look-at-the-right-to-speedy-trial-and-the-many-obstacles-8120668/",
-    "ipc_section": "BNS sections related to criminal procedure, implicitly Article 21"
+    "title": "Attempt to Murder: BNS Retains Severe Penalties for Life-Threatening Acts",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains stringent provisions for 'attempt to commit murder,' replacing IPC Section 307. BNS Section 102 criminalizes any act done with the intention or knowledge that it is likely to cause death, even if death does not occur. This ensures that individuals who attempt to take another's life face severe penalties, reinforcing the sanctity of life and deterring premeditated violence.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-murder-ipc-section-302-241793",
+    "ipc_section": "BNS Section 102"
   },
   {
-    "title": "Protection from Child Labour: Strengthening Enforcement of Laws",
-    "description": "The Child and Adolescent Labour (Prohibition and Regulation) Act, 1986, prohibits child labor, with ongoing efforts to strengthen its enforcement. Trending discussions focus on rescue and rehabilitation of child workers, addressing modern forms of exploitation, and ensuring children's right to education and a childhood free from exploitation.",
-    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/child-labour-in-india-2",
-    "ipc_section": "The Child and Adolescent Labour (Prohibition and Regulation) Act, 1986"
+    "title": "Spreading Infectious Diseases: BNS Addresses Negligent Acts Causing Harm",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) includes provisions addressing negligent acts likely to spread infectious diseases. BNS Section 291 criminalizes any malignant act likely to spread infection of any disease dangerous to life. This is particularly relevant in public health crises, holding individuals accountable for reckless behavior that endangers community well-being, such as intentional non-compliance with health protocols, ensuring public safety from communicable diseases.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-public-nuisance-ipc-241890",
+    "ipc_section": "BNS Section 291"
   },
   {
-    "title": "Food Security: Ensuring Access to Nutritious Food for All",
-    "description": "The National Food Security Act, 2013, guarantees subsidized food grains to a large portion of the population. Trending issues include improving the public distribution system's efficiency, tackling malnutrition, and expanding coverage to vulnerable groups, aiming to achieve 'zero hunger' and uphold the right to food as a human right.",
-    "url": "https://www.downtoearth.org.in/news/food/why-india-s-food-security-system-is-broken-and-how-to-fix-it-89470",
-    "ipc_section": "The National Food Security Act, 2013"
+    "title": "Environmental Pollution Criminalized: BNS Addresses Public Nuisance",
+    "description": "While specific environmental laws exist, the Bharatiya Nyaya Sanhita (BNS) addresses environmental pollution through provisions related to public nuisance. BNS Section 292 (replacing IPC 278) criminalizes acts that make the atmosphere noxious to health, or actions that cause public nuisance and are injurious to health. This provides a general criminal recourse against severe forms of pollution that directly impact public health and well-being, ensuring accountability for harmful environmental practices.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-public-nuisance-ipc-241890",
+    "ipc_section": "BNS Section 292"
   },
   {
-    "title": "Forensic Evidence: Enhancing Criminal Justice System",
-    "description": "The rising reliance on forensic evidence, bolstered by proposed changes in criminal laws (BNS), marks a significant trend in strengthening the justice system. This right involves accurate collection, preservation, and analysis of scientific evidence to improve conviction rates and ensure fair trials, reducing dependence on witness testimony.",
-    "url": "https://timesofindia.indiatimes.com/india/forensic-evidence-to-be-mandated-in-serious-cases-under-new-criminal-laws/articleshow/102662059.cms",
-    "ipc_section": "BNS sections related to criminal procedure, evidence"
+    "title": "Riots and Promoting Enmity: BNS Strengthens Public Order Laws",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) strengthens provisions concerning riots and promoting enmity between different groups. BNS Sections 188, 194, and 195 penalize acts of rioting, unlawful assembly, and statements intended to cause public mischief or hatred. These provisions are crucial for maintaining public order, preventing communal violence, and ensuring that individuals who incite or participate in acts that disrupt social harmony face legal consequences, promoting peace and stability.",
+    "url": "https://www.livelaw.in/columns/bharatiya-nyaya-sanhita-bns-2023-hate-speech-ipc-153a-505-241679",
+    "ipc_section": "BNS Section 188, 194, 195"
   },
   {
-    "title": "Right to Water: Access as a Basic Human Need",
-    "description": "Access to clean drinking water is increasingly recognized as a fundamental right under Article 21. Trending legal efforts focus on addressing water scarcity, pollution of water bodies, and ensuring equitable distribution of water resources, holding authorities accountable for providing this essential life-sustaining element to all citizens.",
-    "url": "https://www.downtoearth.org.in/blog/water/water-crisis-in-india-the-urgent-need-for-a-right-to-water-law-71408",
-    "ipc_section": "BNS Section 288 (related to public nuisance affecting health/water bodies)"
+    "title": "Criminal Conspiracy: BNS Retains Key Offense Against Joint Criminality",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains and clarifies the offense of criminal conspiracy, replacing IPC Section 120B. BNS Section 61 criminalizes agreements between two or more persons to commit an illegal act or an act by illegal means. This crucial provision allows for prosecution of preparatory acts to crime, ensuring that those who plan and plot criminal activities, even before their execution, can be held accountable, deterring organized wrongdoing.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-criminal-conspiracy-ipc-241774",
+    "ipc_section": "BNS Section 61"
   },
   {
-    "title": "Cyber Fraud & Scams: Protecting Digital Transactions",
-    "description": "With increasing digital payments, cyber fraud and online scams are a growing concern. Legal rights are strengthening consumer protection against such crimes, with increased reporting mechanisms, faster investigation by cyber cells, and provisions under the IT Act and BNS to prosecute perpetrators and recover lost funds, ensuring digital financial safety.",
-    "url": "https://indianexpress.com/article/technology/tech-news-technology/cyber-fraud-explained-online-scams-how-to-stay-safe-8994472/",
-    "ipc_section": "BNS Section 318 (related to cheating by personation) and Information Technology Act, 2000"
+    "title": "Abetment of Offence: BNS Clarifies Role in Aiding Criminal Acts",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains and clarifies the provisions on abetment of an offense, replacing IPC Section 107. BNS Section 50 defines abetment as instigating, engaging in conspiracy for, or intentionally aiding the commission of an offense. This ensures that individuals who encourage, facilitate, or assist in criminal acts are also held liable, preventing them from escaping responsibility by not directly committing the primary crime.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-abetment-ipc-section-107-241738",
+    "ipc_section": "BNS Section 50"
   },
   {
-    "title": "Protection for Senior Citizens: Ensuring Dignity and Support",
-    "description": "The Maintenance and Welfare of Parents and Senior Citizens Act, 2007, aims to ensure dignity, care, and financial support for the elderly. Trending legal issues include timely maintenance, protection from abandonment, and safeguarding property rights, empowering senior citizens to live respectably and securely in their old age.",
-    "url": "https://www.thehindu.com/news/national/explained-the-maintenance-and-welfare-of-parents-and-senior-citizens-act/article67611099.ece",
-    "ipc_section": "The Maintenance and Welfare of Parents and Senior Citizens Act, 2007"
+    "title": "Punishment for Attempt: BNS Retains Penalties for Incomplete Crimes",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains the principle of punishing attempts to commit offenses, replacing IPC Section 511. BNS Section 53 states that whoever attempts to commit an offense punishable with imprisonment for life or any other imprisonment, and in such attempt does any act towards the commission of the offense, shall be punished. This ensures accountability even when a crime is not fully completed.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-attempt-to-commit-offence-ipc-section-511-241738",
+    "ipc_section": "BNS Section 53"
   },
   {
-    "title": "Right to Reputation: Balancing with Freedom of Expression",
-    "description": "The right to reputation, implicitly part of Article 21, is often pitted against freedom of expression (Article 19). Trending legal cases, especially involving media trials and social media, highlight the judiciary's role in balancing these rights, emphasizing that while free speech is vital, it cannot be at the cost of another's dignity and good name.",
-    "url": "https://timesofindia.indiatimes.com/blogs/legally-speaking/right-to-reputation-a-part-of-right-to-life-with-dignity-a-look-at-the-judicial-pronouncements/",
-    "ipc_section": "BNS Section 356 (related to defamation)"
+    "title": "Criminal Trespass: BNS Redefines Unlawful Entry and Property Rights",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) updates the law on criminal trespass, replacing IPC Section 441. BNS Section 300 defines criminal trespass as entering or remaining upon property in the possession of another with intent to commit an offense, to intimidate, insult, or annoy. This provision is vital for protecting property rights and preventing unlawful interference, ensuring that individuals' right to peaceful enjoyment of their property is upheld.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-criminal-trespass-ipc-section-441-241777",
+    "ipc_section": "BNS Section 300"
   },
   {
-    "title": "Environmental Impact Assessment: Citizen Participation in Projects",
-    "description": "The process of Environmental Impact Assessment (EIA) for developmental projects is a crucial environmental right, allowing public participation in evaluating potential ecological harms. Trending concerns revolve around transparency, effective public hearings, and holding project proponents accountable, ensuring sustainable development without compromising nature.",
-    "url": "https://indianexpress.com/article/explained/explained-the-proposed-changes-to-the-eia-process-and-the-concerns-6548774/",
-    "ipc_section": "The Environment (Protection) Act, 1986 and EIA Notification thereunder"
+    "title": "House-breaking Defined: BNS Clarifies Offense Against Dwellings",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) updates the definition of house-breaking, replacing IPC Section 445. BNS Section 302 details how a person commits house-breaking, including by silently entering, or breaking in, to commit an offense. This provision is crucial for protecting homes and private spaces from unauthorized entry with criminal intent, ensuring the security of individuals' residences and deterring grave property offenses.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-house-breaking-ipc-section-445-241865",
+    "ipc_section": "BNS Section 302"
   },
   {
-    "title": "Online Gaming Regulations: Protecting Players and Addressing Addiction",
-    "description": "With the boom in online gaming, regulations are emerging to protect players from fraud, addiction, and financial losses. Trending legal discussions focus on differentiating games of skill from chance, age restrictions, and responsible advertising, aiming to create a safe and fair online gaming environment while addressing societal concerns.",
-    "url": "https://timesofindia.indiatimes.com/blogs/legal-ease/online-gaming-regulations-in-india-the-way-forward/",
-    "ipc_section": "No direct BNS/IPC section; specific State Gambling Acts & IT Act. BNS Sections like BNS 318 (cheating) might apply for fraudulent practices."
+    "title": "Mischief & Property Damage: BNS Retains Offenses Against Deliberate Harm",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains the offense of mischief, replacing IPC Section 425. BNS Section 303 criminalizes acts causing wrongful loss or damage to property. This broad provision covers various forms of intentional destruction or damage, from vandalizing public property to harming private assets. It's crucial for protecting material possessions and holding individuals accountable for deliberate acts of damage.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-mischief-ipc-section-425-241865",
+    "ipc_section": "BNS Section 303"
   },
   {
-    "title": "Prison Reforms: Upholding Dignity and Human Rights in Jails",
-    "description": "Prison reforms are a trending legal right, focusing on humane treatment, mental health support, and rehabilitation for inmates. Courts are advocating for better living conditions, reducing overcrowding, and ensuring legal aid access, aiming to transform prisons into correctional facilities that uphold the dignity of individuals.",
-    "url": "https://indianexpress.com/article/explained/explained-legal/prison-reforms-india-supreme-court-8854044/",
-    "ipc_section": "BNS sections related to criminal procedure, implicitly Article 21"
+    "title": "False Information to Public Servant: BNS Reinforces Integrity of Administration",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) reinforces laws against providing false information to public servants, replacing IPC Section 177. BNS Section 184 criminalizes intentionally giving false information to a public servant, knowing or believing it to be false, with the intent to cause that public servant to use their lawful power to the injury or annoyance of any person. This is crucial for maintaining integrity in public administration and justice.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-false-information-to-public-servant-ipc-section-177-241775",
+    "ipc_section": "BNS Section 184"
   },
   {
-    "title": "Equal Property Rights for Women: Challenging Discriminatory Practices",
-    "description": "The Hindu Succession (Amendment) Act, 2005, grants equal coparcenary rights to daughters in ancestral property, a landmark legal right. Trending cases further solidify these rights, challenging discriminatory inheritance practices and ensuring women's financial independence and equality in property ownership across various communities.",
-    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/equal-property-rights-for-women-sc",
-    "ipc_section": "The Hindu Succession Act, 1956 & 2005 Amendment"
+    "title": "Disappearance of Evidence: BNS Strengthens Obstruction of Justice Laws",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) strengthens laws against the disappearance of evidence or giving false information to screen an offender, replacing IPC Section 201. BNS Section 197 penalizes individuals who cause evidence of an offense to disappear, or give false information, knowing an offense has been committed, with the intent to protect the offender from legal punishment. This is vital for upholding justice and ensuring fair trials.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-disappearance-of-evidence-ipc-section-201-241775",
+    "ipc_section": "BNS Section 197"
   },
   {
-    "title": "Right to Life with Dignity: Beyond Mere Animal Existence",
-    "description": "The 'right to life with dignity,' a broad interpretation of Article 21, ensures not just physical existence but also a life of quality, respect, and freedom from exploitation. Trending cases invoke this right for issues like access to basic amenities, protection from environmental degradation, and humane working conditions.",
-    "url": "https://www.legalserviceindia.com/legal/article-433-the-right-to-life-with-dignity-under-article-21.html",
-    "ipc_section": "Primarily Article 21; BNS sections for offenses against the body (BNS 101-105) or public welfare (BNS 288) indirectly uphold this right."
+    "title": "Obscenity & Indecent Representation: BNS Updates Laws for Public Decency",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) updates and retains laws against obscenity and indecent representation, replacing IPC Section 292. BNS Section 296 criminalizes the sale, exhibition, or circulation of obscene books, pictures, or other matter. While balancing artistic freedom, these provisions aim to regulate content deemed harmful or offensive to public morality, particularly protecting children from exposure to inappropriate material and maintaining societal standards of decency.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-obscenity-ipc-section-292-241890",
+    "ipc_section": "BNS Section 296"
   },
   {
-    "title": "Police Accountability: Curbs on Misuse of Power",
-    "description": "Police accountability is a trending legal right, focusing on mechanisms to prevent misuse of power, custodial violence, and arbitrary arrests. Judicial interventions and proposed legal reforms (BNS) aim to ensure fair investigation, transparency, and redressal against police misconduct, fostering public trust in law enforcement.",
-    "url": "https://indianexpress.com/article/explained/explained-legal/india-police-reforms-supreme-court-judgments-8902099/",
-    "ipc_section": "BNS sections related to offenses by public servants (e.g., BNS 184 for unlawful arrest), BNS 101 (hurt), BNS 292 (wrongful confinement)"
+    "title": "Counterfeit Currency: BNS Strengthens Laws Against Fake Notes",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) strengthens laws against counterfeiting currency and bank notes, replacing IPC Sections 489A-D. BNS Sections 254-257 criminalize making, possessing, or using counterfeit currency, as well as possessing instruments for counterfeiting. These provisions are crucial for protecting the integrity of India's financial system, preventing economic fraud, and ensuring that those involved in producing or circulating fake currency face severe legal consequences.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-counterfeit-currency-ipc-sections-241872",
+    "ipc_section": "BNS Sections 254-257"
   },
   {
-    "title": "Anti-Discrimination Laws: Towards a More Inclusive Society",
-    "description": "While India lacks a comprehensive anti-discrimination law, various statutes and judicial pronouncements uphold the right against discrimination based on caste, religion, gender, and disability. Trending legal efforts aim for a holistic framework to combat prejudice in employment, housing, and public services, fostering a truly inclusive society.",
-    "url": "https://www.indialegallive.com/constitutional-law-news/fundamental-rights-news/anti-discrimination-law-india-need-of-the-hour-lgbtq-women-dalits/",
-    "ipc_section": "Primarily Article 14, 15. BNS sections for offenses like promoting enmity (BNS 194) or public nuisance (BNS 288) could apply for discriminatory acts causing public disturbance or harm."
+    "title": "Child Marriage Offenses: BNS Links Abduction to Minor Marriages",
+    "description": "While specific laws like the Prohibition of Child Marriage Act exist, the Bharatiya Nyaya Sanhita (BNS) reinforces protections for minors. For instance, BNS Section 135 (abduction) can apply when a minor is compelled into marriage. This criminalizes taking a minor from lawful guardianship with intent to force marriage or illicit intercourse, ensuring severe penalties for those who facilitate child marriages or exploit minors, upholding children's right to development and safety.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-kidnapping-abduction-ipc-241695",
+    "ipc_section": "BNS Section 135"
   },
   {
-    "title": "Animal Rights: Protecting Sentient Beings from Cruelty",
-    "description": "Animal rights are gaining significant legal traction, moving beyond mere welfare to recognizing animals as sentient beings. The Prevention of Cruelty to Animals Act, 1960, is often invoked, with trending discussions on banning cruel practices, protecting endangered species, and stricter penalties for animal abuse, reflecting evolving societal values.",
-    "url": "https://timesofindia.indiatimes.com/india/why-animal-rights-are-important-a-look-at-legal-framework-in-india/articleshow/83378370.cms",
-    "ipc_section": "BNS Section 345 (related to cruelty to animals, replacing IPC Section 428/429) & The Prevention of Cruelty to Animals Act, 1960"
+    "title": "Online Harassment: BNS Tackles Digital Insults and Impersonation",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) addresses online harassment through several provisions. BNS Section 78 criminalizes words, gestures, or acts intended to insult the modesty of a woman, which can extend to online insults. Additionally, offenses like cheating by personation (BNS 318) or criminal intimidation (BNS 359) can cover digital impersonation or online threats. This aims to provide legal recourse against varied forms of digital abuse and harassment, ensuring cyber safety.",
+    "url": "https://www.livelaw.in/top-stories/bharatiya-nyaya-sanhita-bns-2023-sexual-offences-rape-consent-ipc-241088",
+    "ipc_section": "BNS Section 78, 318, 359"
   },
   {
-    "title": "Good Samaritan Law: Protecting Rescuers from Legal Harassment",
-    "description": "India's 'Good Samaritan' law protects individuals who assist accident victims from civil or criminal liability and harassment. This trending right encourages citizens to provide aid without fear, aiming to improve road safety and emergency response by removing legal impediments for those who choose to help others in distress.",
-    "url": "https://www.thehindu.com/news/national/good-samaritan-law-india-explained/article65851911.ece",
-    "ipc_section": "The Motor Vehicles (Amendment) Act, 2019"
+    "title": "Medical Negligence Causing Death: BNS Refines Penalties for Negligent Acts",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) refines provisions for 'causing death by negligence,' replacing IPC Section 304A. BNS Section 104 criminalizes causing death by any rash or negligent act not amounting to murder. This is particularly relevant in cases of medical negligence, holding practitioners accountable for gross carelessness leading to loss of life, ensuring justice for victims while safeguarding medical professionals from undue harassment, promoting patient safety.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-causing-death-by-negligence-ipc-section-304a-241793",
+    "ipc_section": "BNS Section 104"
   },
   {
-    "title": "Mental Healthcare Rights: Ensuring Access and Dignity",
-    "description": "The Mental Healthcare Act, 2017, recognizes the right to mental healthcare for all citizens, aiming to destigmatize mental illness and ensure accessible treatment. Trending legal efforts focus on implementing community-based care, protecting patients' rights, and preventing discrimination, advocating for mental well-being as a core human right.",
-    "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/mental-healthcare-act-2017",
-    "ipc_section": "The Mental Healthcare Act, 2017. BNS sections related to causing hurt (BNS 101) or wrongful confinement (BNS 292) could apply for violations."
+    "title": "Road Accidents & Rash Driving: BNS Introduces Harsher Penalties",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) introduces stricter penalties for 'causing death by negligence' (BNS Section 104, replacing IPC 304A), particularly impacting cases of rash and negligent driving leading to fatalities. New provisions also include specific aggregations for fleeing an accident scene without reporting. This aims to deter reckless driving, enhance accountability for drivers involved in fatal accidents, and promote greater road safety across the country.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-causing-death-by-negligence-ipc-section-304a-241793",
+    "ipc_section": "BNS Section 104"
   },
   {
-    "title": "Right to Privacy in Public Spaces: Balancing Security and Liberty",
-    "description": "The right to privacy extends to public spaces, though with certain limitations, balancing individual liberty with public safety and surveillance. Trending legal debates involve CCTV camera usage, facial recognition technology, and data collection in public areas, prompting courts to scrutinize potential infringements on personal autonomy.",
-    "url": "https://www.barandbench.com/columns/how-much-privacy-do-we-have-in-public-spaces-a-critical-analysis",
-    "ipc_section": "Primarily Article 21 & Digital Personal Data Protection Act, 2023. BNS Sections like BNS 327 (mischief) or BNS 356 (defamation) could apply if privacy is violated with malicious intent leading to criminal harm."
+    "title": "Corruption & Bribery: BNS Strengthens Laws Against Public Dishonesty",
+    "description": "While the Prevention of Corruption Act is the primary law, the Bharatiya Nyaya Sanhita (BNS) also has provisions impacting public servants and related offenses. BNS sections under Chapter V (Offences affecting the Public) and Chapter VI (Offences relating to Public Servants) can cover aspects of bribery and corruption. These provisions aim to deter public servants from engaging in illegal gratification and to hold them accountable, fostering transparency and trust in public administration.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-public-servants-ipc-241775",
+    "ipc_section": "BNS Chapter V, VI"
   },
   {
-    "title": "Online Misinformation & Fake News: Combating Digital Propaganda",
-    "description": "The spread of online misinformation and fake news poses a significant threat to public discourse and individual rights. Trending legal responses include regulations on social media platforms, fact-checking initiatives, and invoking BNS sections for defamation or promoting enmity, aiming to curb digital propaganda while safeguarding free speech.",
-    "url": "https://timesofindia.indiatimes.com/blogs/legal-ease/combating-fake-news-and-misinformation-online-a-legal-perspective/",
-    "ipc_section": "BNS Section 194 (promoting enmity between groups), BNS Section 356 (defamation), and IT Act provisions"
+    "title": "Property Theft: BNS Updates Laws for Protection Against Unlawful Taking",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) updates the laws against theft, replacing IPC Sections 378 and 379. BNS Sections 304 and 305 define theft as dishonestly taking movable property out of any person's possession without consent. These provisions are fundamental for protecting individual property rights, ensuring that unlawful deprivation of possessions is met with legal consequences, and deterring various forms of larceny and petty theft.",
+    "url": "https://www.business-standard.com/india-news/bharatiya-nyaya-sanhita-key-changes-to-ipc-sections-on-theft-fraud-123081100342_1.html",
+    "ipc_section": "BNS Sections 304, 305"
   },
   {
-    "title": "Right to Live in a Healthy Environment: NGT's Role",
-    "description": "The National Green Tribunal (NGT) plays a pivotal role in enforcing the right to live in a healthy environment. Trending cases involve industrial pollution, waste management, and conservation of natural resources, with the NGT actively ensuring compliance with environmental laws and imposing penalties to protect ecological integrity.",
-    "url": "https://www.downtoearth.org.in/news/environment/national-green-tribunal-key-to-environmental-justice-in-india-says-report-89596",
-    "ipc_section": "The National Green Tribunal Act, 2010. BNS Section 288 (public nuisance) often underlies such actions."
+    "title": "Receiving Stolen Property: BNS Holds Purchasers of Illicit Goods Accountable",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) strengthens laws against receiving stolen property, replacing IPC Section 411. BNS Section 314 criminalizes dishonestly receiving or retaining any stolen movable property, knowing or having reason to believe it to be stolen. This provision is crucial for disrupting criminal networks by targeting individuals who profit from or facilitate the trade of illicit goods, thereby deterring theft and organized crime.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-theft-ipc-section-378-241804",
+    "ipc_section": "BNS Section 314"
   },
   {
-    "title": "Women's Reservation in Legislature: A Step Towards Gender Parity",
-    "description": "The recent passage of the 'Nari Shakti Vandan Adhiniyam,' ensuring 33% reservation for women in Lok Sabha and state assemblies, marks a significant legislative right. This aims to enhance women's political representation and empower them to shape policy, addressing long-standing gender disparity in governance.",
-    "url": "https://www.thehindu.com/news/national/explained-the-women-s-reservation-bill/article67332204.ece",
-    "ipc_section": "No direct BNS/IPC section; primarily a constitutional amendment"
+    "title": "Criminal Breach of Trust: BNS Addresses Misuse of Entrusted Property",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains and clarifies the offense of criminal breach of trust, replacing IPC Section 406. BNS Section 317 criminalizes the dishonest misappropriation or conversion of entrusted property, or disposal in violation of any legal contract. This provision is vital for protecting financial integrity in various relationships, from employer-employee to contractual agreements, ensuring accountability for misuse of entrusted assets and deterring financial fraud.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-criminal-breach-of-trust-ipc-section-405-241804",
+    "ipc_section": "BNS Section 317"
   },
   {
-    "title": "Right to Clean Drinking Water: Challenging Contamination",
-    "description": "The right to clean drinking water, derived from Article 21, is trending as communities challenge authorities over contaminated supplies. Legal battles highlight corporate accountability for pollution and government's duty to provide safe water, pushing for stricter enforcement of environmental norms and public health standards.",
-    "url": "https://www.downtoearth.org.in/blog/water/the-human-right-to-safe-drinking-water-india-s-position-77114",
-    "ipc_section": "BNS Section 288 (related to public nuisance affecting public health)"
+    "title": "Cruelty to Children (Non-POCSO): BNS Offers General Protections",
+    "description": "While the POCSO Act deals with sexual offenses against children, the Bharatiya Nyaya Sanhita (BNS) offers general protections against cruelty and harm. For instance, sections on causing hurt (BNS 116), grievous hurt (BNS 118), kidnapping (BNS 133), or assault (BNS 73) are directly applicable if children are victims. These provisions ensure that children subjected to physical abuse, neglect, or unlawful restraint are protected, complementing specialized child protection laws.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-kidnapping-abduction-ipc-241695",
+    "ipc_section": "BNS Section 116, 118, 133"
   },
   {
-    "title": "Whistleblower Protection: Safeguarding Informants of Corruption",
-    "description": "The Whistleblowers Protection Act, 2014, aims to protect individuals who expose corruption or wrongdoing in public offices. Trending discussions revolve around strengthening its implementation, ensuring anonymity, and providing robust safeguards against victimisation, to encourage transparency and accountability in governance.",
-    "url": "https://www.drishtiias.com/loksabha-rajyasabha-discussions/whistle-blowers-protection-bill-2011",
-    "ipc_section": "The Whistleblowers Protection Act, 2014. BNS Sections related to criminal intimidation (BNS 117) or causing hurt (BNS 101) could apply to acts against whistleblowers."
+    "title": "False Evidence & Perjury: BNS Aims to Ensure Truth in Justice",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) strengthens laws against giving or fabricating false evidence, replacing IPC Sections 191 and 193. BNS Sections 192 and 193 criminalize intentionally giving false statements or manufacturing false evidence in judicial proceedings. These provisions are crucial for ensuring the integrity of the judicial process, deterring perjury, and upholding the principle that justice must be based on truth and accurate testimony.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-false-evidence-ipc-section-191-241775",
+    "ipc_section": "BNS Sections 192, 193"
   },
   {
-    "title": "Genetic Data Privacy: Protecting Sensitive Biological Information",
-    "description": "The privacy of genetic data is an emerging and trending legal right, given advancements in biotechnology. Discussions focus on regulating collection, storage, and use of genetic information to prevent discrimination, ensure informed consent, and safeguard against potential misuse, emphasizing the need for robust legal frameworks.",
-    "url": "https://www.medianama.com/2023/12/223-genetic-data-in-india-privacy-regulation-dpdp-act/",
-    "ipc_section": "The Digital Personal Data Protection Act, 2023. BNS Sections like BNS 318 (cheating) if data is misused for fraud."
+    "title": "Public Nuisance: BNS Aims to Curb Community Disruptions and Health Hazards",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) consolidates and strengthens provisions against public nuisance, replacing IPC Section 268. BNS Section 290 criminalizes any act causing common injury, danger, or annoyance to the public or people in general who dwell or occupy property in the vicinity. This law is crucial for maintaining civic order, addressing issues like noise pollution, obstruction of public ways, or health hazards that affect the community.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-public-nuisance-ipc-241890",
+    "ipc_section": "BNS Section 290"
   },
   {
-    "title": "Right to Recall: Citizen Power Over Elected Representatives",
-    "description": "The 'right to recall' elected representatives is a trending concept, empowering citizens to remove underperforming officials before their term ends. While not yet a national law, discussions highlight democratic accountability and greater citizen participation, proposing amendments to electoral laws for direct democratic control.",
-    "url": "https://timesofindia.indiatimes.com/blogs/citizen-reporter/the-right-to-recall-our-elected-representatives/",
-    "ipc_section": "No direct BNS/IPC section; primarily a matter of electoral law"
+    "title": "Offenses Against Public Tranquility: BNS Aims to Prevent Disturbances",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) strengthens provisions against offenses affecting public tranquility. Sections like BNS 188 (Rioting) and BNS 189 (Affray) penalize acts that disturb public peace. These laws are vital for maintaining order, preventing conflicts, and ensuring that citizens can live without fear of public disturbances. They are crucial tools for law enforcement to manage large gatherings and prevent escalation of disputes into violence.",
+    "url": "https://www.barandbench.com/columns/how-bharatiya-nyaya-sanhita-2023-deals-with-unlawful-assembly-and-rioting",
+    "ipc_section": "BNS Section 188, 189"
   },
   {
-    "title": "Cyberbullying of Minors: Enhanced Protection for Children",
-    "description": "Cyberbullying targeting minors is a severe concern, leading to calls for enhanced legal protection. Trending efforts focus on stronger reporting mechanisms, parental guidance, and stricter enforcement of IT Act and POCSO Act provisions, ensuring a safe online environment for children and prosecuting offenders.",
-    "url": "https://www.livemint.com/news/india/cyberbullying-of-minors-a-cause-for-concern-11707018318021.html",
-    "ipc_section": "The Information Technology Act, 2000. BNS Section 71 (sexual harassment) and POCSO Act if sexual in nature. BNS 117 (criminal intimidation)."
+    "title": "Cyber Extortion/Blackmail: BNS Extends Extortion Laws to Digital Threats",
+    "description": "With the rise of digital threats, cyber extortion and blackmail are growing concerns. The Bharatiya Nyaya Sanhita (BNS) addresses this by applying its general extortion provisions (BNS Section 308, replacing IPC 384) to digital means. Threatening to release sensitive information or compromise digital assets to compel delivery of property or money falls under this. This ensures victims of online blackmail have legal recourse against digital coercive tactics.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-extortion-ipc-section-384-241804",
+    "ipc_section": "BNS Section 308"
   },
   {
-    "title": "Right to Dignified Livelihood: Addressing Poverty and Inequality",
-    "description": "The right to dignified livelihood, derived from Article 21, emphasizes the state's duty to ensure citizens have means to earn a living with respect. Trending legal interventions address issues like minimum wage enforcement, protection of street vendors, and fair compensation for displaced communities, fighting poverty and economic inequality.",
-    "url": "https://www.downtoearth.org.in/news/governance/sc-urges-govt-to-devise-policy-for-hawkers-vendors-recognizes-right-to-livelihood-38374",
-    "ipc_section": "Primarily Article 21. BNS sections against criminal intimidation (BNS 117) or wrongful restraint (BNS 291) if livelihood is illegally obstructed."
+    "title": "Use of Criminal Force: BNS Defines Unlawful Physical Action",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) clearly defines 'use of criminal force,' replacing IPC Section 350. BNS Section 115 criminalizes intentionally using force to commit an offense, or to cause injury, fear, or annoyance, without consent. This fundamental provision covers various acts of physical aggression, ensuring that any unwarranted physical contact or use of force intended to harm or intimidate others is met with legal consequences.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-criminal-force-assault-ipc-section-350-241777",
+    "ipc_section": "BNS Section 115"
   },
   {
-    "title": "Online Defamation and Trolling: Legal Recourse for Victims",
-    "description": "Online defamation and malicious trolling are a growing concern, prompting victims to seek legal recourse. Trending cases leverage BNS (replacing IPC) sections for defamation and relevant IT Act provisions, emphasizing the accountability of digital platforms and users, and protecting individuals' reputation in the virtual world.",
-    "url": "https://www.deccanherald.com/opinion/online-trolling-and-the-legal-landscape-in-india-2808920",
-    "ipc_section": "BNS Section 356 (related to defamation) and Information Technology Act, 2000"
+    "title": "Death by Drowning/Poison: BNS Details Specific Intentional Homicides",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) details specific methods of causing death within its murder provisions (BNS Section 101, replacing IPC 302). While not separate sections, the act of causing death by drowning, poisoning, or other specific means, if done with criminal intent, falls under murder. This ensures that various forms of intentional homicides are covered under the most severe criminal penalties, reinforcing the law's comprehensive approach to protecting life.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-murder-ipc-section-302-241793",
+    "ipc_section": "BNS Section 101"
   },
   {
-    "title": "Rights of Migrant Workers: Ensuring Social Security and Welfare",
-    "description": "The rights of migrant workers, including fair wages, safe working conditions, and access to social security benefits, are trending legal priorities. Judicial observations and proposed policy reforms aim to protect these vulnerable populations from exploitation, ensuring their welfare and dignity, especially post-pandemic.",
-    "url": "https://indianexpress.com/article/explained/explained-social/migrant-workers-law-india-protection-social-security-8788915/",
-    "ipc_section": "The Inter-State Migrant Workmen (Regulation of Employment and Conditions of Service) Act, 1979. BNS sections related to wrongful confinement (BNS 292), cheating (BNS 318), or criminal intimidation (BNS 117) could apply in cases of exploitation."
+    "title": "Causing Miscarriage (Abortion): BNS Retains Protections Against Unlawful Acts",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains provisions against causing miscarriage (abortion) without the woman's consent, replacing IPC Section 313. BNS Section 110 criminalizes such acts, emphasizing the protection of both the woman and the unborn child's life. While the Medical Termination of Pregnancy Act governs legal abortions, BNS ensures that unauthorized or forced terminations are treated as serious criminal offenses, upholding women's bodily autonomy and legal safeguards.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-causing-miscarriage-ipc-section-312-241829",
+    "ipc_section": "BNS Section 110"
   },
   {
-    "title": "Right to Die with Dignity for Animals: Ban on Cruel Practices",
-    "description": "Beyond protecting animals from cruelty, the 'right to die with dignity' is extending to animals, prompting bans on inhumane practices like jallikattu (bull-taming). Trending legal interpretations emphasize reducing animal suffering, especially for companion and farm animals, reflecting an evolving ethical stance on animal welfare.",
-    "url": "https://timesofindia.indiatimes.com/city/chennai/animals-too-have-right-to-die-with-dignity-madras-hc/articleshow/65805727.cms",
-    "ipc_section": "BNS Section 345 (related to cruelty to animals) & The Prevention of Cruelty to Animals Act, 1960"
+    "title": "Unnatural Offences: BNS Modifies and Retains Aspects of Sexual Offences",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) has modified and retained aspects of 'unnatural offenses' (previously IPC Section 377). While consensual same-sex acts are decriminalized, BNS continues to criminalize non-consensual acts of bestiality or sexual acts against a person without consent that are against the order of nature. BNS sections related to sexual assault (e.g., BNS 63) cover non-consensual acts. This ensures protections against grave sexual violence.",
+    "url": "https://www.livelaw.in/top-stories/bharatiya-nyaya-sanhita-bns-2023-sexual-offences-rape-consent-ipc-241088",
+    "ipc_section": "BNS Section 63"
+  },
+  {
+    "title": "Beggary and Exploitation: BNS Links to Human Trafficking and Kidnapping",
+    "description": "While specific anti-beggary laws exist, the Bharatiya Nyaya Sanhita (BNS) indirectly addresses exploitation related to beggary through provisions like human trafficking (BNS 136, 137) and kidnapping (BNS 133). Forcing individuals, especially children, into begging can constitute trafficking or abduction for exploitation. These BNS sections provide legal recourse against those who exploit vulnerable populations by compelling them into begging, ensuring protection of their fundamental rights and dignity.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-human-trafficking-ipc-section-370-241773",
+    "ipc_section": "BNS Section 136, 137"
+  },
+  {
+    "title": "Prohibition of Child Labour: BNS Complements Specific Laws",
+    "description": "While the Child Labour (Prohibition and Regulation) Act is the primary legislation, the Bharatiya Nyaya Sanhita (BNS) complements it through provisions related to exploitation. Engaging children in hazardous work or forcing them into labor can fall under sections like BNS 136 (human trafficking) or BNS 133 (kidnapping) if elements of force or unlawful removal are present. These BNS sections support efforts to protect children from economic exploitation and ensure their right to childhood and education.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-human-trafficking-ipc-section-370-241773",
+    "ipc_section": "BNS Section 136, 133"
+  },
+  {
+    "title": "Online Gaming and Betting Frauds: BNS Targets Digital Cheating",
+    "description": "With the boom in online gaming and betting, instances of fraud are prevalent. The Bharatiya Nyaya Sanhita (BNS) addresses these through its robust provisions on cheating (BNS Section 318, replacing IPC 420). Deceptive practices in online games, rigged betting platforms, or fraudulent schemes designed to illicitly obtain money from players fall squarely under these laws. This ensures legal action against digital fraudsters, protecting consumers from online financial exploitation.",
+    "url": "https://www.business-standard.com/india-news/bharatiya-nyaya-sanhita-key-changes-to-ipc-sections-on-theft-fraud-123081100342_1.html",
+    "ipc_section": "BNS Section 318"
+  },
+  {
+    "title": "Whistleblower Protection (Indirectly): BNS Addresses False Accusation Retaliation",
+    "description": "While a dedicated Whistleblower Protection Act exists, the Bharatiya Nyaya Sanhita (BNS) can indirectly support whistleblowers by criminalizing false accusations made in retaliation. BNS Sections 192, 193 (false evidence) or 197 (false information to screen offender) could apply if retaliatory false cases are filed. This provides some legal shield against malicious prosecution, crucial for those who expose wrongdoing and might face undue harassment, ensuring their right to justice.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-false-evidence-ipc-section-191-241775",
+    "ipc_section": "BNS Section 192, 193, 197"
+  },
+  {
+    "title": "Offences Against Coin: BNS Strengthens Laws Against Counterfeiting",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) includes provisions against offences relating to coin, replacing parts of IPC Chapter XII. BNS Sections 243-253 criminalize counterfeiting of Indian coin, possessing or importing counterfeit coin, and delivering coin known to be counterfeit. These laws are vital for protecting the integrity of India's monetary system and preventing economic fraud, ensuring severe penalties for those who undermine national currency.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-counterfeit-currency-ipc-sections-241872",
+    "ipc_section": "BNS Sections 243-253"
+  },
+  {
+    "title": "Endangering Life or Personal Safety: BNS Covers Rash or Negligent Acts",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) addresses acts that endanger human life or the personal safety of others through rash or negligent conduct. BNS Section 294, replacing IPC Section 336, criminalizes any act done so rashly or negligently as to endanger human life or the personal safety of others. This general provision covers a wide range of dangerous behaviors, ensuring accountability for reckless actions that put public safety at risk.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-rash-act-endangering-life-ipc-section-336-241829",
+    "ipc_section": "BNS Section 294"
+  },
+  {
+    "title": "Illegal Arms and Ammunition: BNS Complements Special Laws",
+    "description": "While the Arms Act is the primary legislation, the Bharatiya Nyaya Sanhita (BNS) can intersect with illegal arms possession in contexts like rioting or dacoity. For instance, BNS Sections 188 (Rioting) or 310 (Dacoity) could lead to aggravated penalties if arms are used. These criminal code provisions reinforce the state's efforts to control illegal weapon proliferation, ensuring public safety and deterring armed violence by imposing stricter punishments in relevant cases.",
+    "url": "https://www.barandbench.com/columns/how-bharatiya-nyaya-sanhita-2023-deals-with-unlawful-assembly-and-rioting",
+    "ipc_section": "BNS Section 188, 310"
+  },
+  {
+    "title": "False Personation for Public Service: BNS Penalizes Deceptive Appointments",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) includes provisions against false personation for public service, ensuring integrity in governmental appointments. BNS Section 180, replacing IPC Section 170, criminalizes pretending to be a public servant or using a public servant's designation to do any act. This prevents individuals from impersonating officials to mislead the public or gain undue advantage, safeguarding public trust and ensuring proper functioning of administration.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-public-servants-ipc-241775",
+    "ipc_section": "BNS Section 180"
+  },
+  {
+    "title": "Contempt of Lawful Authority of Public Servants: BNS Reinforces State Power",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) retains provisions against contempt of the lawful authority of public servants, replacing IPC Chapter X. Sections like BNS 181-186 deal with offenses such as obstructing public servants, disobeying orders, or refusing to take oaths when legally required. These provisions are crucial for ensuring the smooth functioning of government machinery, enabling public servants to discharge their duties effectively, and upholding the rule of law.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-public-servants-ipc-241775",
+    "ipc_section": "BNS Sections 181-186"
+  },
+  {
+    "title": "Endangering Navigation of Vessels: BNS Ensures Safety of Water Transport",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) includes provisions to ensure the safety of water transport by criminalizing acts that endanger vessels. BNS Section 295, replacing IPC Section 338, penalizes any rash or negligent act that endangers life or causes grievous hurt to any person, or endangers the safety of a vessel. This is crucial for regulating maritime and inland waterway activities, ensuring public safety in water transportation.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-rash-act-endangering-life-ipc-section-336-241829",
+    "ipc_section": "BNS Section 295"
+  },
+  {
+    "title": "Selling Noxious Food or Drink: BNS Protects Public Health",
+    "description": "The Bharatiya Nyaya Sanhita (BNS) includes provisions to protect public health by criminalizing the sale of noxious food or drink. BNS Section 293, replacing IPC Section 273, penalizes anyone who sells, offers for sale, or exposes for sale any article of food or drink that they know or have reason to believe to be noxious or unfit for consumption. This ensures consumer protection against dangerous products.",
+    "url": "https://www.livelaw.in/know-the-law/bharatiya-nyaya-sanhita-bns-2023-public-nuisance-ipc-241890",
+    "ipc_section": "BNS Section 293"
   }
 ]

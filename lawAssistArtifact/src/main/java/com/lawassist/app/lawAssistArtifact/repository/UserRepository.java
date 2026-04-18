@@ -4,7 +4,9 @@ import com.lawassist.app.lawAssistArtifact.models.AppUser; // Ensure this matche
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
+import java.util.Optional;
+
 @Repository
 public interface UserRepository extends JpaRepository<AppUser, String> {
-    // String because the UID from Firebase is a String
+    Optional<AppUser> findByEmail(String email);
 }
