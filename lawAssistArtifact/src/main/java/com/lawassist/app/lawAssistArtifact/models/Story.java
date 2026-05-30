@@ -1,5 +1,6 @@
 package com.lawassist.app.lawAssistArtifact.models;
 
+import com.fasterxml.jackson.annotation.JsonAlias;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
 public class Story {
@@ -7,12 +8,12 @@ public class Story {
     private String description;
     private String image;
 
-    @JsonProperty("ipc_section")
+    // Accept both "source" and "ipc_section" when reading from JSON files;
+    // serialize as "source" for API responses.
+    @JsonAlias("ipc_section")
     private String source;
 
     private String url;
-
-    // Getters and Setters (or use Lombok @Data if preferred)
 
     public String getTitle() { return title; }
     public void setTitle(String title) { this.title = title; }

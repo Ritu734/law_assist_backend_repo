@@ -21,8 +21,8 @@ public class NotificationScheduler {
         this.notificationService = notificationService;
     }
 
-    // Runs every day at 9 AM
-    @Scheduled(cron = "0 0 9,15,18 * * ?", zone = "Asia/Kolkata")
+    // Runs every day at 9 AM, 3 PM, 6 PM, 8PM
+    @Scheduled(cron = "0 0 9,12,15,18,20 * * ?", zone = "Asia/Kolkata")
     public void sendDailyNotifications() {
 
         // 1. Get the random story from our new service

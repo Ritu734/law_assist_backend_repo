@@ -38,6 +38,8 @@ public class CronJob {
             Thread.sleep(2000);
             apiControllers.updateTrending();
             apiControllers.updateWomen();
+            Thread.sleep(2000);
+            apiControllers.updateGender();
             String filename = "lastUpdateDate.txt";
             Instant currentDate = Instant.now();
             try (FileWriter writer = new FileWriter(filename)) {

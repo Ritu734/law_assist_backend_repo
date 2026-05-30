@@ -9,7 +9,9 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 import com.google.genai.Client;
 import com.google.genai.types.GenerateContentResponse;
 
-@SpringBootApplication
+@SpringBootApplication(exclude = {
+		org.springframework.cloud.function.context.config.ContextFunctionCatalogAutoConfiguration.class
+})
 @EnableScheduling
 @EntityScan(basePackages = "com.lawassist.app.lawAssistArtifact.models")
 @EnableJpaRepositories(basePackages = "com.lawassist.app.lawAssistArtifact.repository")
