@@ -2,12 +2,26 @@ package com.lawassist.app.lawAssistArtifact.aiService;
 
 import com.google.genai.Client;
 import com.google.genai.types.GenerateContentResponse;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
 @Service
 public class GeminiService {
 
-    private final Client client = new Client();
+    private final Client client;
+
+    public GeminiService(@Value("${gemini.api.key:}") String apiKey) {
+        String key = apiKey;
+        if (key == null || key.isEmpty()) {
+            key = System.getenv("GOOGLE_API_KEY");
+        }
+
+        if (key != null && !key.isEmpty()) {
+            System.setProperty("GOOGLE_API_KEY", key);
+        }
+
+        this.client = new Client();
+    }
 
     public String askGemini(String prompt) throws InterruptedException {
         int maxRetries = 5;

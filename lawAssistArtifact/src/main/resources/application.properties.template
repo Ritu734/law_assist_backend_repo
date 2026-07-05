@@ -1,0 +1,28 @@
+spring.application.name=lawAssistName
+
+# OpenAI API Key (Optional, if using OpenAI service)
+openai.api.key=your_openai_api_key_here
+
+# PostgreSQL Database Configuration
+spring.datasource.url=jdbc:postgresql://localhost:5432/lawassist_db
+spring.datasource.username=lawassist_user
+spring.datasource.password=your_password_here
+
+# Hibernate Configuration
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.database-platform=org.hibernate.dialect.PostgreSQLDialect
+logging.level.org.hibernate.tool.schema=DEBUG
+
+# File Upload Configuration
+spring.servlet.multipart.max-file-size=500KB
+spring.servlet.multipart.max-request-size=500KB
+
+# Groq API Configuration (if using Groq)
+spring.ai.openai.api-key=your_groq_api_key_here
+spring.ai.openai.base-url=https://api.groq.com/openai
+spring.ai.openai.chat.options.model=llama-3.3-70b-versatile
+
+# Gemini API Key - Set via environment variable GOOGLE_API_KEY or here
+gemini.api.key=your_google_api_key_here

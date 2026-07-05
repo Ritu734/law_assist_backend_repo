@@ -23,17 +23,26 @@ import java.util.regex.Pattern;
 @RestController
 public class ApiControllers {
 
+    @Autowired
+    private GeminiService geminiService;
+
+    @Autowired
+    private OpenAiService openAiService;
+
+    @Autowired
+    private FileStorageService fileStorageService;
+
     @GetMapping("/feed")
     public List<Story> getFeed() throws IOException, InterruptedException {
         Path filePath = Paths.get("women_rights.json");
         String jsonContent = Files.readString(filePath);
         if (jsonContent.isEmpty()) {
-            String jsonResponse = new GeminiService().askGemini("give me 50 stories on Women’s rights in india in below format:\n" +
+            String jsonResponse = geminiService.askGemini("give me 50 stories on Women’s rights in india in below format:\n" +
                     "Headline: Clear, catchy title\n" +
                     "Summary (80–100 words): Write a simplified, human-readable version of the law or update. Avoid jargon.\n" +
                     "Read More Link: Link to the official source. For each, give me the output in a JSON object with the keys 'title', 'description', and 'url' pure valid json format without any leading trailing quotes or any redundant text before json start, don't indicate ```json");
             try {
-                new FileStorageService().saveJsonToFile(jsonResponse, "women_rights.json");
+                fileStorageService.saveJsonToFile(jsonResponse, "women_rights.json");
                 String jsonContent1 = Files.readString(filePath);
                 ObjectMapper objectMapper = new ObjectMapper();
                 return objectMapper.readValue(jsonContent1, new TypeReference<List<Story>>() {});
@@ -150,7 +159,7 @@ public class ApiControllers {
     @PostMapping("/chat")
     public HashMap<String, String> getAssist(@RequestBody Map<String, String> request) throws InterruptedException {
         String prompt = request.get("prompt");
-        String promptResponse = new GeminiService().askGemini("Wear the hat of legal advisor in india and answer this" + prompt + "make you response conversational and human readable. Make it bit crisp and concise. Limit the words to be around 100-150. Answer only legal india related question, otherwise decline gracefully.");
+        String promptResponse = geminiService.askGemini("Wear the hat of legal advisor in india and answer this" + prompt + "make you response conversational and human readable. Make it bit crisp and concise. Limit the words to be around 100-150. Answer only legal india related question, otherwise decline gracefully.");
         HashMap<String, String> response = new HashMap<>();
         response.put("response", promptResponse);
         return response;
@@ -215,7 +224,7 @@ public class ApiControllers {
                         "<strong> for key terms, and <ul> with <li> for punishments and exceptions. " +
                         "Return ONLY the HTML string, no markdown code blocks.", section);
 
-        String htmlResponse = new GeminiService().askGemini(prompt);
+        String htmlResponse = geminiService.askGemini(prompt);
 
         Files.writeString(cachePath, htmlResponse);
         return Collections.singletonMap("content", htmlResponse);
@@ -280,22 +289,22 @@ public class ApiControllers {
 
     void updateCriminal() throws IOException, InterruptedException {
         Path filePath = Paths.get("criminal.json");
-        String prompt = "Give me 50 useful stories on criminal legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+        String prompt = "Give me 50 useful stories on criminal legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (80–100 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon." +
-                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section only without describing it" +
                 "Output: JSON array with keys: title, description, ipc_section. Do not include any extra text or code blocks. " +
                 "Make sure the title of the is catchy like these examples: Pulled over for a 'Broken Taillight'? When a police 'Pretextual Stop' becomes an illegal search." +
                 "The 'Right to Counsel' for misdemeanors: Why you shouldn't plead guilty without speaking to a lawyer." +
                 "Unfairly flagged by 'Predictive Policing' software? How to challenge AI-generated 'Suspicious Activity' reports." +
                 "Description should be very useful and informative";
-            String jsonResponse = new GeminiService().askGemini(prompt);
+            String jsonResponse = geminiService.askGemini(prompt);
 //        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
                         .replaceFirst("\\s*```$", "");
 
-                new FileStorageService().saveJsonToFile(cleanJson, "criminal.json");
+                fileStorageService.saveJsonToFile(cleanJson, "criminal.json");
             } catch (IOException e) {
                 e.printStackTrace();
                 // Handle the exception, e.g., log an error or retry
@@ -305,21 +314,21 @@ public class ApiControllers {
 
     void updateDigital() throws IOException, InterruptedException {
         Path filePath = Paths.get("digital.json");
-        String prompt = "Give me 50 useful stories on digital legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+        String prompt = "Give me 50 useful stories on digital legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (80–100 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon." +
-                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section without describing it." +
                 "Output: JSON array with keys: title, description, ipc_section. Do not include any extra text or code blocks. " +
                 "Make sure the title of the is catchy like these examples: Biometric data taken at the stadium? Your right to opt-out of facial recognition in public spaces." +
                 "Hacked due to a company's weak security? Your legal path to compensation after a major data breach." +
                 "Targeted by 'Revenge Porn'? How new laws force platforms to take down non-consensual images in 48 hours." +
                 "Description should be very useful and informative";
-            String jsonResponse = new GeminiService().askGemini(prompt);
+            String jsonResponse = geminiService.askGemini(prompt);
 //        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
                         .replaceFirst("\\s*```$", "");
-                new FileStorageService().saveJsonToFile(cleanJson, "digital.json");
+                fileStorageService.saveJsonToFile(cleanJson, "digital.json");
             } catch (IOException e) {
                 e.printStackTrace();
                 // Handle the exception, e.g., log an error or retry
@@ -329,21 +338,21 @@ public class ApiControllers {
 
     void updateRenting() throws IOException, InterruptedException {
         Path filePath = Paths.get("renting.json");
-        String prompt = "Give me 50 useful stories on renting legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+        String prompt = "Give me 50 useful stories on renting legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (80–100 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon" +
-                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section. " +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section without describing it. " +
                 "Output: JSON array with keys: title, description, ipc_section. Do not include any extra text or code blocks. " +
                 "Make sure the title of the is catchy like these examples: Landlord ignoring the mold? How to legally use 'Rent Withholding' to force essential repairs." +
                 "The 2026 'No-Fault' Eviction Ban: Why your landlord can no longer kick you out just to raise the rent." +
                 "Pet deposits and 'Emotional Support' animals: When a 'No Pets' policy is legally unenforceable." +
                 "Description should be very useful and informative";
-            String jsonResponse = new GeminiService().askGemini(prompt);
+            String jsonResponse = geminiService.askGemini(prompt);
 //        String jsonResponse = openAiService.getChatCompletion(prompt);
         try {
             String cleanJson = jsonResponse
                     .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
                     .replaceFirst("\\s*```$", "");
-            new FileStorageService().saveJsonToFile(cleanJson, "renting.json");
+            fileStorageService.saveJsonToFile(cleanJson, "renting.json");
         } catch (IOException e) {
             e.printStackTrace();
             // Handle the exception, e.g., log an error or retry
@@ -353,22 +362,22 @@ public class ApiControllers {
 
     void updateCivil() throws IOException, InterruptedException {
         Path filePath = Paths.get("civil.json");
-        String prompt = "Give me 50 useful stories on civil legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+        String prompt = "Give me 50 useful stories on civil legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (80–100 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon." +
-                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section without describing it." +
                 "Output: JSON array with keys: title, description, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content" +
                 "Make sure the title of the is catchy like these examples: Barred from a business because of a service animal? The ADA protections every manager must follow." +
                 "Wrongfully scrubbed from the voter rolls? Your right to a 'Provisional Ballot' on election day." +
                 "Denied a loan based on an 'Algorithm'? How to challenge automated credit discrimination." +
                 "Description should be very useful and informative";
-            String jsonResponse = new GeminiService().askGemini(prompt);
+            String jsonResponse = geminiService.askGemini(prompt);
 //        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
                         .replaceFirst("\\s*```$", "");
-                new FileStorageService().saveJsonToFile(cleanJson, "civil.json");
+                fileStorageService.saveJsonToFile(cleanJson, "civil.json");
             } catch (IOException e) {
                 e.printStackTrace();
                 // Handle the exception, e.g., log an error or retry
@@ -378,22 +387,22 @@ public class ApiControllers {
 
     void updateWomen() throws IOException, InterruptedException {
         Path filePath = Paths.get("women_rights.json");
-        String prompt = "Give me 50 useful stories on women legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+        String prompt = "Give me 50 useful stories on women legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (80–100 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon." +
-                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section without describing it." +
                 "Output: JSON array with keys: title, description, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content" +
                 "Make sure the title of the is catchy like these examples: Is your health app sharing your cycle data? Your privacy rights under the 2026 'My Body, My Data' laws." +
                 "Denied a raise for the same job as a man? How to use 'Salary Transparency' laws to prove pay inequity." +
                 "Domestic abuse and your lease: Your right to break a rental contract for safety without penalty." +
                 "Description should be very useful and informative";
-            String jsonResponse = new GeminiService().askGemini(prompt);
+            String jsonResponse = geminiService.askGemini(prompt);
 //        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
                         .replaceFirst("\\s*```$", "");
-                new FileStorageService().saveJsonToFile(cleanJson, "women_rights.json");
+                fileStorageService.saveJsonToFile(cleanJson, "women_rights.json");
             } catch (IOException e) {
                 e.printStackTrace();
                 // Handle the exception, e.g., log an error or retry
@@ -403,22 +412,22 @@ public class ApiControllers {
 
     void updateGender() throws IOException, InterruptedException {
         Path filePath = Paths.get("gender_rights.json");
-        String prompt = "Give me 50 useful stories on gender specific legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+        String prompt = "Give me 50 useful stories on gender specific legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (80–100 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon." +
-                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section without describing it." +
                 "Output: JSON array with keys: title, description, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content" +
                 "Make sure the title of the is catchy like these examples: Is your health app sharing your cycle data? Your privacy rights under the 2026 'My Body, My Data' laws." +
                 "Denied a raise for the same job as a man? How to use 'Salary Transparency' laws to prove pay inequity." +
                 "Domestic abuse and your lease: Your right to break a rental contract for safety without penalty." +
                 "Description should be very useful and informative";
-        String jsonResponse = new GeminiService().askGemini(prompt);
+        String jsonResponse = geminiService.askGemini(prompt);
 //        String jsonResponse = openAiService.getChatCompletion(prompt);
         try {
             String cleanJson = jsonResponse
                     .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
                     .replaceFirst("\\s*```$", "");
-            new FileStorageService().saveJsonToFile(cleanJson, "gender_rights.json");
+            fileStorageService.saveJsonToFile(cleanJson, "gender_rights.json");
         } catch (IOException e) {
             e.printStackTrace();
             // Handle the exception, e.g., log an error or retry
@@ -427,23 +436,23 @@ public class ApiControllers {
     }
 
     void updateTrending() throws IOException, InterruptedException {
-        String prompt = "Give me 50 useful stories on trending legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+        String prompt = "Give me 50 useful stories on trending legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (80–100 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon." +
-                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section without describing it." +
                 "Output: JSON array with keys: title, description, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content" +
                 "Make sure the title of the is catchy like these examples: AI using your voice or likeness? Your new rights under the 'No Fakes' and 'No AI Fraud' Acts." +
                 "Is that influencer ad a 'Deepfake'? How new transparency laws require clear AI disclosures." +
                 "EV Battery failing early? Understanding the new 'Right to Repair' laws for electric vehicle owners." +
                 "Description should be very useful and informative";
-            String jsonResponse = new GeminiService().askGemini(prompt);
+            String jsonResponse = geminiService.askGemini(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")
                         .replaceFirst("\\s*```$", "")
                         .trim();
                 new ObjectMapper().readValue(cleanJson, new TypeReference<List<Story>>() {});
-                new FileStorageService().saveJsonToFile(cleanJson, "trending.json");
+                fileStorageService.saveJsonToFile(cleanJson, "trending.json");
             } catch (IOException e) {
                 e.printStackTrace();
                 System.err.println("updateTrending: Gemini returned invalid JSON, keeping existing file. Response was: " + jsonResponse.substring(0, Math.min(200, jsonResponse.length())));
@@ -452,22 +461,22 @@ public class ApiControllers {
 
     void updateConstitutional() throws IOException, InterruptedException {
         Path filePath = Paths.get("constitutional.json");
-        String prompt = "Give me 50 useful stories on constitutional legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+        String prompt = "Give me 50 useful stories on constitutional legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (80–100 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon." +
-                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section without describing it." +
                 "Output: JSON array with keys: title, description, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content" +
                 "Make sure the title of the is catchy like these examples: Filming the police in public? Know the 'First Amendment' protections that keep your camera rolling." +
                 "Border agents asking for your phone password? Your 'Fourth Amendment' rights at international crossings." +
                 "Can a state ban your travel for medical care? Navigating the 'Right to Interstate Travel' in 2026." +
                 "Description should be very useful and informative";
-            String jsonResponse = new GeminiService().askGemini(prompt);
+            String jsonResponse = geminiService.askGemini(prompt);
 //        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
                         .replaceFirst("\\s*```$", "");
-                new FileStorageService().saveJsonToFile(cleanJson, "constitutional.json");
+                fileStorageService.saveJsonToFile(cleanJson, "constitutional.json");
             } catch (IOException e) {
                 e.printStackTrace();
                 // Handle the exception, e.g., log an error or retry
@@ -477,22 +486,22 @@ public class ApiControllers {
 
     void updateFamily() throws IOException, InterruptedException {
         Path filePath = Paths.get("family.json");
-        String prompt = "Give me 50 useful stories on family legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+        String prompt = "Give me 50 useful stories on family legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (80–100 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon." +
-                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section without describing it." +
                 "Output: JSON array with keys: title, description, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content" +
                 "Make sure the title of the is catchy like these examples: Splitting after a long-term 'Common Law' partnership? What you are actually entitled to (and what you aren't)." +
                 "Grandparents' Visitation Rights: When can a court legally override a parent’s 'No'?" +
                 "Ex-partner stopped paying child support? How to use 'Wage Garnishment' to get what is owed." +
                 "Description should be very useful and informative";
-            String jsonResponse = new GeminiService().askGemini(prompt);
+            String jsonResponse = geminiService.askGemini(prompt);
 //        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
                         .replaceFirst("\\s*```$", "");
-                new FileStorageService().saveJsonToFile(cleanJson, "family.json");
+                fileStorageService.saveJsonToFile(cleanJson, "family.json");
             } catch (IOException e) {
                 e.printStackTrace();
                 // Handle the exception, e.g., log an error or retry
@@ -502,22 +511,22 @@ public class ApiControllers {
 
     void updateEmployment() throws IOException, InterruptedException {
         Path filePath = Paths.get("employment.json");
-        String prompt = "Give me 50 useful stories on employment legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (60–80 words): Simplified, human-readable version of the law or update. " +
+        String prompt = "Give me 50 useful stories on employment legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (80–100 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon." +
-                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section without describing it." +
                 "Output: JSON array with keys: title, description, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content" +
                 "Make sure the title of the is catchy like these examples: Is your boss tracking your keystrokes? Understanding your rights against 'Bossware' surveillance." +
                 "Passed over for a promotion while on maternity leave? How to identify and report 'Pregnancy Discrimination'." +
                 "The Right to Disconnect: Can your employer legally discipline you for ignoring late-night pings?" +
                 "Description should be very useful and informative";
-            String jsonResponse = new GeminiService().askGemini(prompt);
+            String jsonResponse = geminiService.askGemini(prompt);
 //        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
                         .replaceFirst("\\s*```$", "");
-                new FileStorageService().saveJsonToFile(cleanJson, "employment.json");
+                fileStorageService.saveJsonToFile(cleanJson, "employment.json");
             } catch (IOException e) {
                 e.printStackTrace();
                 // Handle the exception, e.g., log an error or retry
@@ -527,22 +536,22 @@ public class ApiControllers {
 
     void updateConsumer() throws IOException, InterruptedException {
         Path filePath = Paths.get("consumer.json");
-        String prompt = "Give me 50 useful stories on consumer legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (100-150 words): Simplified, human-readable version of the law or update. " +
+        String prompt = "Give me 50 useful stories on consumer legal rights in India in the following format: Headline: Clear, catchy title, human readable, interesting. Summary (80-100 words): Simplified, human-readable version of the law or update. " +
                 "Avoid jargon." +
-                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section." +
+                "BNC or IPC section tags: Provide the exact official IPC or BNS section, preferably BNS section without describing it." +
                 "Output: JSON array with keys: title, description, ipc_section. Do not include any extra text or code blocks. " +
                 "The news link must be real links pointing directly to content" +
                 "Make sure the title of the is catchy like these examples: Stuck in a 'Subscription Trap'? How the new 2026 cancellation laws let you opt-out in one click." +
                 "Package stolen from your porch? Why the seller is legally responsible until it’s in your hands." +
                 "Auto-renewed without a warning? Your right to a refund under the updated Negative Option Rule." +
                 "Description should be very useful and informative";
-            String jsonResponse = new GeminiService().askGemini(prompt);
+            String jsonResponse = geminiService.askGemini(prompt);
 //        String jsonResponse = openAiService.getChatCompletion(prompt);
             try {
                 String cleanJson = jsonResponse
                         .replaceFirst("^```json\\s*", "")  // Remove starting ```json and any whitespace/newlines after
                         .replaceFirst("\\s*```$", "");
-                new FileStorageService().saveJsonToFile(cleanJson, "consumer.json");
+                fileStorageService.saveJsonToFile(cleanJson, "consumer.json");
             } catch (IOException e) {
                 e.printStackTrace();
                 // Handle the exception, e.g., log an error or retry
@@ -581,6 +590,4 @@ public class ApiControllers {
         );
     }
 
-    @Autowired
-    private OpenAiService openAiService;
-    }
+}
