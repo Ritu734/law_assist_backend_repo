@@ -2,6 +2,7 @@ package com.lawassist.app.lawAssistArtifact.controllers;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.lawassist.app.lawAssistArtifact.aiService.ChatBotService;
 import com.lawassist.app.lawAssistArtifact.aiService.GeminiService;
 import com.lawassist.app.lawAssistArtifact.aiService.OpenAiService;
 import com.lawassist.app.lawAssistArtifact.fileService.FileStorageService;
@@ -28,6 +29,9 @@ public class ApiControllers {
 
     @Autowired
     private OpenAiService openAiService;
+
+    @Autowired
+    private ChatBotService chatBotService;
 
     @Autowired
     private FileStorageService fileStorageService;
@@ -157,9 +161,9 @@ public class ApiControllers {
     }
 
     @PostMapping("/chat")
-    public HashMap<String, String> getAssist(@RequestBody Map<String, String> request) throws InterruptedException {
-        String prompt = request.get("prompt");
-        String promptResponse = geminiService.askGemini("Wear the hat of legal advisor in india and answer this" + prompt + "make you response conversational and human readable. Make it bit crisp and concise. Limit the words to be around 100-150. Answer only legal india related question, otherwise decline gracefully.");
+    public HashMap<String, String> getAssist(@RequestBody Map<String, String> request) {
+        String sessionId = request.getOrDefault("sessionId", "default");
+        String promptResponse = chatBotService.chat(sessionId, request.get("prompt"));
         HashMap<String, String> response = new HashMap<>();
         response.put("response", promptResponse);
         return response;

@@ -16,9 +16,11 @@ public class OpenAiService {
     private final ObjectMapper objectMapper = new ObjectMapper();
 
 
+    @Value("${openai.api.key}")
+    private String openaiKey;
+
     public String getChatCompletion(String prompt) {
         String url = "https://api.openai.com/v1/chat/completions";
-        String openaiKey = "REMOVED_OPENAI_KEY";
                 HttpHeaders headers = new HttpHeaders();
         headers.setContentType(MediaType.APPLICATION_JSON);
         headers.setBearerAuth(openaiKey);
